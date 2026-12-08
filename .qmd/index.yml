@@ -1,0 +1,29 @@
+# Project-local qmd index for ReflectiveLoop (https://github.com/tobi/qmd).
+# Paths are relative to the repo root. The index database (.qmd/index.sqlite)
+# is built locally and is not committed; run scripts/qmd_index.sh to build it.
+global_context: "ReflectiveLoop: an LLM Wiki literature review of self-improving agent harnesses, skills, and systems. Only sources/ and wiki/ are sources of truth (see AGENTS.md)."
+collections:
+  wiki:
+    path: ./wiki
+    pattern: "**/*.md"
+    context:
+      "": "Knowledge layer. Admitted, PDF-grounded paper pages plus synthesis."
+      "self-improving-agents": "One page per admitted paper in the self-improving-agents category."
+      "concepts": "Cross-paper concept pages (mechanisms, evaluation boundaries)."
+      "overviews": "Overview pages that synthesize the whole category."
+      "questions": "Open research questions raised by the admitted papers."
+  sources:
+    path: ./sources
+    pattern: "**/*.md"
+    context:
+      "": "Per-paper source notes extracted from the exact PDFs in papers/, with page citations."
+  pending:
+    path: ./agenda/llm-wiki-ops/pending-ingestions
+    pattern: "**/*.md"
+    includeByDefault: false
+    context:
+      "": "NOT ADMITTED. Review drafts waiting on an exact PDF or publication. Never cite as wiki evidence; search with -c pending."
+models:
+  embed: hf:ggml-org/embeddinggemma-300M-GGUF/embeddinggemma-300M-Q8_0.gguf
+  generate: hf:tobil/qmd-query-expansion-1.7B-gguf/qmd-query-expansion-1.7B-q4_k_m.gguf
+  rerank: hf:ggml-org/Qwen3-Reranker-0.6B-Q8_0-GGUF/qwen3-reranker-0.6b-q8_0.gguf

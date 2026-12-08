@@ -23,6 +23,7 @@ search, or synthesis request:
 1. Re-read this file.
 2. Re-read `index.md` and `indexes/` before assuming what is already covered.
 3. Do not rely on memory from a previous session for anything that moves.
+4. After any ingest, run `scripts/qmd_index.sh` so qmd search sees the change.
 
 ---
 
@@ -34,7 +35,9 @@ search, or synthesis request:
    answer must be grounded in papers actually present here. Use them only
    when the user explicitly asks, for that one task.
 2. Answer from the wiki first. `sources/` and `wiki/` are the only sources
-   of truth.
+   of truth. To find the right pages, search them with qmd (CLI or the
+   `qmd` MCP server in `.mcp.json`; setup in README). Results from the
+   `pending` collection are not admitted and must not be cited.
 3. If the wiki is insufficient, re-read the original PDF in `papers/` and
    extract more detail. Then update the wiki so the next question does not
    need the PDF.
@@ -82,6 +85,7 @@ ReflectiveLoop/
 │   ├── {YYYY-MM-DD}-{agent}-{host}.md
 │   └── reports/            #   audit reports written for a person to read
 ├── scripts/                # Extraction, validation, index and log builders
+├── .qmd/index.yml          # qmd search config; local index.sqlite is git-ignored
 ├── papers/                 # Original PDFs, canonical storage, + missing-PDF list
 ├── sources/                # PDF/abstract summaries, English
 ├── wiki/                   # Knowledge layer, English

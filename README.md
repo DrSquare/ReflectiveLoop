@@ -4,6 +4,20 @@ A literature-review knowledge base for self-improving agent harnesses, skills, a
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
+## Search with qmd
+
+The repo ships a project-local [qmd](https://github.com/tobi/qmd) config (`.qmd/index.yml`) for keyword, vector and hybrid search over `wiki/` and `sources/`. Review drafts in `agenda/llm-wiki-ops/pending-ingestions/` are indexed as a separate `pending` collection that ordinary searches skip.
+
+```
+npm install -g @tobilu/qmd      # or: bun install -g @tobilu/qmd
+scripts/qmd_index.sh            # refresh index.md, then qmd update + qmd embed
+qmd search "skill library"      # keyword (BM25)
+qmd query "does harness evolution transfer across models?"   # hybrid + rerank
+qmd search "verifier" -c pending                            # not-admitted drafts only
+```
+
+The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `scripts/qmd_index.sh` after each ingest.
+
 ## Added September 21, 2026
 
 - [Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails](wiki/self-improving-agents/yu-2026-co-evolving-harnesses-and-models.md) — Expert-trajectory imitation can disrupt a student-specific evolved harness; localized corrections at student-visited states largely preserve its gains. The seven-task result strengthens compatibility testing, not a claim of demonstrated long-run recursive improvement.

@@ -1,0 +1,4 @@
+# qmd local index (rebuild with scripts/qmd_index.sh)
+.qmd/*.sqlite
+.qmd/*.sqlite-*
+.qmd/*.pending-rename.json
