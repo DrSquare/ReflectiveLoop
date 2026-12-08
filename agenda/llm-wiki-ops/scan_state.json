@@ -269,6 +269,45 @@
       "blocker_category": "transport",
       "last_checked_utc": "2026-09-21T20:50:42Z",
       "retry_result": "Live draft head unchanged; exact PDF absent. Existing manual browser-upload work left untouched; no duplicate branch admission."
+    },
+    {
+      "id": "2610.34386",
+      "version": "2610.34386v1",
+      "stem": "wang-2026-paretorsi-gym-can-ai-agents",
+      "title": "ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?",
+      "url": "https://arxiv.org/pdf/2610.34386v1",
+      "sha256": null,
+      "bytes": null,
+      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
+      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/wang-2026-paretorsi-gym-can-ai-agents.source.md",
+      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
+      "last_checked_utc": "2026-12-06T23:40:00Z"
+    },
+    {
+      "id": "2610.23344",
+      "version": "2610.23344v2",
+      "stem": "lin-2026-language-models-learn-to-improve",
+      "title": "Language Models Learn to Improve Language Models",
+      "url": "https://arxiv.org/pdf/2610.23344v2",
+      "sha256": null,
+      "bytes": null,
+      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
+      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/lin-2026-language-models-learn-to-improve.source.md",
+      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
+      "last_checked_utc": "2026-12-06T23:40:00Z"
+    },
+    {
+      "id": "2603.02203",
+      "version": "2603.02203v2",
+      "stem": "liao-2026-tool-verification-for-test-time",
+      "title": "Tool Verification for Test-Time Reinforcement Learning",
+      "url": "https://arxiv.org/pdf/2603.02203v2",
+      "sha256": null,
+      "bytes": null,
+      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
+      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/liao-2026-tool-verification-for-test-time.source.md",
+      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
+      "last_checked_utc": "2026-12-06T23:40:00Z"
     }
   ],
   "scan_history": [
