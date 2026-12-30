@@ -4,6 +4,10 @@ A literature-review knowledge base for self-improving agent harnesses, skills, a
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
+## Research dashboard
+
+The [dashboard](dashboard/README.md) provides a searchable, topic-classified public catalog of admitted papers with summaries, methods, results, limitations and source links. Run python dashboard/build.py locally, then open dashboard/dist/index.html; Netlify settings in netlify.toml build the same public-only catalog from main. New papers appear immediately, with unreviewed topic labels explicitly marked pending. qmd remains the project-local semantic search engine.
+
 ## Search with qmd
 
 The repo ships a project-local [qmd](https://github.com/tobi/qmd) config (`.qmd/index.yml`) for keyword, vector and hybrid search over `wiki/` and `sources/`. Review drafts in `agenda/llm-wiki-ops/pending-ingestions/` are indexed as a separate `pending` collection that ordinary searches skip.

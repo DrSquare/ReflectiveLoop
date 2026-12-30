@@ -2,3 +2,7 @@
 .qmd/*.sqlite
 .qmd/*.sqlite-*
 .qmd/*.pending-rename.json
+
+# Dashboard build output (generated from committed manifest and wiki)
+dashboard/dist/
+dashboard/__pycache__/
