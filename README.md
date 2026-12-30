@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **22 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **32 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -9,14 +9,30 @@ Start with the [generated catalog](index.md), [overview](wiki/overviews/self-imp
 The repo ships a project-local [qmd](https://github.com/tobi/qmd) config (`.qmd/index.yml`) for keyword, vector and hybrid search over `wiki/` and `sources/`. Review drafts in `agenda/llm-wiki-ops/pending-ingestions/` are indexed as a separate `pending` collection that ordinary searches skip.
 
 ```
-npm install -g @tobilu/qmd      # or: bun install -g @tobilu/qmd
-scripts/qmd_index.sh            # refresh index.md, then qmd update + qmd embed
+npm install -g @tobilu/qmd@2.9.0
+python scripts/qmd_sync.py       # Windows/macOS/Linux; builds catalog, validates, refreshes + embeds admitted collections
+# python scripts/qmd_sync.py --no-embed  # keyword-only, no model download
+# python scripts/qmd_sync.py --verify-only  # exact inventory / isolation check
 qmd search "skill library"      # keyword (BM25)
 qmd query "does harness evolution transfer across models?"   # hybrid + rerank
 qmd search "verifier" -c pending                            # not-admitted drafts only
 ```
 
-The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `scripts/qmd_index.sh` after each ingest.
+The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added December 30, 2026 — recovery and new backfill
+
+- [Dream-RSI: Recursive Self-Improvement through Evolving Worlds](wiki/self-improving-agents/zheng-2026-dream-rsi-recursive-self-improvement.md) — Replay-selected exploration-policy revisions with fixed developers and evaluation; no guarantee of monotonic live improvement.
+- [EnvHarness: Awakening Static Worlds for Agent Learning](wiki/self-improving-agents/huang-2026-envharness-awakening-static-worlds-for.md) — Verifier-preserving environment perturbations for reusable skills and policy training; fixed scoring does not guarantee semantic fidelity.
+- [ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?](wiki/self-improving-agents/wang-2026-paretorsi-gym-can-ai-agents.md) — Agent-controlled post-training data curation; the agent sees proxy data and scores, while held-out generalization reveals small average gains and cross-domain regressions.
+- [Language Models Learn to Improve Language Models](wiki/self-improving-agents/lin-2026-language-models-learn-to-improve.md) — RL trains a research-proposal generator against a surrogate grounded in actual training experiments; periodic real execution limits reward-model drift.
+- [Tool Verification for Test-Time Reinforcement Learning](wiki/self-improving-agents/liao-2026-tool-verification-for-test-time.md) — Tool-verified voting shapes online pseudo-labels for GRPO; noisy verification remains a limiting factor.
+- [HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems](wiki/self-improving-agents/chen-2026-harnessforge-joint-harness-and-policy.md) — A fixed meta-agent evolves executable planning/action/memory harnesses together with independent lineage-specific LoRA policies. Pair compatibility and interface-adapted transfer are supported, but the meta-editor itself does not learn.
+
+- [MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training](wiki/self-improving-agents/zhang-2026-memdist-memory-guided-self-distillation.md) — Selective memory-to-weight self-distillation with validation-gated parent replacement; compare gains against held-out task completion and full cost.
+- [Skill∞: Recursive Self-Improvement for Agent Skill Optimization](wiki/self-improving-agents/tao-2026-skill-recursive-self-improvement-for.md) — Self-editable meta-skill improves later task-skill search by 4.8 points over its seed ablation on SkillsBench; no weight co-training.
+- [Recursive self-improvement of AI research agents](wiki/self-improving-agents/srikanth-2026-recursive-self-improvement-of-ai.md) — Seven accepted research-agent rewrites transfer to separate benchmarks, but matched ignition test finds no advantage for evolved outer optimizer.
+- [Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models](wiki/self-improving-agents/xu-2026-do-better-answers-make-better.md) — Matched factual-rehearsal control shows large direct-answer gains but compositional losses and no convincing faster subsequent learning.
 
 ## Added September 21, 2026
 
@@ -53,11 +69,11 @@ Originally published in [PR #6](https://github.com/DrSquare/ReflectiveLoop/pull/
 - [MCE](wiki/self-improving-agents/ye-2026-meta-context-engineering-via-agentic.md) — MCE evolves the instructions and code that build context, then executes those skills to produce context artifacts, while keeping model weights frozen.
 - [Darwin Godel Machine](wiki/self-improving-agents/zhang-2025-darwin-godel-machine-open-ended.md) — The Darwin Godel Machine evolves a population of coding agents that modify their own implementations, retaining useful stepping stones under empirical evaluation.
 
-The four original papers are Meta-Harness, Hyperagents, SIA, and CoSkill. Their PDF-grounded corrections from PR #2 are now integrated into main. PR #4 merged into the PR #2 branch; AutoSaddler's initial entry merged through PR #3 and its full-text corrections are preserved under the same stem. Live state checked September 21: PRs #2 and #5 are closed and merged; the new scan starts from main without importing pending branches. EnvHarness and Dream-RSI remain unadmitted PDF-publication checkpoints despite PRs #10/#11 having merged; Procedural Graphs remains pending in draft PR #12.
+The four original papers are [Meta-Harness](wiki/self-improving-agents/lee-2026-meta-harness-end-to-end.md), [Hyperagents](wiki/self-improving-agents/zhang-2026-hyperagents.md), [SIA](wiki/self-improving-agents/hebbar-2026-sia-self-improving-ai.md), and [CoSkill](wiki/self-improving-agents/feng-2026-coskill-joint-reinforcement.md). Their PDF-grounded corrections from PR #2 are now integrated into main. PR #4 merged into the PR #2 branch; AutoSaddler's initial entry merged through PR #3 and its full-text corrections are preserved under the same stem. Live state checked September 21: PRs #2 and #5 are closed and merged; the new scan starts from main without importing pending branches. EnvHarness and Dream-RSI have now been recovered from their reviewed exact PDFs; Procedural Graphs remains pending in draft PR #12.
 
 ## Daily scan
 
-A ChatGPT task is configured for **08:00 America/Los_Angeles every day**, including daylight-saving changes. It searches primary sources, checks duplicates across the catalog and open PRs, adds exact PDFs and substantive notes, updates synthesis, validates the wiki, and publishes an ingestion PR. Following the user's September 13 instruction, it automatically merges eligible scan PRs into the default branch after validation, required checks/reviews, and mergeability checks pass. Conflicts, unresolved findings, missing PDFs, and unmerged dependencies block merging; existing draft/stacked PRs #2 and #5 remain untouched. The existing task was re-enabled, with the next scheduled date September 14. See the [scan procedure](agenda/llm-wiki-ops/daily-paper-scan.md) and [scan state](agenda/llm-wiki-ops/scan_state.json). No API key or GitHub Actions runner is required by this repository configuration; the scheduled task uses the connected research and GitHub tools.
+The replacement Dot-owned task is active for **08:00 America/Los_Angeles every day**, including daylight-saving changes; restored December 30 after the prior task was paused. It backfills from the actual successful coverage watermark (September 11) with overlap and separately retries missing canonical files. It searches primary sources, checks duplicates across the catalog and open PRs, adds exact PDFs and substantive notes, updates synthesis, validates the wiki, and publishes an ingestion PR. Following the user's September 13 instruction, it automatically merges eligible scan PRs into the default branch after validation, required checks/reviews, and mergeability checks pass. Conflicts, unresolved findings, missing PDFs, and unmerged dependencies block merging; existing draft/stacked PRs #2 and #5 remain untouched. The old paused task remains inactive to avoid duplicate runs. See the [scan procedure](agenda/llm-wiki-ops/daily-paper-scan.md) and [scan state](agenda/llm-wiki-ops/scan_state.json). No API key or GitHub Actions runner is required by this repository configuration; the scheduled task uses the connected research and GitHub tools.
 
 ## Add or validate papers
 

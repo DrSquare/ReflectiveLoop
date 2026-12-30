@@ -65,3 +65,7 @@ These are wiki inferences from the ingested papers:
 Together these papers strengthen the distinction between **state integrity**, **diagnostic plausibility**, and **empirical promotion**. Atomic writes protect experiment records; recurring failures improve the evidence for a proposed change; a training-score gate tests aggregate behavior. None alone verifies a memory entry's causal explanation or proves transfer of an improvement algorithm. This is a wiki synthesis, not a head-to-head result.
 
 See [[overviews/self-improving-llm-agents]], [[concepts/evaluating-self-improvement]], and [[questions/does-a-modifiable-meta-procedure-improve-skill-library-co-training]].
+
+[[self-improving-agents/zheng-2026-dream-rsi-recursive-self-improvement]] adds executable exploration-policy revision selected against a frozen history. It does not evolve the editor or model weights; an incumbent among replay candidates makes nondecrease in replay score an in-sample property, not live improvement. [PDF pp. 5–6](https://arxiv.org/pdf/2609.14858v1#page=6)
+
+[[self-improving-agents/chen-2026-harnessforge-joint-harness-and-policy]] evolves matched harness/policy pairs with a fixed meta-agent. Pair-specific selection is different from learning a better editor. [PDF pp. 3–7](https://arxiv.org/pdf/2606.01779v1#page=4)

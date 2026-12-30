@@ -170,3 +170,23 @@ The AutoSaddler full text replaces the abstract-only interpretation on main: off
 [[self-improving-agents/yue-2026-ecdysis-efficient-and-effective-training]] (Ecdysis; September 10 submission) groups failures across tasks, uses diagnostic roles before code edits, and accepts aggregate training improvements before frozen held-out/model-transfer evaluation. It supports aggregation as a useful designed improvement procedure under a common Life-Harness initialization. Its 18.56% gain is relative across three datasets; its data-reduction claim is a single-cell tradeoff, and cross-task recurrence does not prove causal attribution. [PDF pp. 3–9, 19](https://arxiv.org/pdf/2609.11677v1#page=3)
 
 These papers broaden operational and diagnostic controls without resolving the Hyperagents/CoSkill joint-training question. Auto-RecSys supplies an observed orchestration rewrite; Ecdysis fixes the diagnostic roles and task weights. Neither demonstrates joint training of a modifiable improvement procedure and skill-editing/reasoning roles with controlled cross-domain transfer. See the updated mechanism and evaluation concepts for the distinct evidence boundaries.
+
+- [[self-improving-agents/zheng-2026-dream-rsi-recursive-self-improvement]] — Replay-selected code edits to search controllers; fixed-history replay does not guarantee live monotonic improvement. [Pinned PDF](https://arxiv.org/pdf/2609.14858v1#page=1).
+
+- [[self-improving-agents/huang-2026-envharness-awakening-static-worlds-for]] — Verifier-preserving environment adaptation changes experience before policy/skill learning; fixed scoring is not semantic fidelity. [Pinned PDF](https://arxiv.org/pdf/2608.19880v1#page=1).
+
+- [[self-improving-agents/wang-2026-paretorsi-gym-can-ai-agents]] — Agent-controlled post-training data curation; the agent sees proxy data and scores, while held-out generalization reveals small average gains and cross-domain regressions. [Pinned PDF](https://arxiv.org/pdf/2610.34386v1#page=1).
+
+- [[self-improving-agents/lin-2026-language-models-learn-to-improve]] — RL trains a research-proposal generator against a surrogate grounded in actual training experiments; periodic real execution limits reward-model drift. [Pinned PDF](https://arxiv.org/pdf/2610.23344v2#page=1).
+
+- [[self-improving-agents/liao-2026-tool-verification-for-test-time]] — Tool-verified voting shapes online pseudo-labels for GRPO; noisy verification remains a limiting factor. [Pinned PDF](https://arxiv.org/pdf/2603.02203v2#page=1).
+
+- [[self-improving-agents/chen-2026-harnessforge-joint-harness-and-policy]] — A fixed meta-agent evolves executable planning/action/memory harnesses together with independent lineage-specific LoRA policies. Pair compatibility and interface-adapted transfer are supported, but the meta-editor itself does not learn. [PDF p. 6](https://arxiv.org/pdf/2606.01779v1#page=6)
+
+- [[self-improving-agents/zhang-2026-memdist-memory-guided-self-distillation]] — Selective memory-to-weight self-distillation with validation-gated parent replacement; compare gains against held-out task completion and full cost. [PDF](https://arxiv.org/pdf/2612.44208v1#page=1).
+
+- [[self-improving-agents/tao-2026-skill-recursive-self-improvement-for]] — Self-editable meta-skill improves later task-skill search by 4.8 points over its seed ablation on SkillsBench; no weight co-training. [PDF](https://arxiv.org/pdf/2610.35434v1#page=1).
+
+- [[self-improving-agents/srikanth-2026-recursive-self-improvement-of-ai]] — Seven accepted research-agent rewrites transfer to separate benchmarks, but matched ignition test finds no advantage for evolved outer optimizer. [PDF](https://arxiv.org/pdf/2609.26457v1#page=1).
+
+- [[self-improving-agents/xu-2026-do-better-answers-make-better]] — Matched factual-rehearsal control shows large direct-answer gains but compositional losses and no convincing faster subsequent learning. [PDF](https://arxiv.org/pdf/2612.42271v1#page=1).

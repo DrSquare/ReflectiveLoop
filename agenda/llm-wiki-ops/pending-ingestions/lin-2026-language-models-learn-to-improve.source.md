@@ -1,6 +1,6 @@
 # LM2LM — source review draft
 
-**Not admitted:** built from a text rendering of the pinned version (alphaXiv full-text service), not from the exact PDF. The exact PDF could not be downloaded in the drafting session (arxiv.org refused by the session's network policy), so no SHA-256, byte count or Git blob is recorded. This draft cannot become a `sources/` or `wiki/` page until the exact PDF is retrieved and the citations are re-checked. Page numbers follow the rendering and are unverified.
+**Historical intake draft (superseded by the December 30 reviewed source; see root catalog):** built from a text rendering of the pinned version (alphaXiv full-text service), not from the exact PDF. The exact PDF could not be downloaded in the drafting session (arxiv.org refused by the session's network policy), so no SHA-256, byte count or Git blob is recorded. This draft cannot become a `sources/` or `wiki/` page until the exact PDF is retrieved and the citations are re-checked. Page numbers follow the rendering and are unverified.
 
 ## One-line Summary
 

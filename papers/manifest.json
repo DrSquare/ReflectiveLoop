@@ -1,5 +1,5 @@
 {
-  "retrieval_date": "2026-09-21",
+  "retrieval_date": "2026-12-30",
   "page_numbering": "1-based PDF page numbers; citations refer to the pinned version in each entry",
   "papers": [
     {
@@ -323,6 +323,141 @@
       "visual_review_pages": [
         5
       ]
+    },
+    {
+      "stem": "zheng-2026-dream-rsi-recursive-self-improvement",
+      "arxiv_version": "2609.14858v1",
+      "url": "https://arxiv.org/pdf/2609.14858v1",
+      "pdf_path": "papers/zheng-2026-dream-rsi-recursive-self-improvement.pdf",
+      "pages": 36,
+      "bytes": 954448,
+      "sha256": "b2d13d5944d052c2b63d40e65dce116ebcc606e3b756f6acfc938afe21fe2db9",
+      "git_blob": "0cb845272e11df00319a97fc62ecdbb700db0640",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        8,
+        9,
+        10
+      ],
+      "text_extraction_warning": "Poppler font-type mismatch warning; extraction succeeded, all 36 pages independently parsed, result tables and curves visually inspected; exact bytes preserved.",
+      "prior_review_date": "2026-09-18"
+    },
+    {
+      "stem": "huang-2026-envharness-awakening-static-worlds-for",
+      "arxiv_version": "2608.19880v1",
+      "url": "https://arxiv.org/pdf/2608.19880v1",
+      "pdf_path": "papers/huang-2026-envharness-awakening-static-worlds-for.pdf",
+      "pages": 41,
+      "bytes": 2510495,
+      "sha256": "3859eed3337e0324ef94f38ca21f69cc6daa15b5a78497680370959223d51fd4",
+      "git_blob": "6c77627830248ad9baeead15859ca6d1ae72912b",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        9,
+        10,
+        35
+      ],
+      "text_extraction_warning": "Poppler metadata-string syntax and font warnings; extraction succeeded; independent PyMuPDF parsing recovered all 41 pages; result pages rendered and inspected. Exact bytes preserved.",
+      "prior_review_date": "2026-09-18"
+    },
+    {
+      "stem": "wang-2026-paretorsi-gym-can-ai-agents",
+      "arxiv_version": "2610.34386v1",
+      "url": "https://arxiv.org/pdf/2610.34386v1",
+      "pdf_path": "papers/wang-2026-paretorsi-gym-can-ai-agents.pdf",
+      "pages": 29,
+      "bytes": 1632984,
+      "sha256": "9a96363502b2f9191f31b2e38c6573ffb0d8ad13e91a6412035678e1fb05cd2c",
+      "git_blob": "ef71fe9faf733a2ac5a632c72782ba6c54c30f62",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "lin-2026-language-models-learn-to-improve",
+      "arxiv_version": "2610.23344v2",
+      "url": "https://arxiv.org/pdf/2610.23344v2",
+      "pdf_path": "papers/lin-2026-language-models-learn-to-improve.pdf",
+      "pages": 29,
+      "bytes": 1541321,
+      "sha256": "1eab2bfbc67509760797f69c254f7e8a183532f43e83b6b268562e06c92589e9",
+      "git_blob": "dcb7ca4b19d70c96f64157ca85308da37b7c9056",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "liao-2026-tool-verification-for-test-time",
+      "arxiv_version": "2603.02203v2",
+      "url": "https://arxiv.org/pdf/2603.02203v2",
+      "pdf_path": "papers/liao-2026-tool-verification-for-test-time.pdf",
+      "pages": 16,
+      "bytes": 1206308,
+      "sha256": "8ddc3aecdfe1e04790cdb254bd2bd565e9146e3b7db88edccd1baa2260a6c5e1",
+      "git_blob": "b28ca9943cf853765fc6a431b99f53e013fa9949",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "chen-2026-harnessforge-joint-harness-and-policy",
+      "arxiv_version": "2606.01779v1",
+      "url": "https://arxiv.org/pdf/2606.01779v1",
+      "pdf_path": "papers/chen-2026-harnessforge-joint-harness-and-policy.pdf",
+      "pages": 25,
+      "bytes": 3872329,
+      "sha256": "3d269c0a0d8a1097b790c6df788cf8ef1d41d2d3e734e4347266caeb30fc6fc7",
+      "git_blob": "0c4fdaa4f723a057b441db317be4eecca84cba90",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "prior_review_date": "2026-09-14"
+    },
+    {
+      "stem": "zhang-2026-memdist-memory-guided-self-distillation",
+      "arxiv_version": "2612.44208v1",
+      "url": "https://arxiv.org/pdf/2612.44208v1",
+      "pdf_path": "papers/zhang-2026-memdist-memory-guided-self-distillation.pdf",
+      "pages": 38,
+      "bytes": 1217027,
+      "sha256": "3a3277fcc491846be858bbc2f1af2b479ac6463e833d881706d16b3a27c4d4c0",
+      "git_blob": "c869b316b18b7877640b29ba2419e7cb0614ed79",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "tao-2026-skill-recursive-self-improvement-for",
+      "arxiv_version": "2610.35434v1",
+      "url": "https://arxiv.org/pdf/2610.35434v1",
+      "pdf_path": "papers/tao-2026-skill-recursive-self-improvement-for.pdf",
+      "pages": 17,
+      "bytes": 473727,
+      "sha256": "3c621476715aa1aa7481b2ffd8bb88ad6fe49568d1583ad9885b955c776ec356",
+      "git_blob": "5e701e49760ad3727273b889892eb20b2272a09a",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "srikanth-2026-recursive-self-improvement-of-ai",
+      "arxiv_version": "2609.26457v1",
+      "url": "https://arxiv.org/pdf/2609.26457v1",
+      "pdf_path": "papers/srikanth-2026-recursive-self-improvement-of-ai.pdf",
+      "pages": 28,
+      "bytes": 737558,
+      "sha256": "8ba79e0ad1028e43b0a47ee06162c9b3996ec90f7990b7ec35993444e505409b",
+      "git_blob": "81001c1f31a18ac747be95991b7720d093745fbb",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "xu-2026-do-better-answers-make-better",
+      "arxiv_version": "2612.42271v1",
+      "url": "https://arxiv.org/pdf/2612.42271v1",
+      "pdf_path": "papers/xu-2026-do-better-answers-make-better.pdf",
+      "pages": 47,
+      "bytes": 703201,
+      "sha256": "f0c408d3e07c82c0a19402f2a35b5b3cf67755c880a509f14102b65aa3e73c31",
+      "git_blob": "c80af82124a6c67c71945c2c6ff0f7da9007f5ae",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout"
     }
   ]
 }

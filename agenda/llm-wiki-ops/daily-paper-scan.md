@@ -2,6 +2,12 @@
 
 Configured September 11, 2026 UTC by the user's explicit request. The connected ChatGPT task, **Update ReflectiveLoop papers**, runs at **08:00 America/Los_Angeles every day**. This is a wall-clock local schedule that follows daylight saving time. It is not a GitHub Actions cron job.
 
+## December 30 restoration
+
+The old task stopped scheduling after September 21. The replacement Dot-owned task was saved active for 08:00 Pacific daily on December 30. Keep it enabled. Search from the actual successful scan watermark (with seven-day overlap), queue exact primary-source candidates by window and mark incomplete coverage explicitly; handle recent daily discoveries alongside the chronological backlog. Scope includes reflective/recursive self-improvement, agent and model training, self-play, RL/post-training, weight updates, learned editors, skills, memory, harness/weight co-evolution, and evaluation of these mechanisms.
+
+After each valid ingestion run `python scripts/qmd_sync.py` from a local checkout (or `--no-embed` if the model runtime is unavailable). Check the actual index inventory and search isolation; do not publish the local SQLite or model cache. A remote change needs a local refresh after pull.
+
 ## Scope and authority
 
 Search for papers on self-improving harnesses/scaffolds, evolving agent skills and retrieval infrastructure, learned improvement procedures, and self-improving agentic systems. The user's recurring request explicitly authorizes web search, PDF retrieval, repository additions, and LLM-wiki updates for each scan. This task-specific authorization satisfies AGENTS.md's explicit-search exception; it does not alter the general wiki rules.
