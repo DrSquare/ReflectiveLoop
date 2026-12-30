@@ -1,6 +1,6 @@
 # Canonical paper PDFs
 
-This branch contains **22 / 22 admitted exact PDFs**, including the September 21 recovery of Co-Evolving Harnesses and Models. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
+This branch contains **32 / 32 admitted exact PDFs**, including six December 30 recoveries and four newly reviewed backfill papers. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
 
 | Paper stem | Pinned PDF | Pages | Retrieved (UTC date) |
 |---|---|---:|---|
@@ -26,29 +26,30 @@ This branch contains **22 / 22 admitted exact PDFs**, including the September 21
 | [yue-2026-ecdysis-efficient-and-effective-training](yue-2026-ecdysis-efficient-and-effective-training.pdf) | [2609.11677v1](https://arxiv.org/pdf/2609.11677v1) | 19 | 2026-09-12 |
 | [lin-2026-stellar-colosseum-a-many-agent](lin-2026-stellar-colosseum-a-many-agent.pdf) | [2609.15983v2](https://arxiv.org/pdf/2609.15983v2) | 27 | 2026-09-16 |
 | [yu-2026-co-evolving-harnesses-and-models](yu-2026-co-evolving-harnesses-and-models.pdf) | [2609.09134v1](https://arxiv.org/pdf/2609.09134v1) | 10 | 2026-09-21 |
+| [zheng-2026-dream-rsi-recursive-self-improvement](zheng-2026-dream-rsi-recursive-self-improvement.pdf) | [2609.14858v1](https://arxiv.org/pdf/2609.14858v1) | 36 | 2026-12-30 |
+| [huang-2026-envharness-awakening-static-worlds-for](huang-2026-envharness-awakening-static-worlds-for.pdf) | [2608.19880v1](https://arxiv.org/pdf/2608.19880v1) | 41 | 2026-12-30 |
+| [wang-2026-paretorsi-gym-can-ai-agents](wang-2026-paretorsi-gym-can-ai-agents.pdf) | [2610.34386v1](https://arxiv.org/pdf/2610.34386v1) | 29 | 2026-12-30 |
+| [lin-2026-language-models-learn-to-improve](lin-2026-language-models-learn-to-improve.pdf) | [2610.23344v2](https://arxiv.org/pdf/2610.23344v2) | 29 | 2026-12-30 |
+| [liao-2026-tool-verification-for-test-time](liao-2026-tool-verification-for-test-time.pdf) | [2603.02203v2](https://arxiv.org/pdf/2603.02203v2) | 16 | 2026-12-30 |
+| [chen-2026-harnessforge-joint-harness-and-policy](chen-2026-harnessforge-joint-harness-and-policy.pdf) | [2606.01779v1](https://arxiv.org/pdf/2606.01779v1) | 25 | 2026-12-30 |
+| [zhang-2026-memdist-memory-guided-self-distillation](zhang-2026-memdist-memory-guided-self-distillation.pdf) | [2612.44208v1](https://arxiv.org/pdf/2612.44208v1) | 38 | 2026-12-30 |
+| [tao-2026-skill-recursive-self-improvement-for](tao-2026-skill-recursive-self-improvement-for.pdf) | [2610.35434v1](https://arxiv.org/pdf/2610.35434v1) | 17 | 2026-12-30 |
+| [srikanth-2026-recursive-self-improvement-of-ai](srikanth-2026-recursive-self-improvement-of-ai.pdf) | [2609.26457v1](https://arxiv.org/pdf/2609.26457v1) | 28 | 2026-12-30 |
+| [xu-2026-do-better-answers-make-better](xu-2026-do-better-answers-make-better.pdf) | [2612.42271v1](https://arxiv.org/pdf/2612.42271v1) | 47 | 2026-12-30 |
 
 The [manifest](manifest.json) records SHA-256 hashes, byte counts, page counts, extraction methods, and visually inspected pages. Notes cite 1-based PDF pages in the pinned versions; these are version-specific analyses, not a guarantee that every PDF is the latest revision. DGM v3 was detected after reviewing v1 and is recorded for a separate revision comparison.
 
 ## Missing-PDF list
 
-Six publication-pending PDF entries remain blocked by size or transport limits, including Procedural Graphs in draft PR #12. They are not admitted to the wiki, and no source/wiki placeholders have been created. Co-Evolving Harnesses and Models has been recovered from its existing Git blob. AutoSaddler's exact-PDF upgrade remains among this branch's 22 admitted papers. The historical [seed upgrade report](../logs/reports/2026-09-08-seed-pdf-upgrade.md) preserves the corrections to the original abstract-level notes.
+Three prior publication-pending PDF entries remain, including Procedural Graphs in draft PR #12. Six recoveries are now exact-PDF admissions above. The three remaining entries are not admitted, and no source/wiki placeholders have been created. Co-Evolving Harnesses and Models has been recovered from its existing Git blob. AutoSaddler's exact-PDF upgrade remains among this branch's admitted papers. The historical [seed upgrade report](../logs/reports/2026-09-08-seed-pdf-upgrade.md) preserves the corrections to the original abstract-level notes.
 
 | Paper | Exact version | Bytes | Blocker category | Current blocker |
 |---|---|---:|---|---|
 | Continual Harness (`karten-2026-continual-harness-online-adaptation-for`) | [2605.09998v1](https://arxiv.org/pdf/2605.09998v1) | 31,751,676 | size-limit | Prior reviewed exact PDF; base64 upload exceeds the GitHub connection's 16 MiB request limit. Draft bundle: [karten pending ingestion](../agenda/llm-wiki-ops/pending-ingestions/karten-2026-continual-harness-online-adaptation-for.json). |
 | SkillRL (`xia-2026-skillrl-evolving-agents-via-recursive`) | [2602.08234v1](https://arxiv.org/pdf/2602.08234v1) | 13,153,200 | size-limit | Prior reviewed exact PDF; base64 upload exceeds the GitHub connection's 16 MiB request limit. Draft bundle: [xia pending ingestion](../agenda/llm-wiki-ops/pending-ingestions/xia-2026-skillrl-evolving-agents-via-recursive.json). |
-| HarnessForge (`chen-2026-harnessforge-joint-harness-and-policy`) | [2606.01779v1](https://arxiv.org/pdf/2606.01779v1) | 3,872,329 | transport | Download/hash reverified; interrupted binary upload; expected Git blob returns 404. |
-| Dream-RSI (`zheng-2026-dream-rsi-recursive-self-improvement`) | [2609.14858v1](https://arxiv.org/pdf/2609.14858v1) | 954,448 | transport | Exact 36-page PDF reviewed and hash-verified locally; binary upload timed out and expected blob remains absent. [Reviewed source draft](../agenda/llm-wiki-ops/pending-ingestions/zheng-2026-dream-rsi-recursive-self-improvement.source.md); [complete bundle](../agenda/llm-wiki-ops/pending-ingestions/zheng-2026-dream-rsi-recursive-self-improvement.json). |
-| EnvHarness (`huang-2026-envharness-awakening-static-worlds-for`) | [2608.19880v1](https://arxiv.org/pdf/2608.19880v1) | 2,510,495 | transport | Exact PDF reviewed and hash-verified locally; binary upload stalled; expected Git blob returns 404. [Reviewed drafts](../agenda/llm-wiki-ops/pending-ingestions/envharness-2026-09-18-review.md). |
 | Procedural Graphs (`lu-2026-procedural-graphs-self-evolving-execution`) | [2609.09153v1](https://arxiv.org/pdf/2609.09153v1) | 5,653,711 | transport | Existing reviewed bundle and browser-upload work remain isolated in [draft PR #12](https://github.com/DrSquare/ReflectiveLoop/pull/12); exact binary is still absent at its checked head. No duplicate admission. |
 
-Three owner-saved papers added December 6, 2026 have reviewed drafts but no exact PDF yet. The drafting session's network policy refused arxiv.org, so the drafts were written from a text rendering and are not admitted. Retrieve each pinned PDF, hash it and re-check citations before admission. See the [December 6 intake note](../agenda/llm-wiki-ops/pending-ingestions/2026-12-06-saved-reads-intake.md).
-
-| Paper | Exact version | Bytes | Blocker category | Current blocker |
-|---|---|---:|---|---|
-| ParetoRSI-Gym (`wang-2026-paretorsi-gym-can-ai-agents`) | [2610.34386v1](https://arxiv.org/pdf/2610.34386v1) | unknown | not-retrieved | Exact PDF not downloaded. [Source draft](../agenda/llm-wiki-ops/pending-ingestions/wang-2026-paretorsi-gym-can-ai-agents.source.md). |
-| LM2LM (`lin-2026-language-models-learn-to-improve`) | [2610.23344v2](https://arxiv.org/pdf/2610.23344v2) | unknown | not-retrieved | Exact PDF not downloaded. [Source draft](../agenda/llm-wiki-ops/pending-ingestions/lin-2026-language-models-learn-to-improve.source.md). |
-| T3RL (`liao-2026-tool-verification-for-test-time`) | [2603.02203v2](https://arxiv.org/pdf/2603.02203v2) | unknown | not-retrieved | Exact PDF not downloaded. [Source draft](../agenda/llm-wiki-ops/pending-ingestions/liao-2026-tool-verification-for-test-time.source.md). |
+The three December 6 owner-saved papers (ParetoRSI-Gym, LM2LM and T3RL) are now exact-PDF admissions above. Historical review drafts remain in the [intake note](../agenda/llm-wiki-ops/pending-ingestions/2026-12-06-saved-reads-intake.md).
 
 One additional backlog item is review-incomplete, not a missing-PDF record: The Last AI Built by Humans (`bengio-2026-the-last-ai-built`), [2609.11873v2](https://arxiv.org/pdf/2609.11873v2). Its exact download and partial review exist, but PDF syntax warnings still need rendering/validation and its versioned hash and full review are incomplete.
 

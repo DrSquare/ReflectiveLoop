@@ -6,7 +6,7 @@
   "merge_policy": {
     "authorized_date_utc": "2026-09-13",
     "mode": "auto_merge_validated_ingestion_prs_to_default_branch",
-    "automation_enabled": false,
+    "automation_enabled": true,
     "schedule_start_local": "2026-09-14T08:00:00",
     "requirements": [
       "exact_PDF_and_wiki_validation",
@@ -20,47 +20,83 @@
       5
     ],
     "retry_unmerged_prs_after_watermark_advances": true,
-    "automation_state_note": "Private live task lookup on September 21 reports is_enabled=false despite this in-progress run. Retain the schema-v1 boolean with that observed value; an active run does not prove future scheduling is enabled. No schedule change made.",
-    "automation_state_checked_date_utc": "2026-09-21"
+    "automation_state_note": "Replacement Dot-owned daily 08:00 Pacific task saved active December 30; previous non-Dot task remains paused.",
+    "automation_state_checked_date_utc": "2026-12-30"
   },
   "last_successful_scan_utc": "2026-09-11T15:04:36+00:00",
   "current_scan": {
-    "attempt_date_utc": "2026-09-21",
+    "attempt_date_utc": "2026-12-30",
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
-    "status": "partial_scan_recovery_admission_published",
-    "publication_status": "published_complete_exact_PDF_ingestion",
-    "publication_commit": "1c954198a9a176b00952906455b1e0dd39a9d3e7",
-    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/13",
-    "merge_status": "pending_final_exact_head_revalidation",
+    "status": "partial_backfill_recovery",
+    "publication_status": "validated_batch_on_branch_when_this_commit_is_visible",
+    "merge_status": "verify_live_PR_and_default_branch",
     "admitted": [
       {
-        "id": "2609.09134",
-        "version": "2609.09134v1",
-        "stem": "yu-2026-co-evolving-harnesses-and-models",
-        "change": "recover_previously_reviewed_missing_PDF"
+        "id": "2609.14858",
+        "version": "2609.14858v1",
+        "stem": "zheng-2026-dream-rsi-recursive-self-improvement",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2608.19880",
+        "version": "2608.19880v1",
+        "stem": "huang-2026-envharness-awakening-static-worlds-for",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2610.34386",
+        "version": "2610.34386v1",
+        "stem": "wang-2026-paretorsi-gym-can-ai-agents",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2610.23344",
+        "version": "2610.23344v2",
+        "stem": "lin-2026-language-models-learn-to-improve",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2603.02203",
+        "version": "2603.02203v2",
+        "stem": "liao-2026-tool-verification-for-test-time",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2606.01779",
+        "version": "2606.01779v1",
+        "stem": "chen-2026-harnessforge-joint-harness-and-policy",
+        "change": "exact_PDF_recovery"
+      },
+      {
+        "id": "2612.44208",
+        "version": "2612.44208v1",
+        "stem": "zhang-2026-memdist-memory-guided-self-distillation",
+        "change": "new_backfill_fulltext_review"
+      },
+      {
+        "id": "2610.35434",
+        "version": "2610.35434v1",
+        "stem": "tao-2026-skill-recursive-self-improvement-for",
+        "change": "new_backfill_fulltext_review"
+      },
+      {
+        "id": "2609.26457",
+        "version": "2609.26457v1",
+        "stem": "srikanth-2026-recursive-self-improvement-of-ai",
+        "change": "new_backfill_fulltext_review"
+      },
+      {
+        "id": "2612.42271",
+        "version": "2612.42271v1",
+        "stem": "xu-2026-do-better-answers-make-better",
+        "change": "new_backfill_fulltext_review"
       }
     ],
-    "materially_updated": [],
-    "branch": "codex/paper-scan-2026-09-21",
-    "base_commit": "6608e1c5e0a2a0109a242c2d02f80ca0247b35ed",
     "watermark_advanced": false,
-    "coverage_note": "Targeted primary-source searches and pending-PDF recovery completed; broad scan interrupted, so retain old successful coverage watermark even if this admission publishes.",
-    "deferred": [
-      "2609.13543",
-      "2609.15396",
-      "2609.15820",
-      "2609.02786",
-      "2609.03753",
-      "2609.00829",
-      "2505.22954v3",
-      "2609.11873v2"
-    ],
-    "blockers": [
-      "Dream-RSI binary upload did not complete; expected blob rejected as invalid (422) on subsequent tree check.",
-      "EnvHarness, HarnessForge and Procedural Graphs expected blobs likewise rejected (422); do not admit their reviewed notes.",
-      "Continual Harness and SkillRL base64 payloads exceed 16 MiB; shell Git still lacks authentication."
-    ]
+    "coverage_note": "Six exact-PDF recoveries plus four newly reviewed papers; full primary metadata query returned 910 records, title/category triage only; broad fulltext coverage incomplete and watermark unchanged.",
+    "branch": "codex/reflectiveloop-backfill-2026-12-30",
+    "base_commit": "0a6478ae0b4b2027af713878070c1eeeda1ba646"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -68,7 +104,7 @@
       "id": "2606.01779",
       "title": "HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems",
       "version": "2606.01779v1",
-      "status": "primary_metadata_verified; high_priority_direct_adjacent_work; PDF review pending"
+      "status": "exact_PDF_recovered_in_Dec30_backfill_PR_pending_merge"
     },
     {
       "id": "2609.10121",
@@ -202,57 +238,6 @@
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     },
     {
-      "id": "2606.01779",
-      "version": "2606.01779v1",
-      "stem": "chen-2026-harnessforge-joint-harness-and-policy",
-      "url": "https://arxiv.org/pdf/2606.01779v1",
-      "bytes": 3872329,
-      "sha256": "3d269c0a0d8a1097b790c6df788cf8ef1d41d2d3e734e4347266caeb30fc6fc7",
-      "git_blob": "0c4fdaa4f723a057b441db317be4eecca84cba90",
-      "pages": 25,
-      "status": "retrieved_hash_matches_prior_review; upload_interrupted; expected_remote_blob_404",
-      "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/2026-09-14-reviewed-evidence.md",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
-      "last_verified_bytes_utc": "2026-09-21T20:50:42Z",
-      "retry_result": "Fresh exact download matches preserved SHA-256; expected blob rejected by GitHub tree creation (422 not a valid blob). No source/wiki admission."
-    },
-    {
-      "id": "2609.14858",
-      "version": "2609.14858v1",
-      "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
-      "stem": "zheng-2026-dream-rsi-recursive-self-improvement",
-      "url": "https://arxiv.org/pdf/2609.14858v1",
-      "bytes": 954448,
-      "pages": 36,
-      "sha256": "b2d13d5944d052c2b63d40e65dce116ebcc606e3b756f6acfc938afe21fe2db9",
-      "git_blob": "0cb845272e11df00319a97fc62ecdbb700db0640",
-      "status": "reviewed_exact_PDF_local; binary_upload_timeout; expected_remote_blob_404; not_admitted",
-      "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/zheng-2026-dream-rsi-recursive-self-improvement.json",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
-      "blocker_category": "transport",
-      "base64_payload_bytes": 1272600,
-      "last_verified_bytes_utc": "2026-09-21T20:50:42Z",
-      "retry_result": "Fresh exact download matches preserved SHA-256; expected blob rejected by GitHub tree creation (422 not a valid blob). No source/wiki admission. Supported base64 upload was attempted but did not return completion; subsequent blob check remains negative."
-    },
-    {
-      "id": "2608.19880",
-      "version": "2608.19880v1",
-      "title": "EnvHarness: Awakening Static Worlds for Agent Learning",
-      "stem": "huang-2026-envharness-awakening-static-worlds-for",
-      "url": "https://arxiv.org/pdf/2608.19880v1",
-      "bytes": 2510495,
-      "pages": 41,
-      "sha256": "3859eed3337e0324ef94f38ca21f69cc6daa15b5a78497680370959223d51fd4",
-      "git_blob": "6c77627830248ad9baeead15859ca6d1ae72912b",
-      "status": "exact_PDF_reviewed_locally; binary_upload_stalled; expected_remote_blob_404; no_admission",
-      "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/huang-2026-envharness-awakening-static-worlds-for.json",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
-      "blocker_category": "transport",
-      "base64_payload_bytes": 3347328,
-      "last_verified_bytes_utc": "2026-09-21T20:50:42Z",
-      "retry_result": "Fresh exact download matches preserved SHA-256; expected blob rejected by GitHub tree creation (422 not a valid blob). No source/wiki admission."
-    },
-    {
       "id": "2609.09153",
       "version": "2609.09153v1",
       "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
@@ -269,45 +254,6 @@
       "blocker_category": "transport",
       "last_checked_utc": "2026-09-21T20:50:42Z",
       "retry_result": "Live draft head unchanged; exact PDF absent. Existing manual browser-upload work left untouched; no duplicate branch admission."
-    },
-    {
-      "id": "2610.34386",
-      "version": "2610.34386v1",
-      "stem": "wang-2026-paretorsi-gym-can-ai-agents",
-      "title": "ParetoRSI-Gym: Can AI Agents Improve Language Models Across Multiple Domains?",
-      "url": "https://arxiv.org/pdf/2610.34386v1",
-      "sha256": null,
-      "bytes": null,
-      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
-      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/wang-2026-paretorsi-gym-can-ai-agents.source.md",
-      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
-      "last_checked_utc": "2026-12-06T23:40:00Z"
-    },
-    {
-      "id": "2610.23344",
-      "version": "2610.23344v2",
-      "stem": "lin-2026-language-models-learn-to-improve",
-      "title": "Language Models Learn to Improve Language Models",
-      "url": "https://arxiv.org/pdf/2610.23344v2",
-      "sha256": null,
-      "bytes": null,
-      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
-      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/lin-2026-language-models-learn-to-improve.source.md",
-      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
-      "last_checked_utc": "2026-12-06T23:40:00Z"
-    },
-    {
-      "id": "2603.02203",
-      "version": "2603.02203v2",
-      "stem": "liao-2026-tool-verification-for-test-time",
-      "title": "Tool Verification for Test-Time Reinforcement Learning",
-      "url": "https://arxiv.org/pdf/2603.02203v2",
-      "sha256": null,
-      "bytes": null,
-      "status": "text_rendering_reviewed_exact_pdf_not_retrieved",
-      "source_draft": "agenda/llm-wiki-ops/pending-ingestions/liao-2026-tool-verification-for-test-time.source.md",
-      "retry_result": "arxiv.org refused by drafting session network policy (proxy CONNECT 403); no retry attempted. Owner-saved paper.",
-      "last_checked_utc": "2026-12-06T23:40:00Z"
     }
   ],
   "scan_history": [
@@ -614,5 +560,30 @@
       "resolved_date": "2026-09-21",
       "resolution": "Fresh exact PDF hash matches; existing Git blob accepted in tree; full admission re-reviewed and prepared."
     }
-  ]
+  ],
+  "backfill_2026_12_30": {
+    "metadata_inventory": "agenda/llm-wiki-ops/backfill-2026-12-30.csv",
+    "query": "(ti:\"self-improving\" OR ti:\"self-evolving\" OR ti:\"recursive self-improvement\" OR ti:\"harness evolution\" OR ti:\"skill evolution\" OR ti:\"model improvement\" OR abs:\"recursive self-improvement\") AND submittedDate:[202609040000 TO 202612301204]",
+    "source": "https://export.arxiv.org/api/query",
+    "search_window_start_utc": "2026-09-04T00:00:00Z",
+    "search_window_end_utc": "2026-12-30T12:04:00Z",
+    "reported_total": 910,
+    "returned_records": 910,
+    "classification_counts": {
+      "scope_screen_candidate": 596,
+      "admitted_revision_comparison_needed": 3,
+      "priority_fulltext_review": 34,
+      "metadata_only_scope_screen": 268,
+      "admitted_pinned_version": 8,
+      "pending_pdf_recovery": 1
+    },
+    "published_month_counts": {
+      "2026-09": 159,
+      "2026-10": 256,
+      "2026-11": 232,
+      "2026-12": 263
+    },
+    "status": "metadata_query_complete_fulltext_review_partial",
+    "notes": "All returned primary metadata saved; title/category triage only, not claims of relevance or admission. Prioritize explicit full-text queue and scoped candidates, plus existing missing PDFs. This query covers submissions, not all revisions or all conferences; continue variant queries and revision checks. Retain successful watermark until coverage/admission publishing succeeds."
+  }
 }

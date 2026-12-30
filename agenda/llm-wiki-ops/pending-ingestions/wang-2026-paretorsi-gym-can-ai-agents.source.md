@@ -1,6 +1,6 @@
 # ParetoRSI-Gym — source review draft
 
-**Not admitted:** built from a text rendering of the pinned version (alphaXiv full-text service), not from the exact PDF. The exact PDF could not be downloaded in the drafting session (arxiv.org refused by the session's network policy), so no SHA-256, byte count or Git blob is recorded. Under AGENTS.md this draft cannot become a `sources/` or `wiki/` page until the exact PDF is retrieved and the citations below are re-checked against it. Page numbers below follow the rendering and should match 1-based PDF pages, but are unverified.
+**Historical intake draft (superseded by the December 30 reviewed source; see root catalog):** built from a text rendering of the pinned version (alphaXiv full-text service), not from the exact PDF. The exact PDF could not be downloaded in the drafting session (arxiv.org refused by the session's network policy), so no SHA-256, byte count or Git blob is recorded. Under AGENTS.md this draft cannot become a `sources/` or `wiki/` page until the exact PDF is retrieved and the citations below are re-checked against it. Page numbers below follow the rendering and should match 1-based PDF pages, but are unverified.
 
 ## One-line Summary
 

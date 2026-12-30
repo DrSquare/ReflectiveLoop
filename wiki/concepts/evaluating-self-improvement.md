@@ -55,3 +55,21 @@ Its LLM-judge planning-defect shares are conditioned on failed rollouts, and the
 Additional controls suggested by these papers are to count human interventions and operational fixes separately from task/scientific success, distinguish transferred templates from transferred contents or algorithms, and test failure-attribution labels with counterfactual repairs. Report repeated independent optimization runs as well as repeated task trials. A fresh rollout on a training task remains selection evidence; an ungated memory update remains ungated even when stored through deterministic code. These are wiki recommendations, not experiments performed by either paper.
 
 The existing seed review already identifies related limits in [[self-improving-agents/lee-2026-meta-harness-end-to-end]], [[self-improving-agents/hebbar-2026-sia-self-improving-ai]], and [[self-improving-agents/zhang-2026-hyperagents]]. See [[overviews/self-improving-llm-agents]] and [[concepts/procedural-self-improvement]] for the mechanism comparison.
+
+[[self-improving-agents/zheng-2026-dream-rsi-recursive-self-improvement]] motivates replay vs live evaluation: stored branches lack support for unobserved continuations and changing schedules may change discovery context. Test independent replay worlds and new live rollouts and count editor/evaluator costs. [PDF pp. 5–6, 21–23](https://arxiv.org/pdf/2609.14858v1#page=6)
+
+[[self-improving-agents/wang-2026-paretorsi-gym-can-ai-agents]]: Agent-controlled post-training data curation; the agent sees proxy data and scores, while held-out generalization reveals small average gains and cross-domain regressions. [Pinned results](https://arxiv.org/pdf/2610.34386v1#page=7).
+
+[[self-improving-agents/lin-2026-language-models-learn-to-improve]]: RL trains a research-proposal generator against a surrogate grounded in actual training experiments; periodic real execution limits reward-model drift. [Pinned results](https://arxiv.org/pdf/2610.23344v2#page=9).
+
+[[self-improving-agents/liao-2026-tool-verification-for-test-time]]: Tool-verified voting shapes online pseudo-labels for GRPO; noisy verification remains a limiting factor. [Pinned results](https://arxiv.org/pdf/2603.02203v2#page=8).
+
+[[self-improving-agents/chen-2026-harnessforge-joint-harness-and-policy]] adds crossed harness/policy evaluations: final matched API-Bank 77.19 vs final harness paired with earlier policies 71.93 and final policy with earlier harnesses 71.06; compare pair-specific rather than unconditional additive gains. [PDF p. 7](https://arxiv.org/pdf/2606.01779v1#page=7)
+
+[[self-improving-agents/zhang-2026-memdist-memory-guided-self-distillation]] — Selective memory-to-weight self-distillation with validation-gated parent replacement; compare gains against held-out task completion and full cost. [PDF](https://arxiv.org/pdf/2612.44208v1#page=1).
+
+[[self-improving-agents/tao-2026-skill-recursive-self-improvement-for]] — Self-editable meta-skill improves later task-skill search by 4.8 points over its seed ablation on SkillsBench; no weight co-training. [PDF](https://arxiv.org/pdf/2610.35434v1#page=1).
+
+[[self-improving-agents/srikanth-2026-recursive-self-improvement-of-ai]] — Seven accepted research-agent rewrites transfer to separate benchmarks, but matched ignition test finds no advantage for evolved outer optimizer. [PDF](https://arxiv.org/pdf/2609.26457v1#page=1).
+
+[[self-improving-agents/xu-2026-do-better-answers-make-better]] — Matched factual-rehearsal control shows large direct-answer gains but compositional losses and no convincing faster subsequent learning. [PDF](https://arxiv.org/pdf/2612.42271v1#page=1).
