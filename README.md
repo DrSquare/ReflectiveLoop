@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **32 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **38 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -23,6 +23,15 @@ qmd search "verifier" -c pending                            # not-admitted draft
 ```
 
 The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added December 30, 2026 — daily scan
+
+- [Procedural Graphs: Self-Evolving Execution Structures for LLM Agents](wiki/self-improving-agents/lu-2026-procedural-graphs-self-evolving-execution.md) — A persistent execution graph evolves step-level advice and transitions with validation-gated edits; returned endpoints and guidance cost matter.
+- [ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](wiki/self-improving-agents/wu-2026-modularrsi-modular-and-generalizable-recursive.md) — Modular harness evolution localizes credit assignment to five runtime functions; benchmark-disjoint evolution yields transfer across two related coding/terminal domains and three backbones.
+- [Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement](wiki/self-improving-agents/liu-2026-recursive-self-deterioration-when-coupled.md) — A local dynamical model and controlled experiments show that feedback mechanisms that improve independently can amplify error when coupled, even as proxy evaluation improves.
+- [Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement](wiki/self-improving-agents/li-2026-ruler-si-noise-calibrated-adaptive-validation.md) — Adaptive paired evaluation reallocates validation effort from clear to uncertain candidates and selects revisions with uncertainty-aware lower bounds.
+- [Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone](wiki/self-improving-agents/bahloul-2026-memory-self-play-self-evolving-memory.md) — A shared RL policy co-trains memory writing, grounded question proposing and solving on raw dialogues, with marked backbone and memory-interface dependence.
+- [Continual Self-Improvement for Personal Agents](wiki/self-improving-agents/modelscope-2026-continual-self-improvement-for-personal.md) — Shared proposer/solver GRPO learns from executable self-generated tasks, with separate personal history adaptation; mean gains coexist with domain and individual regressions.
 
 ## Added December 30, 2026 — recovery and new backfill
 
@@ -73,7 +82,7 @@ Originally published in [PR #6](https://github.com/DrSquare/ReflectiveLoop/pull/
 - [MCE](wiki/self-improving-agents/ye-2026-meta-context-engineering-via-agentic.md) — MCE evolves the instructions and code that build context, then executes those skills to produce context artifacts, while keeping model weights frozen.
 - [Darwin Godel Machine](wiki/self-improving-agents/zhang-2025-darwin-godel-machine-open-ended.md) — The Darwin Godel Machine evolves a population of coding agents that modify their own implementations, retaining useful stepping stones under empirical evaluation.
 
-The four original papers are [Meta-Harness](wiki/self-improving-agents/lee-2026-meta-harness-end-to-end.md), [Hyperagents](wiki/self-improving-agents/zhang-2026-hyperagents.md), [SIA](wiki/self-improving-agents/hebbar-2026-sia-self-improving-ai.md), and [CoSkill](wiki/self-improving-agents/feng-2026-coskill-joint-reinforcement.md). Their PDF-grounded corrections from PR #2 are now integrated into main. PR #4 merged into the PR #2 branch; AutoSaddler's initial entry merged through PR #3 and its full-text corrections are preserved under the same stem. Live state checked September 21: PRs #2 and #5 are closed and merged; the new scan starts from main without importing pending branches. EnvHarness and Dream-RSI have now been recovered from their reviewed exact PDFs; Procedural Graphs remains pending in draft PR #12.
+The four original papers are [Meta-Harness](wiki/self-improving-agents/lee-2026-meta-harness-end-to-end.md), [Hyperagents](wiki/self-improving-agents/zhang-2026-hyperagents.md), [SIA](wiki/self-improving-agents/hebbar-2026-sia-self-improving-ai.md), and [CoSkill](wiki/self-improving-agents/feng-2026-coskill-joint-reinforcement.md). Their PDF-grounded corrections from PR #2 are now integrated into main. PR #4 merged into the PR #2 branch; AutoSaddler's initial entry merged through PR #3 and its full-text corrections are preserved under the same stem. Live state checked September 21: PRs #2 and #5 are closed and merged; the new scan starts from main without importing pending branches. EnvHarness and Dream-RSI have now been recovered from their reviewed exact PDFs; Procedural Graphs has now been recovered on a fresh main-based ingestion branch; the older draft PR #12 is preserved as a historical checkpoint.
 
 ## Daily scan
 

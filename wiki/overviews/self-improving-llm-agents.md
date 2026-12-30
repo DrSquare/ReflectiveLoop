@@ -190,3 +190,15 @@ These papers broaden operational and diagnostic controls without resolving the H
 - [[self-improving-agents/srikanth-2026-recursive-self-improvement-of-ai]] — Seven accepted research-agent rewrites transfer to separate benchmarks, but matched ignition test finds no advantage for evolved outer optimizer. [PDF](https://arxiv.org/pdf/2609.26457v1#page=1).
 
 - [[self-improving-agents/xu-2026-do-better-answers-make-better]] — Matched factual-rehearsal control shows large direct-answer gains but compositional losses and no convincing faster subsequent learning. [PDF](https://arxiv.org/pdf/2612.42271v1#page=1).
+
+[[self-improving-agents/lu-2026-procedural-graphs-self-evolving-execution]] (Procedural Graphs; September 8 submission, reviewed September 20; admitted December 30) persists execution transitions and edge advice. A two-hop neighborhood becomes generated guidance at each solver step; a fixed refiner proposes edits from training traces, while structural screening and a separate validation gate decide retention. This differs from SE-GoS's graph for retrieving unchanged skills and from learning the editing role itself. The graph stays frozen within episodes and during testing. [PDF §§3–4, pp. 3–6](https://arxiv.org/pdf/2609.09153v1#page=3)
+
+- [[self-improving-agents/wu-2026-modularrsi-modular-and-generalizable-recursive]] — Modular harness evolution localizes credit assignment to five runtime functions; benchmark-disjoint evolution yields transfer across two related coding/terminal domains and three backbones. [Pinned PDF](https://arxiv.org/pdf/2609.14857v2).
+
+- [[self-improving-agents/liu-2026-recursive-self-deterioration-when-coupled]] — A local dynamical model and controlled experiments show that feedback mechanisms that improve independently can amplify error when coupled, even as proxy evaluation improves. [Pinned PDF](https://arxiv.org/pdf/2612.31822v1).
+
+- [[self-improving-agents/li-2026-ruler-si-noise-calibrated-adaptive-validation]] — Adaptive paired evaluation reallocates validation effort from clear to uncertain candidates and selects revisions with uncertainty-aware lower bounds. [Pinned PDF](https://arxiv.org/pdf/2612.43788v1).
+
+- [[self-improving-agents/bahloul-2026-memory-self-play-self-evolving-memory]] — A shared RL policy co-trains memory writing, grounded question proposing and solving on raw dialogues, with marked backbone and memory-interface dependence. [Pinned PDF](https://arxiv.org/pdf/2612.43997v1).
+
+- [[self-improving-agents/modelscope-2026-continual-self-improvement-for-personal]] — Shared proposer/solver GRPO learns from executable self-generated tasks, with separate personal history adaptation; mean gains coexist with domain and individual regressions. [Pinned PDF](https://arxiv.org/pdf/2612.46397v1).

@@ -28,75 +28,51 @@
     "attempt_date_utc": "2026-12-30",
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
-    "status": "partial_backfill_recovery",
-    "publication_status": "validated_batch_on_branch_when_this_commit_is_visible",
+    "status": "partial_backfill_review",
+    "publication_status": "validated_batch_on_branch_when_visible",
     "merge_status": "verify_live_PR_and_default_branch",
     "admitted": [
       {
-        "id": "2609.14858",
-        "version": "2609.14858v1",
-        "stem": "zheng-2026-dream-rsi-recursive-self-improvement",
+        "id": "2609.09153",
+        "version": "2609.09153v1",
+        "stem": "lu-2026-procedural-graphs-self-evolving-execution",
         "change": "exact_PDF_recovery"
       },
       {
-        "id": "2608.19880",
-        "version": "2608.19880v1",
-        "stem": "huang-2026-envharness-awakening-static-worlds-for",
-        "change": "exact_PDF_recovery"
-      },
-      {
-        "id": "2610.34386",
-        "version": "2610.34386v1",
-        "stem": "wang-2026-paretorsi-gym-can-ai-agents",
-        "change": "exact_PDF_recovery"
-      },
-      {
-        "id": "2610.23344",
-        "version": "2610.23344v2",
-        "stem": "lin-2026-language-models-learn-to-improve",
-        "change": "exact_PDF_recovery"
-      },
-      {
-        "id": "2603.02203",
-        "version": "2603.02203v2",
-        "stem": "liao-2026-tool-verification-for-test-time",
-        "change": "exact_PDF_recovery"
-      },
-      {
-        "id": "2606.01779",
-        "version": "2606.01779v1",
-        "stem": "chen-2026-harnessforge-joint-harness-and-policy",
-        "change": "exact_PDF_recovery"
-      },
-      {
-        "id": "2612.44208",
-        "version": "2612.44208v1",
-        "stem": "zhang-2026-memdist-memory-guided-self-distillation",
+        "id": "2609.14857",
+        "version": "2609.14857v2",
+        "stem": "wu-2026-modularrsi-modular-and-generalizable-recursive",
         "change": "new_backfill_fulltext_review"
       },
       {
-        "id": "2610.35434",
-        "version": "2610.35434v1",
-        "stem": "tao-2026-skill-recursive-self-improvement-for",
+        "id": "2612.31822",
+        "version": "2612.31822v1",
+        "stem": "liu-2026-recursive-self-deterioration-when-coupled",
         "change": "new_backfill_fulltext_review"
       },
       {
-        "id": "2609.26457",
-        "version": "2609.26457v1",
-        "stem": "srikanth-2026-recursive-self-improvement-of-ai",
+        "id": "2612.43788",
+        "version": "2612.43788v1",
+        "stem": "li-2026-ruler-si-noise-calibrated-adaptive-validation",
         "change": "new_backfill_fulltext_review"
       },
       {
-        "id": "2612.42271",
-        "version": "2612.42271v1",
-        "stem": "xu-2026-do-better-answers-make-better",
+        "id": "2612.43997",
+        "version": "2612.43997v1",
+        "stem": "bahloul-2026-memory-self-play-self-evolving-memory",
+        "change": "new_backfill_fulltext_review"
+      },
+      {
+        "id": "2612.46397",
+        "version": "2612.46397v1",
+        "stem": "modelscope-2026-continual-self-improvement-for-personal",
         "change": "new_backfill_fulltext_review"
       }
     ],
     "watermark_advanced": false,
-    "coverage_note": "Six exact-PDF recoveries plus four newly reviewed papers; full primary metadata query returned 910 records, title/category triage only; broad fulltext coverage incomplete and watermark unchanged.",
-    "branch": "codex/reflectiveloop-backfill-2026-12-30",
-    "base_commit": "0a6478ae0b4b2027af713878070c1eeeda1ba646"
+    "coverage_note": "Six reviewed exact PDFs, including prior Procedural Graphs draft; five priority queue items resolved. Incremental metadata query returned zero records, other review candidates and revisions remain. Two oversized binary blockers unchanged.",
+    "branch": "codex/reflectiveloop-daily-2026-12-30",
+    "base_commit": "90175d17a1a9111b0fea759d517643d7821371ef"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -236,24 +212,6 @@
       "retry_result": "Prior bundle/provenance inspected; shell push dry-run still unauthenticated; preserved base64 size exceeds 16 MiB. No oversized request or byte modification attempted.",
       "last_checked_utc": "2026-09-21T20:50:42Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
-    },
-    {
-      "id": "2609.09153",
-      "version": "2609.09153v1",
-      "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
-      "stem": "lu-2026-procedural-graphs-self-evolving-execution",
-      "url": "https://arxiv.org/pdf/2609.09153v1",
-      "bytes": 5653711,
-      "pages": 36,
-      "sha256": "90ffc33b32c009846a183edab09b521cde4d5342ccbfafa71cd00bd2186ddb9a",
-      "git_blob": "bfa0a1d0afe173cbbce74faefcd8e8b8f8e5ff80",
-      "base64_payload_bytes": 7538284,
-      "status": "reviewed_bundle_in_PR12; expected_blob_invalid_422; no_admission",
-      "draft_bundle_url": "https://github.com/DrSquare/ReflectiveLoop/blob/codex/procedural-graphs-pending-2026-09-20/agenda/llm-wiki-ops/pending-ingestions/lu-2026-procedural-graphs-self-evolving-execution.json",
-      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/12",
-      "blocker_category": "transport",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
-      "retry_result": "Live draft head unchanged; exact PDF absent. Existing manual browser-upload work left untouched; no duplicate branch admission."
     }
   ],
   "scan_history": [
@@ -352,6 +310,82 @@
           "change": "upgrade_existing_main_abstract_entry"
         }
       ]
+    },
+    {
+      "attempt_date_utc": "2026-12-30",
+      "coverage_start_utc": "2026-09-04T15:04:36+00:00",
+      "coverage_cutoff_utc": null,
+      "status": "partial_backfill_recovery",
+      "publication_status": "published_and_verified_main",
+      "merge_status": "merged",
+      "admitted": [
+        {
+          "id": "2609.14858",
+          "version": "2609.14858v1",
+          "stem": "zheng-2026-dream-rsi-recursive-self-improvement",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2608.19880",
+          "version": "2608.19880v1",
+          "stem": "huang-2026-envharness-awakening-static-worlds-for",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2610.34386",
+          "version": "2610.34386v1",
+          "stem": "wang-2026-paretorsi-gym-can-ai-agents",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2610.23344",
+          "version": "2610.23344v2",
+          "stem": "lin-2026-language-models-learn-to-improve",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2603.02203",
+          "version": "2603.02203v2",
+          "stem": "liao-2026-tool-verification-for-test-time",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2606.01779",
+          "version": "2606.01779v1",
+          "stem": "chen-2026-harnessforge-joint-harness-and-policy",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2612.44208",
+          "version": "2612.44208v1",
+          "stem": "zhang-2026-memdist-memory-guided-self-distillation",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2610.35434",
+          "version": "2610.35434v1",
+          "stem": "tao-2026-skill-recursive-self-improvement-for",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2609.26457",
+          "version": "2609.26457v1",
+          "stem": "srikanth-2026-recursive-self-improvement-of-ai",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2612.42271",
+          "version": "2612.42271v1",
+          "stem": "xu-2026-do-better-answers-make-better",
+          "change": "new_backfill_fulltext_review"
+        }
+      ],
+      "watermark_advanced": false,
+      "coverage_note": "Six exact-PDF recoveries plus four newly reviewed papers; full primary metadata query returned 910 records, title/category triage only; broad fulltext coverage incomplete and watermark unchanged.",
+      "branch": "codex/reflectiveloop-backfill-2026-12-30",
+      "base_commit": "0a6478ae0b4b2027af713878070c1eeeda1ba646",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/15",
+      "merge_commit": "f087aebe7eb12f137fdcac494d971c8391df0be1"
     }
   ],
   "manual_ingestions": [
@@ -421,17 +455,8 @@
   "pending_prs": [
     {
       "number": 12,
-      "head": "070eea916492732bb7c0d006a5e94fdfaebda425",
       "branch": "codex/procedural-graphs-pending-2026-09-20",
-      "base": "main",
-      "status": "draft_exact_PDF_absent; preserved_manual_browser_work; do_not_merge"
-    },
-    {
-      "number": 13,
-      "branch": "codex/paper-scan-2026-09-21",
-      "base": "main",
-      "publication_commit": "1c954198a9a176b00952906455b1e0dd39a9d3e7",
-      "status": "complete_ingestion_published; pending_final_exact_head_revalidation"
+      "status": "historical_draft_preserved; exact reviewed PDF and rebased notes recovered in new branch; do not merge stale draft"
     }
   ],
   "duplicate_pending_this_scan": [
@@ -512,13 +537,13 @@
     }
   ],
   "live_repository_snapshot": {
-    "checked_date_utc": "2026-09-21",
+    "checked_date_utc": "2026-12-30",
     "default_branch": "main",
-    "head": "6608e1c5e0a2a0109a242c2d02f80ca0247b35ed",
+    "head": "90175d17a1a9111b0fea759d517643d7821371ef",
     "open_prs_before_this_checkpoint": [
       12
     ],
-    "note": "21 admitted papers before this addition. PR2/5/6/8/9 integrated; PR10/11 are merged preservation checkpoints, not admissions."
+    "note": "32 admitted before this scan; #15/16/17 merged."
   },
   "scan_attempt_history": [
     {
@@ -559,6 +584,26 @@
       "last_verified_bytes_utc": "2026-09-16T00:00:00+00:00",
       "resolved_date": "2026-09-21",
       "resolution": "Fresh exact PDF hash matches; existing Git blob accepted in tree; full admission re-reviewed and prepared."
+    },
+    {
+      "id": "2609.09153",
+      "version": "2609.09153v1",
+      "title": "Procedural Graphs: Self-Evolving Execution Structures for LLM Agents",
+      "stem": "lu-2026-procedural-graphs-self-evolving-execution",
+      "url": "https://arxiv.org/pdf/2609.09153v1",
+      "bytes": 5653711,
+      "pages": 36,
+      "sha256": "90ffc33b32c009846a183edab09b521cde4d5342ccbfafa71cd00bd2186ddb9a",
+      "git_blob": "bfa0a1d0afe173cbbce74faefcd8e8b8f8e5ff80",
+      "base64_payload_bytes": 7538284,
+      "status": "reviewed_bundle_in_PR12; expected_blob_invalid_422; no_admission",
+      "draft_bundle_url": "https://github.com/DrSquare/ReflectiveLoop/blob/codex/procedural-graphs-pending-2026-09-20/agenda/llm-wiki-ops/pending-ingestions/lu-2026-procedural-graphs-self-evolving-execution.json",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/12",
+      "blocker_category": "transport",
+      "last_checked_utc": "2026-09-21T20:50:42Z",
+      "retry_result": "Live draft head unchanged; exact PDF absent. Existing manual browser-upload work left untouched; no duplicate branch admission.",
+      "resolved_date": "2026-12-30",
+      "resolution": "Hash-matched exact PDF recovered and published on fresh validated branch when visible; previous draft PR unchanged."
     }
   ],
   "backfill_2026_12_30": {
@@ -572,10 +617,10 @@
     "classification_counts": {
       "scope_screen_candidate": 596,
       "admitted_revision_comparison_needed": 3,
-      "priority_fulltext_review": 34,
+      "priority_fulltext_review": 29,
       "metadata_only_scope_screen": 268,
       "admitted_pinned_version": 8,
-      "pending_pdf_recovery": 1
+      "admitted_reviewed_exact_pdf": 6
     },
     "published_month_counts": {
       "2026-09": 159,
@@ -584,6 +629,12 @@
       "2026-12": 263
     },
     "status": "metadata_query_complete_fulltext_review_partial",
-    "notes": "All returned primary metadata saved; title/category triage only, not claims of relevance or admission. Prioritize explicit full-text queue and scoped candidates, plus existing missing PDFs. This query covers submissions, not all revisions or all conferences; continue variant queries and revision checks. Retain successful watermark until coverage/admission publishing succeeds."
+    "notes": "All returned primary metadata saved; title/category triage only, not claims of relevance or admission. Prioritize explicit full-text queue and scoped candidates, plus existing missing PDFs. This query covers submissions, not all revisions or all conferences; continue variant queries and revision checks. Retain successful watermark until coverage/admission publishing succeeds.",
+    "recent_window": {
+      "start_utc": "2026-12-30T12:04:00Z",
+      "end_utc": "2026-12-30T16:00:00Z",
+      "same_query_returned_total": 0,
+      "note": "arXiv Atom submissions; not independent revision/conference scan"
+    }
   }
 }
