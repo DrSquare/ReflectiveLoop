@@ -50,7 +50,7 @@ def build_catalog() -> str:
         for page in pages:
             title = read_title(page)
             rel = page.relative_to(REPO_ROOT)
-            lines.append(f"- [{title}]({rel})")
+            lines.append(f"- [{title}]({rel.as_posix()})")
         lines.append("")
 
     return "\n".join(lines).rstrip() + "\n"

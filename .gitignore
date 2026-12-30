@@ -6,3 +6,6 @@
 # Dashboard build output (generated from committed manifest and wiki)
 dashboard/dist/
 dashboard/__pycache__/
+
+# Local Netlify project linkage, never version credentials or site state
+.netlify/

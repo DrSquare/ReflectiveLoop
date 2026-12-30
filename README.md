@@ -6,7 +6,7 @@ Start with the [generated catalog](index.md), [overview](wiki/overviews/self-imp
 
 ## Research dashboard
 
-The [dashboard](dashboard/README.md) provides a searchable, topic-classified public catalog of admitted papers with summaries, methods, results, limitations and source links. Run python dashboard/build.py locally, then open dashboard/dist/index.html; Netlify settings in netlify.toml build the same public-only catalog from main. New papers appear immediately, with unreviewed topic labels explicitly marked pending. qmd remains the project-local semantic search engine.
+The [live ReflectiveLoop Research Atlas](https://reflective-loop-research.netlify.app/) ([dashboard source and build instructions](dashboard/README.md)) provides a searchable, topic-classified public catalog of admitted papers with summaries, methods, results, limitations and source links. Run python dashboard/build.py locally, then open dashboard/dist/index.html; Netlify settings in netlify.toml build the same public-only catalog from main. The daily scan republishes changed admitted content to the existing production site. New papers appear immediately, with unreviewed topic labels explicitly marked pending. qmd remains the project-local semantic search engine.
 
 ## Search with qmd
 
