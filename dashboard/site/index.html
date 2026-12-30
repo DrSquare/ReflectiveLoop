@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ReflectiveLoop: an evidence-grounded literature explorer for self-improving AI agents, skills, harnesses and models.">
+  <meta name="theme-color" content="#182e48">
+  <title>ReflectiveLoop | Research atlas</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="papers.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#papers">Skip to papers</a>
+<header class="topbar">
+  <div class="brand"><svg viewBox="0 0 40 40" aria-hidden="true"><path d="M8 20a12 12 0 0 1 21-8l4-4v12H21l4-4a7 7 0 0 0-12 4M32 20a12 12 0 0 1-21 8l-4 4V20h12l-4 4a7 7 0 0 0 12-4" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg><div>Reflective<span>Loop</span><small>Research atlas</small></div></div>
+  <nav aria-label="Primary"><a href="#topics">Topic map</a><a href="#papers">Paper library</a><a href="https://github.com/DrSquare/ReflectiveLoop" target="_blank" rel="noopener noreferrer" class="gitlink">GitHub repository <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main>
+  <section class="hero">
+    <div class="intro"><p class="kicker"><span class="dot"></span> PDF-grounded literature review</p><h1>How AI agents<br>learn to improve.</h1><p>A structured map of recursive self-improvement, from editable harnesses and skill libraries to model training, experience, and the evidence that separates better performance from better learning.</p></div>
+    <div class="hero-side"><svg class="loop-mark" viewBox="0 0 360 230" role="img" aria-label="An improvement loop connecting observe, reflect, adapt and evaluate">
+      <defs><marker id="arrow" markerWidth="9" markerHeight="9" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#577e96" stroke-width="1.4" /></marker></defs>
+      <path d="M180 42 C253 42 301 70 301 114" fill="none" stroke="#577e96" stroke-width="2" marker-end="url(#arrow)"/><path d="M301 114 C301 169 245 193 180 193" fill="none" stroke="#577e96" stroke-width="2" marker-end="url(#arrow)"/><path d="M180 193 C107 193 59 165 59 114" fill="none" stroke="#577e96" stroke-width="2" marker-end="url(#arrow)"/><path d="M59 114 C59 65 115 42 180 42" fill="none" stroke="#577e96" stroke-width="2" marker-end="url(#arrow)"/>
+      <circle cx="180" cy="42" r="9" fill="#0f766e"/><circle cx="301" cy="114" r="9" fill="#0f766e"/><circle cx="180" cy="193" r="9" fill="#0f766e"/><circle cx="59" cy="114" r="9" fill="#0f766e"/><circle cx="180" cy="116" r="48" fill="#213a56" stroke="#6fa5ac" stroke-width="1.5"/>
+      <text x="180" y="111" text-anchor="middle" fill="#ecf5f6" font-size="13" font-weight="700">Learning</text><text x="180" y="129" text-anchor="middle" fill="#a8c4d1" font-size="12">to improve</text>
+      <text x="180" y="22" text-anchor="middle" fill="#c4d7e4" font-size="14">Observe</text><text x="320" y="118" fill="#c4d7e4" font-size="14">Reflect</text><text x="180" y="215" text-anchor="middle" fill="#c4d7e4" font-size="14">Adapt</text><text x="38" y="118" text-anchor="end" fill="#c4d7e4" font-size="14">Evaluate</text>
+    </svg><p class="chart-note">A conceptual loop, not a claim of guaranteed improvement.</p></div>
+  </section>
+  <section class="metrics" aria-label="Catalog statistics">
+    <div><strong id="paperCount">—</strong><span>Admitted papers</span><small>All pinned to exact PDFs</small></div>
+    <div><strong id="topicCount">—</strong><span>Primary topics</span><small>Curated mechanism taxonomy</small></div>
+    <div><strong id="trainingCount">—</strong><span>Weight-adapting studies</span><small>Trained + mixed adaptation</small></div>
+    <div><strong id="latestDate" class="date-metric">—</strong><span>Latest PDF retrieval</span><small>Catalog refresh, not publication date</small></div>
+  </section>
+  <section class="topic-section" id="topics">
+    <div class="section-heading"><div><h2>Topic map</h2><p>Select a research mechanism to explore its evidence.</p></div><button class="outline" id="allTopics">Show all papers</button></div>
+    <div id="topicGrid" class="topic-grid"></div>
+    <p class="caption">Each paper has one primary topic; secondary tags may overlap. Counts describe the catalog, not the relative effectiveness of methods.</p>
+  </section>
+  <section class="library" id="papers">
+    <div class="section-heading"><div><h2>Paper library</h2><p>Search the curated summaries and compare methods, results and limitations.</p></div><a class="outline" href="https://github.com/DrSquare/ReflectiveLoop/blob/main/index.md" target="_blank" rel="noopener noreferrer">Full wiki index ↗</a></div>
+    <div class="filters">
+      <label class="search-wrap"><span class="sr-only">Search papers</span><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="6.4"/><path d="m15 15 5 5"/></svg><input id="query" type="search" placeholder="Search paper, method, author, or result…" autocomplete="off"></label>
+      <label class="filter"><span>Adaptation</span><select id="mode"><option value="all">All modes</option><option value="frozen">Frozen model</option><option value="trained">Weights trained</option><option value="mixed">Mixed adaptation</option><option value="unknown">Unclassified</option></select></label>
+      <label class="filter"><span>Sort</span><select id="sort"><option value="recent">Recently added</option><option value="version">arXiv ID (newest)</option><option value="title">Title A–Z</option><option value="relevance">Relevance</option></select></label>
+      <button class="outline" id="savedFilter" aria-pressed="false">☆ Saved</button><button class="text-button" id="reset">Reset</button>
+    </div>
+    <div id="activeFilter" class="filter-status" aria-live="polite"></div>
+    <div class="paper-layout">
+      <div class="list-panel"><div id="list" role="list" aria-label="Papers"></div><div id="empty" hidden><h3>No matching papers</h3><p>Try a shorter query or reset the filters.</p><button id="emptyReset" class="outline">Reset filters</button></div></div>
+      <article id="detail" class="detail-panel" aria-label="Selected paper" tabindex="-1"><p>Select a paper to read its evidence.</p></article>
+    </div>
+  </section>
+  <section class="synthesis">
+    <div><h2>From papers to research questions</h2><p>The knowledge base connects exact paper evidence to concepts and open questions. Start here if you want more than a paper list.</p></div>
+    <a href="https://github.com/DrSquare/ReflectiveLoop/blob/main/wiki/overviews/self-improving-llm-agents.md" target="_blank" rel="noopener noreferrer">Mechanism overview <span>Compare agents, harnesses and skill libraries ↗</span></a>
+    <a href="https://github.com/DrSquare/ReflectiveLoop/blob/main/wiki/concepts/evaluating-self-improvement.md" target="_blank" rel="noopener noreferrer">Evaluation boundaries <span>Feedback, selection and held-out transfer ↗</span></a>
+    <a href="https://github.com/DrSquare/ReflectiveLoop/blob/main/wiki/questions/does-a-modifiable-meta-procedure-improve-skill-library-co-training.md" target="_blank" rel="noopener noreferrer">Open research question <span>Modifiable meta-procedures and co-training ↗</span></a>
+  </section>
+</main>
+<footer><div><strong>ReflectiveLoop</strong> <span>by Minha Hwang (DrSquare)</span></div><p>Built from admitted public wiki notes. This is a research index, not benchmark reproduction. Browser keyword search; qmd remains on-device. Saved papers remain in this browser.</p><a href="https://github.com/DrSquare/ReflectiveLoop" target="_blank" rel="noopener noreferrer">Source repository ↗</a></footer>
+<noscript><p class="noscript">JavaScript is required for the interactive library. Read the <a href="https://github.com/DrSquare/ReflectiveLoop/blob/main/index.md">full wiki index</a>.</p></noscript>
+</body></html>

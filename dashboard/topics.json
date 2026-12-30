@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "description": "Primary classification is the dominant mechanism or research contribution; secondary tags overlap. Adaptation mode: frozen (model parameters unchanged), trained (primarily weight adaptation), mixed (explicit joint model/external-artifact evolution or both frozen and trained arms). Unclassified is a review queue, not a method.",
+  "topics": [
+    {
+      "id": "harness",
+      "name": "Harness evolution",
+      "description": "Optimizing executable runtimes, prompts, tools and agent controllers."
+    },
+    {
+      "id": "skills",
+      "name": "Skills & meta-procedures",
+      "description": "Reusable skills, retrieval graphs and learned or editable improvement procedures."
+    },
+    {
+      "id": "weights",
+      "name": "Model training & co-evolution",
+      "description": "SFT, RL, self-distillation and interactions between policy weights and scaffolds."
+    },
+    {
+      "id": "memory",
+      "name": "Memory & experience",
+      "description": "State, context and trajectory feedback as persistent adaptation."
+    },
+    {
+      "id": "environment",
+      "name": "Environment & curricula",
+      "description": "Changing task generation, worlds and training experience."
+    },
+    {
+      "id": "research",
+      "name": "Research automation",
+      "description": "Agents improving research, code generation and scientific discovery."
+    },
+    {
+      "id": "evaluation",
+      "name": "Evaluation & limits",
+      "description": "Validation design, feedback failure and second-order improvement tests."
+    },
+    {
+      "id": "unclassified",
+      "name": "Classification pending",
+      "description": "New admitted papers awaiting topic review."
+    }
+  ],
+  "papers": {
+    "lee-2026-meta-harness-end-to-end": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "harness search",
+        "selection",
+        "program synthesis"
+      ]
+    },
+    "zhang-2026-hyperagents": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "meta-agent",
+        "editable improver",
+        "evolution"
+      ]
+    },
+    "hebbar-2026-sia-self-improving-ai": {
+      "topic": "weights",
+      "mode": "mixed",
+      "tags": [
+        "harness",
+        "weight updates",
+        "feedback"
+      ]
+    },
+    "feng-2026-coskill-joint-reinforcement": {
+      "topic": "skills",
+      "mode": "mixed",
+      "tags": [
+        "joint RL",
+        "meta-skill",
+        "reasoner"
+      ]
+    },
+    "ye-2026-meta-context-engineering-via-agentic": {
+      "topic": "memory",
+      "mode": "frozen",
+      "tags": [
+        "context engineering",
+        "skills",
+        "artifact evolution"
+      ]
+    },
+    "xu-2026-adapting-the-interface-not-the": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "runtime intervention",
+        "transfer",
+        "failure traces"
+      ]
+    },
+    "zhang-2026-self-harness-harnesses-that-improve": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "self-editing",
+        "regression gate",
+        "selection"
+      ]
+    },
+    "wei-2026-evo-harness-context-to-harness": {
+      "topic": "skills",
+      "mode": "frozen",
+      "tags": [
+        "skill compilation",
+        "failure traces",
+        "task stream"
+      ]
+    },
+    "karten-2026-prime-agent-a-self-improving": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "persistent runtime",
+        "context",
+        "recursive agents"
+      ]
+    },
+    "yang-2026-skillforge-evolving-verifiable-skills-for": {
+      "topic": "skills",
+      "mode": "mixed",
+      "tags": [
+        "GRPO",
+        "skill verification",
+        "skill evolution"
+      ]
+    },
+    "fu-2026-self-play-meets-skill-evolution": {
+      "topic": "skills",
+      "mode": "mixed",
+      "tags": [
+        "self-play",
+        "search",
+        "policy learning"
+      ]
+    },
+    "zhang-2025-darwin-godel-machine-open-ended": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "evolution",
+        "coding agents",
+        "self-editing"
+      ]
+    },
+    "fu-2026-se-gos-self-evolving-graph": {
+      "topic": "skills",
+      "mode": "frozen",
+      "tags": [
+        "skill retrieval",
+        "graph",
+        "descriptions"
+      ]
+    },
+    "li-2026-skilladam-stable-and-efficient-skill": {
+      "topic": "skills",
+      "mode": "frozen",
+      "tags": [
+        "issue history",
+        "edit budget",
+        "stability"
+      ]
+    },
+    "gao-2026-experience-funnel-a-state-policy": {
+      "topic": "weights",
+      "mode": "mixed",
+      "tags": [
+        "state consolidation",
+        "experience",
+        "policy"
+      ]
+    },
+    "zhang-2026-harnesscompass-guiding-automatic-harness-evolution": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "transfer",
+        "generalization",
+        "trace feedback"
+      ]
+    },
+    "lou-2026-autoharness-improving-llm-agents-by": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "code policy",
+        "verifiers",
+        "program search"
+      ]
+    },
+    "park-2026-autosaddler-automatic-harness-optimization-with": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "execution traces",
+        "durable updates",
+        "harness optimization"
+      ]
+    },
+    "li-2026-auto-recsys-harnessing-autonomous-research": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "recommendation",
+        "research playbook",
+        "industrial case"
+      ]
+    },
+    "yue-2026-ecdysis-efficient-and-effective-training": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "failure aggregation",
+        "diagnosis",
+        "transfer"
+      ]
+    },
+    "lin-2026-stellar-colosseum-a-many-agent": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "mathematics",
+        "multi-agent",
+        "inference-time"
+      ]
+    },
+    "yu-2026-co-evolving-harnesses-and-models": {
+      "topic": "weights",
+      "mode": "mixed",
+      "tags": [
+        "LoRA",
+        "localized correction",
+        "harness compatibility"
+      ]
+    },
+    "zheng-2026-dream-rsi-recursive-self-improvement": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "replay",
+        "search controller",
+        "discovery"
+      ]
+    },
+    "huang-2026-envharness-awakening-static-worlds-for": {
+      "topic": "environment",
+      "mode": "mixed",
+      "tags": [
+        "environment adaptation",
+        "verification",
+        "skills",
+        "RL"
+      ]
+    },
+    "wang-2026-paretorsi-gym-can-ai-agents": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "data curation",
+        "LoRA SFT",
+        "multi-domain"
+      ]
+    },
+    "lin-2026-language-models-learn-to-improve": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "research world model",
+        "RL",
+        "surrogate reward"
+      ]
+    },
+    "liao-2026-tool-verification-for-test-time": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "test-time RL",
+        "GRPO",
+        "tool verification"
+      ]
+    },
+    "chen-2026-harnessforge-joint-harness-and-policy": {
+      "topic": "weights",
+      "mode": "mixed",
+      "tags": [
+        "harness-policy pairs",
+        "LoRA",
+        "compatibility"
+      ]
+    },
+    "zhang-2026-memdist-memory-guided-self-distillation": {
+      "topic": "weights",
+      "mode": "mixed",
+      "tags": [
+        "memory",
+        "distillation",
+        "validation"
+      ]
+    },
+    "tao-2026-skill-recursive-self-improvement-for": {
+      "topic": "skills",
+      "mode": "frozen",
+      "tags": [
+        "self-editable meta-skill",
+        "review",
+        "SkillsBench"
+      ]
+    },
+    "srikanth-2026-recursive-self-improvement-of-ai": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "code evolution",
+        "ignition test",
+        "evaluation"
+      ]
+    },
+    "xu-2026-do-better-answers-make-better": {
+      "topic": "evaluation",
+      "mode": "trained",
+      "tags": [
+        "self-generated data",
+        "reconstruction",
+        "learning-to-improve"
+      ]
+    }
+  }
+}
