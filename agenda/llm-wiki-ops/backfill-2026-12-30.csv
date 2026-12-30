@@ -12,7 +12,7 @@ canonical_id,version,published_utc,updated_utc,primary_category,title,status,pri
 2609.08919,2609.08919v1,2026-09-08T15:48:11Z,2026-09-08T15:48:11Z,cs.CL,Experience Funnel: A State-Policy Alternating Loop for Self-Evolving Agents,admitted_pinned_version,https://arxiv.org/abs/2609.08919v1
 2609.08944,2609.08944v1,2026-09-08T16:04:45Z,2026-09-08T16:04:45Z,cs.AI,SkillAdam: Stable and Efficient Skill Evolution for Agents,admitted_pinned_version,https://arxiv.org/abs/2609.08944v1
 2609.09113,2609.09113v2,2026-09-08T17:45:09Z,2026-09-11T04:21:12Z,cs.AI,SAEScientist-Bench: Can AI Agents Conduct Autonomous SAE Interpretability Research?,metadata_only_scope_screen,https://arxiv.org/abs/2609.09113v2
-2609.09153,2609.09153v1,2026-09-08T17:59:41Z,2026-09-08T17:59:41Z,cs.AI,Procedural Graphs: Self-Evolving Execution Structures for LLM Agents,pending_pdf_recovery,https://arxiv.org/abs/2609.09153v1
+2609.09153,2609.09153v1,2026-09-08T17:59:41Z,2026-09-08T17:59:41Z,cs.AI,Procedural Graphs: Self-Evolving Execution Structures for LLM Agents,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2609.09153v1
 2609.09646,2609.09646v2,2026-09-09T03:00:03Z,2026-09-20T13:35:13Z,cs.AI,RobustSGPO: Search-Space Control for Agent Harness Evolution,scope_screen_candidate,https://arxiv.org/abs/2609.09646v2
 2611.18615,2611.18615v1,2026-09-09T05:50:25Z,2026-09-09T05:50:25Z,cs.CL,Self-Evolving Dual-Role Deliberation for Medication Recommendation from Clinical Records,scope_screen_candidate,https://arxiv.org/abs/2611.18615v1
 2609.10121,2609.10121v2,2026-09-09T13:00:00Z,2026-09-10T11:47:45Z,q-bio.QM,ADMET-EvO: a self-evolving scientific agent for sustained research across heterogeneous tasks,metadata_only_scope_screen,https://arxiv.org/abs/2609.10121v2
@@ -22,7 +22,7 @@ canonical_id,version,published_utc,updated_utc,primary_category,title,status,pri
 2609.13406,2609.13406v2,2026-09-11T18:15:09Z,2026-10-29T05:38:29Z,cs.AI,Generalized Agent Iteration: One Formal Framework for Iterative Policy Improvement and Recursive Self-Improvement,scope_screen_candidate,https://arxiv.org/abs/2609.13406v2
 2609.13722,2609.13722v1,2026-09-12T05:13:57Z,2026-09-12T05:13:57Z,math.AP,Gradient self-improvement for mixed local and nonlocal parabolic equations,metadata_only_scope_screen,https://arxiv.org/abs/2609.13722v1
 2609.14260,2609.14260v1,2026-09-13T03:42:24Z,2026-09-13T03:42:24Z,eess.SY,Recursive Self-Improvement LLM Agents for Inverter Dynamic Model Identification,scope_screen_candidate,https://arxiv.org/abs/2609.14260v1
-2609.14857,2609.14857v2,2026-09-14T00:10:45Z,2026-10-09T22:22:09Z,cs.CL,ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement,priority_fulltext_review,https://arxiv.org/abs/2609.14857v2
+2609.14857,2609.14857v2,2026-09-14T00:10:45Z,2026-10-09T22:22:09Z,cs.CL,ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2609.14857v2
 2609.14858,2609.14858v2,2026-09-14T00:10:47Z,2026-10-06T09:37:58Z,cs.CL,Dream-RSI: Recursive Self-Improvement through Evolving Worlds,admitted_revision_comparison_needed,https://arxiv.org/abs/2609.14858v2
 2609.15161,2609.15161v1,2026-09-14T07:41:56Z,2026-09-14T07:41:56Z,cs.CL,EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse,scope_screen_candidate,https://arxiv.org/abs/2609.15161v1
 2609.15364,2609.15364v2,2026-09-14T10:46:40Z,2026-09-18T21:46:52Z,cs.AI,RSIAgent: Autonomous Exploration for Recursive Self-improvement in New Environments,priority_fulltext_review,https://arxiv.org/abs/2609.15364v2
@@ -804,7 +804,7 @@ canonical_id,version,published_utc,updated_utc,primary_category,title,status,pri
 2612.30523,2612.30523v1,2026-12-18T11:12:27Z,2026-12-18T11:12:27Z,cs.CV,VideoAHE: Annotation-Free Harness Evolution for Multi-Task Video Understanding,scope_screen_candidate,https://arxiv.org/abs/2612.30523v1
 2612.30693,2612.30693v1,2026-12-18T13:14:19Z,2026-12-18T13:14:19Z,cs.LG,Learning Dynamics for Feedback-Aware Recursive Self-Improvement,priority_fulltext_review,https://arxiv.org/abs/2612.30693v1
 2612.30834,2612.30834v1,2026-12-18T14:16:53Z,2026-12-18T14:16:53Z,cs.RO,ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing,metadata_only_scope_screen,https://arxiv.org/abs/2612.30834v1
-2612.31822,2612.31822v1,2026-12-19T01:26:16Z,2026-12-19T01:26:16Z,cs.AI,Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement,priority_fulltext_review,https://arxiv.org/abs/2612.31822v1
+2612.31822,2612.31822v1,2026-12-19T01:26:16Z,2026-12-19T01:26:16Z,cs.AI,Recursive Self-Deterioration: When Coupled Learning Mechanisms Undermine Self-Improvement,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2612.31822v1
 2612.31967,2612.31967v2,2026-12-19T05:36:15Z,2026-12-24T08:58:13Z,cs.AI,Organizational AGI: From Autonomous Agents to Self-Evolving Organizations,scope_screen_candidate,https://arxiv.org/abs/2612.31967v2
 2612.32082,2612.32082v1,2026-12-19T10:58:23Z,2026-12-19T10:58:23Z,cs.LG,Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents,priority_fulltext_review,https://arxiv.org/abs/2612.32082v1
 2612.32088,2612.32088v1,2026-12-19T11:36:52Z,2026-12-19T11:36:52Z,cs.AI,Lucky Runs or Real Lessons? Evidence-Gated Memory for Self-Improving Multimodal Agents,scope_screen_candidate,https://arxiv.org/abs/2612.32088v1
@@ -887,8 +887,8 @@ canonical_id,version,published_utc,updated_utc,primary_category,title,status,pri
 2612.43366,2612.43366v2,2026-12-27T08:35:54Z,2026-12-29T07:56:30Z,cs.RO,"E5prit: Explore, Envision, Execute, Evaluate, and Evolve in 4D for Robot-Use Agents",metadata_only_scope_screen,https://arxiv.org/abs/2612.43366v2
 2612.43536,2612.43536v1,2026-12-27T13:19:49Z,2026-12-27T13:19:49Z,cs.CV,Can Frozen Vision-Language Models Improve Their Own Image Quality Rankings?,metadata_only_scope_screen,https://arxiv.org/abs/2612.43536v1
 2612.43622,2612.43622v1,2026-12-27T14:16:06Z,2026-12-27T14:16:06Z,cs.RO,SAGE-PhyRUA: Physical Self-Improvement for Precision Manipulation and Force Control,metadata_only_scope_screen,https://arxiv.org/abs/2612.43622v1
-2612.43788,2612.43788v1,2026-12-27T16:53:04Z,2026-12-27T16:53:04Z,cs.LG,Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement,priority_fulltext_review,https://arxiv.org/abs/2612.43788v1
-2612.43997,2612.43997v1,2026-12-27T22:26:31Z,2026-12-27T22:26:31Z,cs.CL,Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone,priority_fulltext_review,https://arxiv.org/abs/2612.43997v1
+2612.43788,2612.43788v1,2026-12-27T16:53:04Z,2026-12-27T16:53:04Z,cs.LG,Ruler-SI: Noise-Calibrated Adaptive Validation for Agent Self-Improvement,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2612.43788v1
+2612.43997,2612.43997v1,2026-12-27T22:26:31Z,2026-12-27T22:26:31Z,cs.CL,Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2612.43997v1
 2612.44208,2612.44208v1,2026-12-28T04:11:18Z,2026-12-28T04:11:18Z,cs.LG,MemDist: Memory-Guided Self-Distillation for Recursive Agentic Post-Training,admitted_pinned_version,https://arxiv.org/abs/2612.44208v1
 2612.44287,2612.44287v1,2026-12-28T05:43:20Z,2026-12-28T05:43:20Z,cs.LG,SERAM: Self-Evolving Runtime Anomaly Detection for LLM Agents,scope_screen_candidate,https://arxiv.org/abs/2612.44287v1
 2612.44536,2612.44536v1,2026-12-28T09:27:25Z,2026-12-28T09:27:25Z,cs.CL,QCover: Coverage-Guaranteed Query Synthesis for Knowledge Self-Improvement,metadata_only_scope_screen,https://arxiv.org/abs/2612.44536v1
@@ -905,7 +905,7 @@ canonical_id,version,published_utc,updated_utc,primary_category,title,status,pri
 2612.46088,2612.46088v1,2026-12-29T07:12:14Z,2026-12-29T07:12:14Z,cs.CV,StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent,scope_screen_candidate,https://arxiv.org/abs/2612.46088v1
 2612.46234,2612.46234v1,2026-12-29T08:58:25Z,2026-12-29T08:58:25Z,cs.RO,Recursive Sim-to-Real: Co-Evolving a Simulator and a Policy through Physical Self-Improvement,scope_screen_candidate,https://arxiv.org/abs/2612.46234v1
 2612.46393,2612.46393v1,2026-12-29T11:09:12Z,2026-12-29T11:09:12Z,cs.AI,Recursive Self-Improvement for Chip Design: From AI-Assisted EDA Toward the Compute Flywheel,scope_screen_candidate,https://arxiv.org/abs/2612.46393v1
-2612.46397,2612.46397v1,2026-12-29T11:12:43Z,2026-12-29T11:12:43Z,cs.AI,Continual Self-Improvement for Personal Agents,priority_fulltext_review,https://arxiv.org/abs/2612.46397v1
+2612.46397,2612.46397v1,2026-12-29T11:12:43Z,2026-12-29T11:12:43Z,cs.AI,Continual Self-Improvement for Personal Agents,admitted_reviewed_exact_pdf,https://arxiv.org/abs/2612.46397v1
 2612.46500,2612.46500v1,2026-12-29T12:29:15Z,2026-12-29T12:29:15Z,cs.CV,A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results,metadata_only_scope_screen,https://arxiv.org/abs/2612.46500v1
 2612.46774,2612.46774v1,2026-12-29T15:13:22Z,2026-12-29T15:13:22Z,cs.RO,"Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",metadata_only_scope_screen,https://arxiv.org/abs/2612.46774v1
 2612.46970,2612.46970v1,2026-12-29T17:11:04Z,2026-12-29T17:11:04Z,cs.AI,Self-improving AI successfully performs spine interventions,scope_screen_candidate,https://arxiv.org/abs/2612.46970v1

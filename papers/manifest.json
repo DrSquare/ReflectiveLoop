@@ -458,6 +458,108 @@
       "git_blob": "c80af82124a6c67c71945c2c6ff0f7da9007f5ae",
       "retrieved_date": "2026-12-30",
       "text_extractor": "pdftotext -layout"
+    },
+    {
+      "stem": "lu-2026-procedural-graphs-self-evolving-execution",
+      "arxiv_version": "2609.09153v1",
+      "url": "https://arxiv.org/pdf/2609.09153v1",
+      "pdf_path": "papers/lu-2026-procedural-graphs-self-evolving-execution.pdf",
+      "pages": 36,
+      "bytes": 5653711,
+      "sha256": "90ffc33b32c009846a183edab09b521cde4d5342ccbfafa71cd00bd2186ddb9a",
+      "git_blob": "bfa0a1d0afe173cbbce74faefcd8e8b8f8e5ff80",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        10,
+        32
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected.",
+      "prior_review_date": "2026-09-20"
+    },
+    {
+      "stem": "wu-2026-modularrsi-modular-and-generalizable-recursive",
+      "arxiv_version": "2609.14857v2",
+      "url": "https://arxiv.org/pdf/2609.14857v2",
+      "pdf_path": "papers/wu-2026-modularrsi-modular-and-generalizable-recursive.pdf",
+      "pages": 28,
+      "bytes": 490384,
+      "sha256": "4f5592c3605821072842e7408e20d3b2c662cde5e1914f3be80239d186d8244f",
+      "git_blob": "24f5868a316f95a3652c5de7df573098598df5da",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        8
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
+    },
+    {
+      "stem": "liu-2026-recursive-self-deterioration-when-coupled",
+      "arxiv_version": "2612.31822v1",
+      "url": "https://arxiv.org/pdf/2612.31822v1",
+      "pdf_path": "papers/liu-2026-recursive-self-deterioration-when-coupled.pdf",
+      "pages": 58,
+      "bytes": 1258695,
+      "sha256": "069815e37ae1640f48e02fef38dee461d75ab7caf12bb5ffbc17311917f187af",
+      "git_blob": "da6be178bda409f3ea165e5627a704f2363be2ad",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        10
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
+    },
+    {
+      "stem": "li-2026-ruler-si-noise-calibrated-adaptive-validation",
+      "arxiv_version": "2612.43788v1",
+      "url": "https://arxiv.org/pdf/2612.43788v1",
+      "pdf_path": "papers/li-2026-ruler-si-noise-calibrated-adaptive-validation.pdf",
+      "pages": 25,
+      "bytes": 2255412,
+      "sha256": "ff476954bbdf9fb52e6f9050ea1731b0c9e3793600b2f61189a15e8cdf154dfd",
+      "git_blob": "1a3388df82582a57f03b3047d6732a7365c2ca42",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        6,
+        8
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
+    },
+    {
+      "stem": "bahloul-2026-memory-self-play-self-evolving-memory",
+      "arxiv_version": "2612.43997v1",
+      "url": "https://arxiv.org/pdf/2612.43997v1",
+      "pdf_path": "papers/bahloul-2026-memory-self-play-self-evolving-memory.pdf",
+      "pages": 17,
+      "bytes": 1294939,
+      "sha256": "9765b435b584ddd80373ba0a31b861780a7bb28a75cce00805e2eaa5cece4ff6",
+      "git_blob": "fd393e1899be10c85a61ae4a8699a0625f919be0",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        6
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
+    },
+    {
+      "stem": "modelscope-2026-continual-self-improvement-for-personal",
+      "arxiv_version": "2612.46397v1",
+      "url": "https://arxiv.org/pdf/2612.46397v1",
+      "pdf_path": "papers/modelscope-2026-continual-self-improvement-for-personal.pdf",
+      "pages": 21,
+      "bytes": 776934,
+      "sha256": "b5b7947ae531c4e1cd5908a42ea88412f0202600f62dd98a5377c049d80e7bd5",
+      "git_blob": "3846fa5e612aada73400261dcc084b7dc5a516a7",
+      "retrieved_date": "2026-12-30",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        9,
+        10
+      ],
+      "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
     }
   ]
 }

@@ -332,6 +332,68 @@
         "reconstruction",
         "learning-to-improve"
       ]
+    },
+    "lu-2026-procedural-graphs-self-evolving-execution": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "graph",
+        "execution-structure",
+        "validation",
+        "frozen-solver"
+      ]
+    },
+    "wu-2026-modularrsi-modular-and-generalizable-recursive": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "modularity",
+        "credit-assignment",
+        "cross-model-transfer",
+        "held-out-transfer"
+      ]
+    },
+    "liu-2026-recursive-self-deterioration-when-coupled": {
+      "topic": "evaluation",
+      "mode": "trained",
+      "tags": [
+        "feedback-dynamics",
+        "interaction",
+        "silent-regression",
+        "factorial-ablation"
+      ]
+    },
+    "li-2026-ruler-si-noise-calibrated-adaptive-validation": {
+      "topic": "evaluation",
+      "mode": "frozen",
+      "tags": [
+        "evaluation-budget",
+        "paired-comparisons",
+        "decision-replay",
+        "validation"
+      ]
+    },
+    "bahloul-2026-memory-self-play-self-evolving-memory": {
+      "topic": "memory",
+      "mode": "trained",
+      "tags": [
+        "self-play",
+        "GRPO",
+        "memory",
+        "cross-framework-transfer",
+        "raw-dialogue"
+      ]
+    },
+    "modelscope-2026-continual-self-improvement-for-personal": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "self-play",
+        "personalization",
+        "curriculum",
+        "verifier",
+        "domain-regression"
+      ]
     }
   }
 }
