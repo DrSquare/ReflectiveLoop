@@ -12,6 +12,7 @@ SITE = HERE / 'site'
 DIST = HERE / 'dist'
 REPO = 'https://github.com/DrSquare/ReflectiveLoop'
 BASE = REPO + '/blob/main/'
+OUTPUT_FILES = {'index.html','style.css','app.js','papers.js','_headers'}
 
 def plain(s):
     s = re.sub(r'\[\[([^\]]+)\]\]', lambda m: m.group(1).split('|')[-1].split('/')[-1].replace('-', ' '), s)
@@ -89,7 +90,23 @@ def source_item(record, taxonomy, topic_ids):
             'pdf':record['url'],'wiki':BASE+wiki.relative_to(ROOT).as_posix(),
             'source':BASE+src.relative_to(ROOT).as_posix()}
 
+def check_dist(path, complete=False):
+    # Never publish stale/unexpected files or follow a symlink to another tree.
+    if path.is_symlink() or (path.exists() and not path.is_dir()):
+        raise ValueError(f'invalid dashboard output directory: {path}')
+    if not path.exists():
+        if complete:
+            raise ValueError('missing dashboard output directory')
+        return
+    entries = list(path.iterdir())
+    actual = {entry.name for entry in entries}
+    if actual - OUTPUT_FILES or any(entry.is_symlink() or not entry.is_file() for entry in entries):
+        raise ValueError(f'unexpected dashboard output; refusing to publish: {sorted(actual - OUTPUT_FILES)}')
+    if complete and actual != OUTPUT_FILES:
+        raise ValueError(f'incomplete dashboard output: {sorted(OUTPUT_FILES - actual)}')
+
 def main():
+    check_dist(DIST)
     manifest = json.loads((ROOT/'papers/manifest.json').read_text(encoding='utf-8'))['papers']
     taxonomy = json.loads((HERE/'topics.json').read_text(encoding='utf-8'))
     topics = taxonomy['topics']; tids = {t['id'] for t in topics}
@@ -110,6 +127,7 @@ def main():
         shutil.copyfile(SITE/name,DIST/name)
     # External JavaScript works from file:// and hosted, without fetch/CORS.
     (DIST/'papers.js').write_text('window.REFLECTIVE_DATA = '+json.dumps(payload,ensure_ascii=True,separators=(',',':'))+';\n',encoding='utf-8')
+    check_dist(DIST, complete=True)
     print(f"Built {len(papers)} admitted papers; {sum(p['topic']=='unclassified' for p in papers)} awaiting classification.")
     print('Published files:',', '.join(p.name for p in sorted(DIST.iterdir())))
 

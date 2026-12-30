@@ -1,5 +1,7 @@
 import json
 import unittest
+import tempfile
+from unittest.mock import patch
 from pathlib import Path
 import build
 
@@ -23,6 +25,18 @@ class DashboardTests(unittest.TestCase):
     def test_published_output_allowlist(self):
         expected={'index.html','style.css','app.js','papers.js','_headers'}
         self.assertEqual({p.name for p in build.DIST.iterdir()},expected)
+
+    def test_repeat_build_refuses_extra_output(self):
+        with tempfile.TemporaryDirectory() as folder:
+            dist = Path(folder) / 'dist'
+            dist.mkdir()
+            sentinel = dist / 'unexpected.txt'
+            sentinel.write_text('benign regression sentinel')
+            with patch.object(build, 'DIST', dist):
+                with self.assertRaisesRegex(ValueError, 'refusing to publish'):
+                    build.main()
+            self.assertEqual(list(dist.iterdir()), [sentinel])
+            self.assertEqual(sentinel.read_text(), 'benign regression sentinel')
 
     def test_new_paper_is_not_silently_labeled(self):
         row=build.source_item(self.manifest[0],{}, {'unclassified'})
