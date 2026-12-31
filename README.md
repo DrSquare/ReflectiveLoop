@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **38 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **45 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -23,6 +23,16 @@ qmd search "verifier" -c pending                            # not-admitted draft
 ```
 
 The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added December 31, 2026 — daily scan
+
+- [RSI-Opt: Recursive Self-Improvement Optimizer Agents For Model Training](wiki/self-improving-agents/lu-2026-rsi-opt-recursive-self-improvement.md) — A meta-agent evolves executable optimizer knowledge across model-training runs; the same policy helps some receiving LLMs while regressing on others.
+- [What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents](wiki/self-improving-agents/ma-2026-what-carries-forward-after-failure.md) — EmbRSI-Bench separates verified current-plan repair, persistent executor edits, acquisition of an improved improver and subsequent use under a common budget.
+- [Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks](wiki/self-improving-agents/sun-2026-which-self-improvements-should-we.md) — REUSE restricts proposer feedback to promotion decisions and controls error over possible adaptive selection histories, rather than treating successive tests as independent.
+- [ReAscent: Recursive Self-Improvement Beyond Reinforcement Learning Plateaus](wiki/self-improving-agents/wang-2026-reascent-recursive-self-improvement-beyond.md) — Alternate on-policy distillation into the original pretrained checkpoint with reinforcement learning to restore acquisition relative to forgetting after a prior RL plateau.
+- [Self-evolving AI agents acquire and transfer experimental know-how](wiki/self-improving-agents/zhou-2026-self-evolving-ai-agents-acquire.md) — eSPIRIT accumulates explicit experimental workflows, tool coordination, empirical lessons and data, and transfers them to related tasks and instruments.
+- [EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses](wiki/self-improving-agents/zhan-2026-evimap-measured-evidence-as-memory.md) — A shared evidence map of version-by-task outcomes and paired traces distinguishes overall harness gains from individual claimed fixes.
+- [Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench](wiki/self-improving-agents/ma-2026-return-to-the-rules-black.md) — Offline coding agents evolve game-specific executable rule policies; sealed competitive play and code/action audit expose cohort effects and silent semantic failures.
 
 ## Added December 30, 2026 — daily scan
 

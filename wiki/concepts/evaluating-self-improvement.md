@@ -81,3 +81,19 @@ The existing seed review already identifies related limits in [[self-improving-a
 [[self-improving-agents/li-2026-ruler-si-noise-calibrated-adaptive-validation]] — Adds budget-matched evidence for noise-adaptive validation. Potentially useful for domain-specific reward noise, while running independent protected outcomes remains necessary. [PDF pp. 6–10](https://arxiv.org/pdf/2612.43788v1#page=6)
 
 [[self-improving-agents/modelscope-2026-continual-self-improvement-for-personal]] — Adds empirical evidence of heterogeneous transfer and personalization: common policy optimization can improve averages while some domains/users regress; context and individual history labels provide separate signals. This supports domain- and user-aware validation, not a proof of separately trained RSI per domain. [PDF pp. 9–10, 15](https://arxiv.org/pdf/2612.46397v1#page=10)
+
+## December 31 — Version attribution, noisy feedback, and transfer
+
+[[self-improving-agents/lu-2026-rsi-opt-recursive-self-improvement]] — Strengthens model-by-task transfer interaction: a reusable optimizer is not a uniformly useful optimizer, and the consumed artifact differs from the ability to improve future artifacts. Relate to ParetoRSI-Gym and HarnessForge. [Pinned PDF](https://arxiv.org/pdf/2610.32026v1).
+
+[[self-improving-agents/ma-2026-what-carries-forward-after-failure]] — Narrows second-order RSI evidence: measure proposal, accepted distinct version, use and independent benefit separately before attributing transfer; shared repair can be valuable without learning a better improver. Compare AIDE² and Skill∞. [Pinned PDF](https://arxiv.org/pdf/2612.08379v1).
+
+[[self-improving-agents/sun-2026-which-self-improvements-should-we]] — Strengthens distinction between protected validation and repeatedly exposed benchmark. Complements Ruler-SI: noise/budget efficiency is not a simultaneous adaptive-reuse guarantee. Separate proposer observations from promotion-test evidence. [Pinned PDF](https://arxiv.org/pdf/2609.33180v2).
+
+[[self-improving-agents/wang-2026-reascent-recursive-self-improvement-beyond]] — Extends model-training loop comparison with acquisition/forgetting measurement; distinguish improvement in a fixed task from improvement of the update process and count all distillation costs. Compare MemDist and Do Better Answers Make Better Learners. [Pinned PDF](https://arxiv.org/pdf/2612.45062v1).
+
+[[self-improving-agents/zhou-2026-self-evolving-ai-agents-acquire]] — Strengthens evidence for reusable procedural memory in authentic experiments while narrowing universality: transferred know-how works with domain-specific models, measured feedback and instrument constraints. Compare ModularRSI and Memory Self-Play. [Pinned PDF](https://arxiv.org/pdf/2612.48797v1).
+
+[[self-improving-agents/zhan-2026-evimap-measured-evidence-as-memory]] — Strengthens need to store actual paired evidence rather than narrative credit; rerun the unchanged parent, not just the child, to detect lucky success. Compare Ruler-SI and REUSE for gate efficiency versus statistical guarantees. [Pinned PDF](https://arxiv.org/pdf/2612.48915v1).
+
+[[self-improving-agents/ma-2026-return-to-the-rules-black]] — Provides a benchmark comparator for domain-specific artifact optimization and changing evaluator populations. Use fixed anchors and cost/accounting, but require common-start matched improver test before claiming recursion. [Pinned PDF](https://arxiv.org/pdf/2612.49047v1).

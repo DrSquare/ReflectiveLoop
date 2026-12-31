@@ -394,6 +394,72 @@
         "verifier",
         "domain-regression"
       ]
+    },
+    "lu-2026-rsi-opt-recursive-self-improvement": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "optimizer policy",
+        "model training",
+        "cross-model transfer",
+        "target-network training"
+      ]
+    },
+    "ma-2026-what-carries-forward-after-failure": {
+      "topic": "evaluation",
+      "mode": "frozen",
+      "tags": [
+        "version acquisition",
+        "repair",
+        "budget",
+        "old-skill retention"
+      ]
+    },
+    "sun-2026-which-self-improvements-should-we": {
+      "topic": "evaluation",
+      "mode": "frozen",
+      "tags": [
+        "adaptive evaluation",
+        "multiple testing",
+        "promotion gate"
+      ]
+    },
+    "wang-2026-reascent-recursive-self-improvement-beyond": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "on-policy distillation",
+        "GRPO",
+        "forgetting",
+        "reset"
+      ]
+    },
+    "zhou-2026-self-evolving-ai-agents-acquire": {
+      "topic": "memory",
+      "mode": "frozen",
+      "tags": [
+        "experimental science",
+        "procedural memory",
+        "hardware transfer"
+      ]
+    },
+    "zhan-2026-evimap-measured-evidence-as-memory": {
+      "topic": "memory",
+      "mode": "frozen",
+      "tags": [
+        "harness evolution",
+        "credit assignment",
+        "paired reruns"
+      ]
+    },
+    "ma-2026-return-to-the-rules-black": {
+      "topic": "evaluation",
+      "mode": "frozen",
+      "tags": [
+        "code-space optimization",
+        "relative benchmark",
+        "artifact versus improver"
+      ]
     }
   }
 }

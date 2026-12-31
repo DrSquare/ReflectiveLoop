@@ -25,7 +25,7 @@
   },
   "last_successful_scan_utc": "2026-09-11T15:04:36+00:00",
   "current_scan": {
-    "attempt_date_utc": "2026-12-30",
+    "attempt_date_utc": "2026-12-31",
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
@@ -33,46 +33,52 @@
     "merge_status": "verify_live_PR_and_default_branch",
     "admitted": [
       {
-        "id": "2609.09153",
-        "version": "2609.09153v1",
-        "stem": "lu-2026-procedural-graphs-self-evolving-execution",
-        "change": "exact_PDF_recovery"
+        "id": "2610.32026",
+        "version": "2610.32026v1",
+        "stem": "lu-2026-rsi-opt-recursive-self-improvement",
+        "change": "new_exact_pdf_review"
       },
       {
-        "id": "2609.14857",
-        "version": "2609.14857v2",
-        "stem": "wu-2026-modularrsi-modular-and-generalizable-recursive",
-        "change": "new_backfill_fulltext_review"
+        "id": "2612.08379",
+        "version": "2612.08379v1",
+        "stem": "ma-2026-what-carries-forward-after-failure",
+        "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.31822",
-        "version": "2612.31822v1",
-        "stem": "liu-2026-recursive-self-deterioration-when-coupled",
-        "change": "new_backfill_fulltext_review"
+        "id": "2609.33180",
+        "version": "2609.33180v2",
+        "stem": "sun-2026-which-self-improvements-should-we",
+        "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.43788",
-        "version": "2612.43788v1",
-        "stem": "li-2026-ruler-si-noise-calibrated-adaptive-validation",
-        "change": "new_backfill_fulltext_review"
+        "id": "2612.45062",
+        "version": "2612.45062v1",
+        "stem": "wang-2026-reascent-recursive-self-improvement-beyond",
+        "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.43997",
-        "version": "2612.43997v1",
-        "stem": "bahloul-2026-memory-self-play-self-evolving-memory",
-        "change": "new_backfill_fulltext_review"
+        "id": "2612.48797",
+        "version": "2612.48797v1",
+        "stem": "zhou-2026-self-evolving-ai-agents-acquire",
+        "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.46397",
-        "version": "2612.46397v1",
-        "stem": "modelscope-2026-continual-self-improvement-for-personal",
-        "change": "new_backfill_fulltext_review"
+        "id": "2612.48915",
+        "version": "2612.48915v1",
+        "stem": "zhan-2026-evimap-measured-evidence-as-memory",
+        "change": "new_exact_pdf_review"
+      },
+      {
+        "id": "2612.49047",
+        "version": "2612.49047v1",
+        "stem": "ma-2026-return-to-the-rules-black",
+        "change": "new_exact_pdf_review"
       }
     ],
     "watermark_advanced": false,
-    "coverage_note": "Six reviewed exact PDFs, including prior Procedural Graphs draft; five priority queue items resolved. Incremental metadata query returned zero records, other review candidates and revisions remain. Two oversized binary blockers unchanged.",
-    "branch": "codex/reflectiveloop-daily-2026-12-30",
-    "base_commit": "90175d17a1a9111b0fea759d517643d7821371ef"
+    "coverage_note": "Four backlog papers (two scope-screen, two priority), three recent submissions. Original 910 plus 3 new metadata records; 27 priority backlog remaining, other scope/revisions/conferences incomplete. Two oversized PDFs blocked.",
+    "branch": "codex/reflectiveloop-daily-2026-12-31",
+    "base_commit": "cb8ff47edf115e35260687c74ae2f57d32058254"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -195,8 +201,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/karten-2026-continual-harness-online-adaptation-for.json",
       "base64_payload_bytes": 42335568,
-      "retry_result": "Prior bundle/provenance inspected; shell push dry-run still unauthenticated; preserved base64 size exceeds 16 MiB. No oversized request or byte modification attempted.",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
+      "retry_result": "Existing reviewed bundle preserved; gh unauthenticated, base64 size exceeds 16 MiB; no oversized request, no altered PDF.",
+      "last_checked_utc": "2026-12-31T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     },
     {
@@ -209,8 +215,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/xia-2026-skillrl-evolving-agents-via-recursive.json",
       "base64_payload_bytes": 17537600,
-      "retry_result": "Prior bundle/provenance inspected; shell push dry-run still unauthenticated; preserved base64 size exceeds 16 MiB. No oversized request or byte modification attempted.",
-      "last_checked_utc": "2026-09-21T20:50:42Z",
+      "retry_result": "Existing reviewed bundle preserved; gh unauthenticated, base64 size exceeds 16 MiB; no oversized request, no altered PDF.",
+      "last_checked_utc": "2026-12-31T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     }
   ],
@@ -386,6 +392,60 @@
       "base_commit": "0a6478ae0b4b2027af713878070c1eeeda1ba646",
       "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/15",
       "merge_commit": "f087aebe7eb12f137fdcac494d971c8391df0be1"
+    },
+    {
+      "attempt_date_utc": "2026-12-30",
+      "coverage_start_utc": "2026-09-04T15:04:36+00:00",
+      "coverage_cutoff_utc": null,
+      "status": "partial_backfill_review",
+      "publication_status": "published_and_verified_main",
+      "merge_status": "merged",
+      "admitted": [
+        {
+          "id": "2609.09153",
+          "version": "2609.09153v1",
+          "stem": "lu-2026-procedural-graphs-self-evolving-execution",
+          "change": "exact_PDF_recovery"
+        },
+        {
+          "id": "2609.14857",
+          "version": "2609.14857v2",
+          "stem": "wu-2026-modularrsi-modular-and-generalizable-recursive",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2612.31822",
+          "version": "2612.31822v1",
+          "stem": "liu-2026-recursive-self-deterioration-when-coupled",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2612.43788",
+          "version": "2612.43788v1",
+          "stem": "li-2026-ruler-si-noise-calibrated-adaptive-validation",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2612.43997",
+          "version": "2612.43997v1",
+          "stem": "bahloul-2026-memory-self-play-self-evolving-memory",
+          "change": "new_backfill_fulltext_review"
+        },
+        {
+          "id": "2612.46397",
+          "version": "2612.46397v1",
+          "stem": "modelscope-2026-continual-self-improvement-for-personal",
+          "change": "new_backfill_fulltext_review"
+        }
+      ],
+      "watermark_advanced": false,
+      "coverage_note": "Six reviewed exact PDFs, including prior Procedural Graphs draft; five priority queue items resolved. Incremental metadata query returned zero records, other review candidates and revisions remain. Two oversized binary blockers unchanged.",
+      "branch": "codex/reflectiveloop-daily-2026-12-30",
+      "base_commit": "90175d17a1a9111b0fea759d517643d7821371ef",
+      "merge_commit": "cb8ff47edf115e35260687c74ae2f57d32058254",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/18",
+      "verified_tree": "b4f03ae850c8bc307ca7e3d97f21d276dbd77f97",
+      "dashboard_deploy": "6b352d44af4d8358780d011b"
     }
   ],
   "manual_ingestions": [
@@ -537,13 +597,13 @@
     }
   ],
   "live_repository_snapshot": {
-    "checked_date_utc": "2026-12-30",
+    "checked_date_utc": "2026-12-31",
     "default_branch": "main",
-    "head": "90175d17a1a9111b0fea759d517643d7821371ef",
+    "head": "cb8ff47edf115e35260687c74ae2f57d32058254",
     "open_prs_before_this_checkpoint": [
       12
     ],
-    "note": "32 admitted before this scan; #15/16/17 merged."
+    "note": "38 exact admitted; #18 merged, dashboard production verified at 38; stale draft #12 preserved."
   },
   "scan_attempt_history": [
     {
@@ -615,12 +675,12 @@
     "reported_total": 910,
     "returned_records": 910,
     "classification_counts": {
-      "scope_screen_candidate": 596,
+      "scope_screen_candidate": 594,
       "admitted_revision_comparison_needed": 3,
-      "priority_fulltext_review": 29,
+      "priority_fulltext_review": 27,
       "metadata_only_scope_screen": 268,
       "admitted_pinned_version": 8,
-      "admitted_reviewed_exact_pdf": 6
+      "admitted_reviewed_exact_pdf": 13
     },
     "published_month_counts": {
       "2026-09": 159,
@@ -635,6 +695,18 @@
       "end_utc": "2026-12-30T16:00:00Z",
       "same_query_returned_total": 0,
       "note": "arXiv Atom submissions; not independent revision/conference scan"
+    },
+    "inventory_total_with_incremental": 913,
+    "recent_window_dec31": {
+      "start_utc": "2026-12-30T16:00:00Z",
+      "end_utc": "2026-12-31T16:00:00Z",
+      "same_query_returned_total": 3,
+      "returned_ids": [
+        "2612.48797v1",
+        "2612.48915v1",
+        "2612.49047v1"
+      ],
+      "note": "Submission query only; prior zero interval and all 3 new metadata candidates reviewed, exact PDFs admitted. Independent revision and conference coverage remains incomplete."
     }
   }
 }
