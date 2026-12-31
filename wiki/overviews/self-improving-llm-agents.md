@@ -202,3 +202,19 @@ These papers broaden operational and diagnostic controls without resolving the H
 - [[self-improving-agents/bahloul-2026-memory-self-play-self-evolving-memory]] — A shared RL policy co-trains memory writing, grounded question proposing and solving on raw dialogues, with marked backbone and memory-interface dependence. [Pinned PDF](https://arxiv.org/pdf/2612.43997v1).
 
 - [[self-improving-agents/modelscope-2026-continual-self-improvement-for-personal]] — Shared proposer/solver GRPO learns from executable self-generated tasks, with separate personal history adaptation; mean gains coexist with domain and individual regressions. [Pinned PDF](https://arxiv.org/pdf/2612.46397v1).
+
+## December 31 — Additional reviewed evidence
+
+[[self-improving-agents/lu-2026-rsi-opt-recursive-self-improvement]] — A meta-agent evolves executable optimizer knowledge across model-training runs; the same policy helps some receiving LLMs while regressing on others. [Pinned PDF](https://arxiv.org/pdf/2610.32026v1).
+
+[[self-improving-agents/ma-2026-what-carries-forward-after-failure]] — EmbRSI-Bench separates verified current-plan repair, persistent executor edits, acquisition of an improved improver and subsequent use under a common budget. [Pinned PDF](https://arxiv.org/pdf/2612.08379v1).
+
+[[self-improving-agents/sun-2026-which-self-improvements-should-we]] — REUSE restricts proposer feedback to promotion decisions and controls error over possible adaptive selection histories, rather than treating successive tests as independent. [Pinned PDF](https://arxiv.org/pdf/2609.33180v2).
+
+[[self-improving-agents/wang-2026-reascent-recursive-self-improvement-beyond]] — Alternate on-policy distillation into the original pretrained checkpoint with reinforcement learning to restore acquisition relative to forgetting after a prior RL plateau. [Pinned PDF](https://arxiv.org/pdf/2612.45062v1).
+
+[[self-improving-agents/zhou-2026-self-evolving-ai-agents-acquire]] — eSPIRIT accumulates explicit experimental workflows, tool coordination, empirical lessons and data, and transfers them to related tasks and instruments. [Pinned PDF](https://arxiv.org/pdf/2612.48797v1).
+
+[[self-improving-agents/zhan-2026-evimap-measured-evidence-as-memory]] — A shared evidence map of version-by-task outcomes and paired traces distinguishes overall harness gains from individual claimed fixes. [Pinned PDF](https://arxiv.org/pdf/2612.48915v1).
+
+[[self-improving-agents/ma-2026-return-to-the-rules-black]] — Offline coding agents evolve game-specific executable rule policies; sealed competitive play and code/action audit expose cohort effects and silent semantic failures. [Pinned PDF](https://arxiv.org/pdf/2612.49047v1).

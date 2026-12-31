@@ -1,5 +1,5 @@
 {
-  "retrieval_date": "2026-12-30",
+  "retrieval_date": "2026-12-31",
   "page_numbering": "1-based PDF page numbers; citations refer to the pinned version in each entry",
   "papers": [
     {
@@ -560,6 +560,133 @@
         10
       ],
       "extraction_note": "Poppler layout extraction; all pages independently nonempty in PyMuPDF; listed pages visually inspected."
+    },
+    {
+      "stem": "lu-2026-rsi-opt-recursive-self-improvement",
+      "arxiv_version": "2610.32026v1",
+      "url": "https://arxiv.org/pdf/2610.32026v1",
+      "pdf_path": "papers/lu-2026-rsi-opt-recursive-self-improvement.pdf",
+      "pages": 19,
+      "bytes": 679346,
+      "sha256": "90da3d040ce363f3b59a2838ddd5dae18d286f9ac8b0031211beb9ac49b12283",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        10,
+        11,
+        15,
+        16
+      ],
+      "git_blob": "3e438f196782f52c055d6ecce7559e23eef53043",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "ma-2026-what-carries-forward-after-failure",
+      "arxiv_version": "2612.08379v1",
+      "url": "https://arxiv.org/pdf/2612.08379v1",
+      "pdf_path": "papers/ma-2026-what-carries-forward-after-failure.pdf",
+      "pages": 30,
+      "bytes": 498793,
+      "sha256": "bca7a012bbb853b2d05fa5cf665818931691e21800c7201e1944eafe432c465c",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        8,
+        25,
+        28
+      ],
+      "git_blob": "64e5f5c3206cca8b7b266287d53ed35d6a89daf6",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "sun-2026-which-self-improvements-should-we",
+      "arxiv_version": "2609.33180v2",
+      "url": "https://arxiv.org/pdf/2609.33180v2",
+      "pdf_path": "papers/sun-2026-which-self-improvements-should-we.pdf",
+      "pages": 41,
+      "bytes": 1029902,
+      "sha256": "20639707e89ee9b13f5bfde4ad30902b3d6a4390ad1c50b737cc2012472ce164",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        8
+      ],
+      "git_blob": "916cb343701a147462e155e752d9f17abf935cb0",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "wang-2026-reascent-recursive-self-improvement-beyond",
+      "arxiv_version": "2612.45062v1",
+      "url": "https://arxiv.org/pdf/2612.45062v1",
+      "pdf_path": "papers/wang-2026-reascent-recursive-self-improvement-beyond.pdf",
+      "pages": 14,
+      "bytes": 802695,
+      "sha256": "536df553da0aafd174bb007cde6312fbd107355fbbe88c75255d6adbe8ffb0b5",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        6,
+        7
+      ],
+      "git_blob": "772466accd3299f8a47723b14b5a6d88fe168eae",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "zhou-2026-self-evolving-ai-agents-acquire",
+      "arxiv_version": "2612.48797v1",
+      "url": "https://arxiv.org/pdf/2612.48797v1",
+      "pdf_path": "papers/zhou-2026-self-evolving-ai-agents-acquire.pdf",
+      "pages": 23,
+      "bytes": 3501053,
+      "sha256": "7257b61835d299b031e7102b84b2287451a2a4faff83c32986b8e8c1df4a6e6c",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        5,
+        10,
+        11,
+        12
+      ],
+      "git_blob": "3df6dde7e7fc04fd08581230f34b9533f80b2660",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "zhan-2026-evimap-measured-evidence-as-memory",
+      "arxiv_version": "2612.48915v1",
+      "url": "https://arxiv.org/pdf/2612.48915v1",
+      "pdf_path": "papers/zhan-2026-evimap-measured-evidence-as-memory.pdf",
+      "pages": 23,
+      "bytes": 2070495,
+      "sha256": "bc608ae16b7c35995dac2721f313c0c0a315fbe440aa99b680df6b959a725388",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        9,
+        10
+      ],
+      "git_blob": "fb3f1fce0c9f8b21a96ee0f7dad2dc503ffb618b",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
+    },
+    {
+      "stem": "ma-2026-return-to-the-rules-black",
+      "arxiv_version": "2612.49047v1",
+      "url": "https://arxiv.org/pdf/2612.49047v1",
+      "pdf_path": "papers/ma-2026-return-to-the-rules-black.pdf",
+      "pages": 28,
+      "bytes": 2218656,
+      "sha256": "d3afbf75f15ea5a69302533b20d8af0c5a8e6521daa2b2de62f8cc8653e54c6e",
+      "retrieved_date": "2026-12-31",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        6,
+        10,
+        13
+      ],
+      "git_blob": "d68f98db03590dbadf87b0a2e99030b52fedee8c",
+      "extraction_note": "Poppler layout extraction; PyMuPDF independently opens without repair; all pages nonempty; listed pages visually inspected."
     }
   ]
 }

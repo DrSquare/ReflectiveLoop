@@ -1,6 +1,6 @@
 # Canonical paper PDFs
 
-This branch contains **38 / 38 admitted exact PDFs**, including the original December 30 batch and six daily-scan additions. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
+This branch contains **45 / 45 admitted exact PDFs**, including seven December 31 additions. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
 
 | Paper stem | Pinned PDF | Pages | Retrieved (UTC date) |
 |---|---|---:|---|
@@ -42,6 +42,13 @@ This branch contains **38 / 38 admitted exact PDFs**, including the original Dec
 | [li-2026-ruler-si-noise-calibrated-adaptive-validation](li-2026-ruler-si-noise-calibrated-adaptive-validation.pdf) | [2612.43788v1](https://arxiv.org/pdf/2612.43788v1) | 25 | 2026-12-30 |
 | [bahloul-2026-memory-self-play-self-evolving-memory](bahloul-2026-memory-self-play-self-evolving-memory.pdf) | [2612.43997v1](https://arxiv.org/pdf/2612.43997v1) | 17 | 2026-12-30 |
 | [modelscope-2026-continual-self-improvement-for-personal](modelscope-2026-continual-self-improvement-for-personal.pdf) | [2612.46397v1](https://arxiv.org/pdf/2612.46397v1) | 21 | 2026-12-30 |
+| [lu-2026-rsi-opt-recursive-self-improvement](lu-2026-rsi-opt-recursive-self-improvement.pdf) | [2610.32026v1](https://arxiv.org/pdf/2610.32026v1) | 19 | 2026-12-31 |
+| [ma-2026-what-carries-forward-after-failure](ma-2026-what-carries-forward-after-failure.pdf) | [2612.08379v1](https://arxiv.org/pdf/2612.08379v1) | 30 | 2026-12-31 |
+| [sun-2026-which-self-improvements-should-we](sun-2026-which-self-improvements-should-we.pdf) | [2609.33180v2](https://arxiv.org/pdf/2609.33180v2) | 41 | 2026-12-31 |
+| [wang-2026-reascent-recursive-self-improvement-beyond](wang-2026-reascent-recursive-self-improvement-beyond.pdf) | [2612.45062v1](https://arxiv.org/pdf/2612.45062v1) | 14 | 2026-12-31 |
+| [zhou-2026-self-evolving-ai-agents-acquire](zhou-2026-self-evolving-ai-agents-acquire.pdf) | [2612.48797v1](https://arxiv.org/pdf/2612.48797v1) | 23 | 2026-12-31 |
+| [zhan-2026-evimap-measured-evidence-as-memory](zhan-2026-evimap-measured-evidence-as-memory.pdf) | [2612.48915v1](https://arxiv.org/pdf/2612.48915v1) | 23 | 2026-12-31 |
+| [ma-2026-return-to-the-rules-black](ma-2026-return-to-the-rules-black.pdf) | [2612.49047v1](https://arxiv.org/pdf/2612.49047v1) | 28 | 2026-12-31 |
 
 The [manifest](manifest.json) records SHA-256 hashes, byte counts, page counts, extraction methods, and visually inspected pages. Notes cite 1-based PDF pages in the pinned versions; these are version-specific analyses, not a guarantee that every PDF is the latest revision. DGM v3 was detected after reviewing v1 and is recorded for a separate revision comparison.
 
