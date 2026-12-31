@@ -29,8 +29,8 @@
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
-    "publication_status": "validated_batch_on_branch_when_visible",
-    "merge_status": "verify_live_PR_and_default_branch",
+    "publication_status": "published_and_verified_main",
+    "merge_status": "merged",
     "admitted": [
       {
         "id": "2610.32026",
@@ -78,7 +78,12 @@
     "watermark_advanced": false,
     "coverage_note": "Four backlog papers (two scope-screen, two priority), three recent submissions. Original 910 plus 3 new metadata records; 27 priority backlog remaining, other scope/revisions/conferences incomplete. Two oversized PDFs blocked.",
     "branch": "codex/reflectiveloop-daily-2026-12-31",
-    "base_commit": "cb8ff47edf115e35260687c74ae2f57d32058254"
+    "base_commit": "cb8ff47edf115e35260687c74ae2f57d32058254",
+    "merge_commit": "55c47d2eb235aef7ab68e0d63f394a735203d0a9",
+    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/19",
+    "verified_tree": "ca45a93e73a7364afa5bcfd8bbf6c7837715c2d8",
+    "dashboard_deploy": "6b367e2dc4801bfc6fb2f62e",
+    "dashboard_status": "production ready; exact 45-paper papers.js bytes verified at SHA256 846e33442be10d80721231cdd32fd151a27e5db3545f20d18e16c246a355dbc4"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -708,5 +713,84 @@
       ],
       "note": "Submission query only; prior zero interval and all 3 new metadata candidates reviewed, exact PDFs admitted. Independent revision and conference coverage remains incomplete."
     }
+  },
+  "admitted_version_check_2026_12_31": {
+    "source": "https://export.arxiv.org/api/query",
+    "query": "id_list of all 45 admitted canonical IDs",
+    "returned": 45,
+    "expected": 45,
+    "status": "metadata comparison; full-text changes not yet reviewed",
+    "comparison_queue": [
+      {
+        "pinned": "2608.15071v1",
+        "available": "2608.15071v2",
+        "last_updated_utc": "2026-08-30T19:47:36Z",
+        "title": "Evo-Harness: Context-to-Harness Skill Compilation for Self-Evolving Agents",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2605.22166v1",
+        "available": "2605.22166v3",
+        "last_updated_utc": "2026-10-15T03:20:30Z",
+        "title": "Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2609.04865v1",
+        "available": "2609.04865v2",
+        "last_updated_utc": "2026-09-11T01:46:41Z",
+        "title": "CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2603.19461v1",
+        "available": "2603.19461v2",
+        "last_updated_utc": "2026-11-01T21:28:39Z",
+        "title": "Hyperagents",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2505.22954v1",
+        "available": "2505.22954v3",
+        "last_updated_utc": "2026-03-12T23:47:40Z",
+        "title": "Darwin Godel Machine: Open-Ended Evolution of Self-Improving Agents",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2609.09134v1",
+        "available": "2609.09134v2",
+        "last_updated_utc": "2026-12-06T19:06:43Z",
+        "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2606.09498v1",
+        "available": "2606.09498v3",
+        "last_updated_utc": "2026-08-20T08:48:51Z",
+        "title": "Self-Harness: Harnesses That Improve Themselves",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2609.11677v1",
+        "available": "2609.11677v2",
+        "last_updated_utc": "2026-09-20T14:51:46Z",
+        "title": "Ecdysis: Efficient and Effective Training of Runtime Harnesses for LLM Agents",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2609.14858v1",
+        "available": "2609.14858v2",
+        "last_updated_utc": "2026-10-06T09:37:58Z",
+        "title": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+        "status": "review_required"
+      },
+      {
+        "pinned": "2609.08228v1",
+        "available": "2609.08228v3",
+        "last_updated_utc": "2026-12-19T21:03:59Z",
+        "title": "SE-GoS: Self-Evolving Graph-of-Skills for Skill Library at Scale",
+        "status": "review_required"
+      }
+    ]
   }
 }
