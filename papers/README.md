@@ -1,6 +1,6 @@
 # Canonical paper PDFs
 
-This branch contains **45 / 45 admitted exact PDFs**, including seven December 31 additions. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
+This branch contains **52 / 52 admitted exact PDFs**, including seven January 1 additions. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
 
 | Paper stem | Pinned PDF | Pages | Retrieved (UTC date) |
 |---|---|---:|---|
@@ -25,7 +25,7 @@ This branch contains **45 / 45 admitted exact PDFs**, including seven December 3
 | [li-2026-auto-recsys-harnessing-autonomous-research](li-2026-auto-recsys-harnessing-autonomous-research.pdf) | [2609.10922v1](https://arxiv.org/pdf/2609.10922v1) | 16 | 2026-09-12 |
 | [yue-2026-ecdysis-efficient-and-effective-training](yue-2026-ecdysis-efficient-and-effective-training.pdf) | [2609.11677v1](https://arxiv.org/pdf/2609.11677v1) | 19 | 2026-09-12 |
 | [lin-2026-stellar-colosseum-a-many-agent](lin-2026-stellar-colosseum-a-many-agent.pdf) | [2609.15983v2](https://arxiv.org/pdf/2609.15983v2) | 27 | 2026-09-16 |
-| [yu-2026-co-evolving-harnesses-and-models](yu-2026-co-evolving-harnesses-and-models.pdf) | [2609.09134v1](https://arxiv.org/pdf/2609.09134v1) | 10 | 2026-09-21 |
+| [yu-2026-co-evolving-harnesses-and-models](yu-2026-co-evolving-harnesses-and-models.pdf) | [2609.09134v2](https://arxiv.org/pdf/2609.09134v2) | 13 | 2027-01-01 |
 | [zheng-2026-dream-rsi-recursive-self-improvement](zheng-2026-dream-rsi-recursive-self-improvement.pdf) | [2609.14858v1](https://arxiv.org/pdf/2609.14858v1) | 36 | 2026-12-30 |
 | [huang-2026-envharness-awakening-static-worlds-for](huang-2026-envharness-awakening-static-worlds-for.pdf) | [2608.19880v1](https://arxiv.org/pdf/2608.19880v1) | 41 | 2026-12-30 |
 | [wang-2026-paretorsi-gym-can-ai-agents](wang-2026-paretorsi-gym-can-ai-agents.pdf) | [2610.34386v1](https://arxiv.org/pdf/2610.34386v1) | 29 | 2026-12-30 |
@@ -49,17 +49,25 @@ This branch contains **45 / 45 admitted exact PDFs**, including seven December 3
 | [zhou-2026-self-evolving-ai-agents-acquire](zhou-2026-self-evolving-ai-agents-acquire.pdf) | [2612.48797v1](https://arxiv.org/pdf/2612.48797v1) | 23 | 2026-12-31 |
 | [zhan-2026-evimap-measured-evidence-as-memory](zhan-2026-evimap-measured-evidence-as-memory.pdf) | [2612.48915v1](https://arxiv.org/pdf/2612.48915v1) | 23 | 2026-12-31 |
 | [ma-2026-return-to-the-rules-black](ma-2026-return-to-the-rules-black.pdf) | [2612.49047v1](https://arxiv.org/pdf/2612.49047v1) | 28 | 2026-12-31 |
+| [cuconasu-2026-learning-what-to-improve-group](cuconasu-2026-learning-what-to-improve-group.pdf) | [2612.50973v1](https://arxiv.org/pdf/2612.50973v1) | 17 | 2027-01-01 |
+| [chen-2026-robust-rsi-fault-repair-in](chen-2026-robust-rsi-fault-repair-in.pdf) | [2612.50976v1](https://arxiv.org/pdf/2612.50976v1) | 20 | 2027-01-01 |
+| [yang-2026-physical-rsi-gym-an-evaluation](yang-2026-physical-rsi-gym-an-evaluation.pdf) | [2612.50975v1](https://arxiv.org/pdf/2612.50975v1) | 22 | 2027-01-01 |
+| [hu-2026-peacodec-automatic-compressor-discovery-with](hu-2026-peacodec-automatic-compressor-discovery-with.pdf) | [2612.51042v1](https://arxiv.org/pdf/2612.51042v1) | 14 | 2027-01-01 |
+| [hua-2026-learning-to-evolve-skill-policy](hua-2026-learning-to-evolve-skill-policy.pdf) | [2612.32082v1](https://arxiv.org/pdf/2612.32082v1) | 47 | 2027-01-01 |
+| [zhang-2026-understanding-the-recursive-in-recursive](zhang-2026-understanding-the-recursive-in-recursive.pdf) | [2612.33075v1](https://arxiv.org/pdf/2612.33075v1) | 30 | 2027-01-01 |
+| [tan-2026-metarsi-rsi2-a-meta-recursive](tan-2026-metarsi-rsi2-a-meta-recursive.pdf) | [2609.06396v2](https://arxiv.org/pdf/2609.06396v2) | 47 | 2027-01-01 |
 
 The [manifest](manifest.json) records SHA-256 hashes, byte counts, page counts, extraction methods, and visually inspected pages. Notes cite 1-based PDF pages in the pinned versions; these are version-specific analyses, not a guarantee that every PDF is the latest revision. DGM v3 was detected after reviewing v1 and is recorded for a separate revision comparison.
 
 ## Missing-PDF list
 
-Two prior publication-pending entries remain. Procedural Graphs is now an exact-PDF admission, reconciled from the reviewed draft without importing its stale catalog. The two remaining entries are not admitted, and no source/wiki placeholders have been created. Co-Evolving Harnesses and Models has been recovered from its existing Git blob. AutoSaddler's exact-PDF upgrade remains among this branch's admitted papers. The historical [seed upgrade report](../logs/reports/2026-09-08-seed-pdf-upgrade.md) preserves the corrections to the original abstract-level notes.
+Three publication-pending entries remain. Procedural Graphs is now an exact-PDF admission, reconciled from the reviewed draft without importing its stale catalog. The three remaining entries are not admitted, and no source/wiki placeholders have been created. Co-Evolving Harnesses and Models has been recovered from its existing Git blob. AutoSaddler's exact-PDF upgrade remains among this branch's admitted papers. The historical [seed upgrade report](../logs/reports/2026-09-08-seed-pdf-upgrade.md) preserves the corrections to the original abstract-level notes.
 
 | Paper | Exact version | Bytes | Blocker category | Current blocker |
 |---|---|---:|---|---|
 | Continual Harness (`karten-2026-continual-harness-online-adaptation-for`) | [2605.09998v1](https://arxiv.org/pdf/2605.09998v1) | 31,751,676 | size-limit | Prior reviewed exact PDF; base64 upload exceeds the GitHub connection's 16 MiB request limit. Draft bundle: [karten pending ingestion](../agenda/llm-wiki-ops/pending-ingestions/karten-2026-continual-harness-online-adaptation-for.json). |
 | SkillRL (`xia-2026-skillrl-evolving-agents-via-recursive`) | [2602.08234v1](https://arxiv.org/pdf/2602.08234v1) | 13,153,200 | size-limit | Prior reviewed exact PDF; base64 upload exceeds the GitHub connection's 16 MiB request limit. Draft bundle: [xia pending ingestion](../agenda/llm-wiki-ops/pending-ingestions/xia-2026-skillrl-evolving-agents-via-recursive.json). |
+| DreamOne (`zhang-2026-dreamone-video-only-dreaming-enables`) | [2612.51192v1](https://arxiv.org/pdf/2612.51192v1) | 19,008,196 | size-limit | Exact retrieved and reviewed; base64 exceeds connector request limit. [Pending review](../agenda/llm-wiki-ops/pending-ingestions/zhang-2026-dreamone-video-only-dreaming-enables.md). |
 
 The three December 6 owner-saved papers (ParetoRSI-Gym, LM2LM and T3RL) are now exact-PDF admissions above. Historical review drafts remain in the [intake note](../agenda/llm-wiki-ops/pending-ingestions/2026-12-06-saved-reads-intake.md).
 

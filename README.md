@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **45 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **52 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -23,6 +23,16 @@ qmd search "verifier" -c pending                            # not-admitted draft
 ```
 
 The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added January 1, 2027 — daily scan
+
+- [Learning What to Improve: Group-Level Gap Detection for Self-Evolving Agents](wiki/self-improving-agents/cuconasu-2026-learning-what-to-improve-group.md) — Learns an interpretable group-specific gap definition from conversations and feedback, improving detection recall before any downstream agent changes are attempted.
+- [Robust-RSI: Fault Repair in Autonomous Model Training for Recursive Self-Improvement](wiki/self-improving-agents/chen-2026-robust-rsi-fault-repair-in.md) — Model scores can improve while inherited training pipelines retain or reintroduce faults; independent behavioral probes expose lost repairs across trial histories.
+- [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](wiki/self-improving-agents/yang-2026-physical-rsi-gym-an-evaluation.md) — Unifies seven physical-agent methods and separates transfer of initial capability from transfer of subsequent adaptation, with frequent regression and forgetting.
+- [Peacodec: Automatic Compressor Discovery with AI](wiki/self-improving-agents/hu-2026-peacodec-automatic-compressor-discovery-with.md) — Multi-session compressor discovery carries code and independently measured facts between fresh agent sessions, reducing per-call context without a consistent total-token or quality gain.
+- [Learning to Evolve: Skill-Policy Co-Evolution for Self-Evolving Agents](wiki/self-improving-agents/hua-2026-learning-to-evolve-skill-policy.md) — SCALE co-trains the skill extractor and solver with a trajectory-distribution transport surrogate to reward skills for longer-term evolution rather than immediate improvement.
+- [Understanding the “Recursive” in Recursive Self-Improvement: Lessons from Automated Kernel Optimization](wiki/self-improving-agents/zhang-2026-understanding-the-recursive-in-recursive.md) — RSI-Kernel distills executable-search evidence into conditional optimizer rules; matched parent inheritance helps some held-out operators but independent successor replicates reverse the result.
+- [MetaRSI / RSI2: A Meta-Recursive Self-Improving System for Recursive Self-Improving Systems Themselves](wiki/self-improving-agents/tan-2026-metarsi-rsi2-a-meta-recursive.md) — MetaRSI composes typed data, harness and model updates under a scheduler that itself can be revised; reports better multi-term gains while both paths still plateau.
 
 ## Added December 31, 2026 — daily scan
 
@@ -59,7 +69,7 @@ The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetc
 
 ## Added September 21, 2026
 
-- [Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails](wiki/self-improving-agents/yu-2026-co-evolving-harnesses-and-models.md) — Expert-trajectory imitation can disrupt a student-specific evolved harness; localized corrections at student-visited states largely preserve its gains. The seven-task result strengthens compatibility testing, not a claim of demonstrated long-run recursive improvement.
+- [Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails](wiki/self-improving-agents/yu-2026-co-evolving-harnesses-and-models.md) — Updated January 1 to v2: expert imitation regresses seven tasks; execution-verified student-state correction improves the six tasks with headroom by 8.2 points versus 0.9 points for matched self-training. Sequential compatibility result, not a long-run recursive loop.
 
 ## Added September 16, 2026
 

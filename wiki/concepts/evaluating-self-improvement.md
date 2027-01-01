@@ -42,9 +42,9 @@ Prime Agent explicitly describes ARC reference scores as external, since its own
 
 ## Post-training compatibility controls
 
-[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] shows why a harness-transfer result cannot substitute for evaluating post-training under that harness. Whole-trajectory expert imitation harms all seven Qwen tasks despite upward harness reuse by the teacher. Localized corrections recover most of the loss, but +1.7 aggregate points includes two small regressions and lacks a reported paired significance test. Evaluate the same model update under both base and evolved harnesses; then compare matched student-state and whole-trajectory supervision. These are design inferences, not universal guarantees. [Table 1, PDF p. 5](https://arxiv.org/pdf/2609.09134v1#page=5)
+[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] shows why harness transfer cannot substitute for evaluation after post-training. Whole-trajectory imitation harms all seven Qwen tasks despite upward reuse. Revised v2 reports +8.2 points on six tasks with headroom versus +0.9 from matched self-training (reported Welch test, not paired query inference). Evaluate the same update under both harnesses and compare student-state/whole-trajectory supervision. [Table 1, PDF p. 5](https://arxiv.org/pdf/2609.09134v2#page=5)
 
-Its LLM-judge planning-defect shares are conditioned on failed rollouts, and the prose overall failure rates have an unreconciled denominator relative to task means. Keep outcome scores, failure composition and causal mechanism claims separate. An under-one-hour SFT run is not total adaptation cost. [Table 3 and Appendices B-D, PDF pp. 6-10](https://arxiv.org/pdf/2609.09134v1#page=6)
+V2 replaces failure-conditioned judge shares with deterministic rule-based rates across all runs on three tasks: planning defects 2.2→12.2% after imitation and 0.6% after correction. The anomaly correction variant in the failure analysis differs from the main table; timing for SFT alone omits full adaptation cost. [Table 3 and Appendices B–D, PDF pp. 6–12](https://arxiv.org/pdf/2609.09134v2#page=6)
 
 ## Operational adaptation and diagnostic evidence
 
@@ -97,3 +97,19 @@ The existing seed review already identifies related limits in [[self-improving-a
 [[self-improving-agents/zhan-2026-evimap-measured-evidence-as-memory]] — Strengthens need to store actual paired evidence rather than narrative credit; rerun the unchanged parent, not just the child, to detect lucky success. Compare Ruler-SI and REUSE for gate efficiency versus statistical guarantees. [Pinned PDF](https://arxiv.org/pdf/2612.48915v1).
 
 [[self-improving-agents/ma-2026-return-to-the-rules-black]] — Provides a benchmark comparator for domain-specific artifact optimization and changing evaluator populations. Use fixed anchors and cost/accounting, but require common-start matched improver test before claiming recursion. [Pinned PDF](https://arxiv.org/pdf/2612.49047v1).
+
+## January 1 — What to improve, independent verification, and adaptation transfer
+
+[[self-improving-agents/cuconasu-2026-learning-what-to-improve-group]] — Strengthens group/domain-specific target discovery; a transferable optimizer still needs local evidence and an independently protected release gate. Compare continual personal agents and REUSE: the learned diagnostic criterion is not itself an independent certification of improvement. [Pinned PDF](https://arxiv.org/pdf/2612.50973v1).
+
+[[self-improving-agents/chen-2026-robust-rsi-fault-repair-in]] — Strengthens the distinction between performance gate and semantic correctness gate; preserve verified repairs independently of selected checkpoint. Compare EviMap, EnvHarness and Recursive Self-Deterioration. [Pinned PDF](https://arxiv.org/pdf/2612.50976v1).
+
+[[self-improving-agents/yang-2026-physical-rsi-gym-an-evaluation]] — Directly narrows universal RSI claims: transfer of task competence differs from ability to learn the target, and prior gain need not survive. Compare EmbRSI-Bench, ParetoRSI-Gym and eSPIRIT. [Pinned PDF](https://arxiv.org/pdf/2612.50975v1).
+
+[[self-improving-agents/hu-2026-peacodec-automatic-compressor-discovery-with]] — Supports versioned external memory and trusted dev-score records; narrows claim that context resets lower total costs or improve the improver. Compare EviMap and RSI-Kernel. [Pinned PDF](https://arxiv.org/pdf/2612.51042v1).
+
+[[self-improving-agents/hua-2026-learning-to-evolve-skill-policy]] — Relevant learned skill extractor/solver co-evolution comparator for CoSkill and MemDist; reward the quality of the evolved policy, not a large gap from a degraded baseline. No independent common-start transfer test of a learned outer optimizer. [Pinned PDF](https://arxiv.org/pdf/2612.32082v1).
+
+[[self-improving-agents/zhang-2026-understanding-the-recursive-in-recursive]] — Strengthens the shape of an appropriate second-order test: same experience, updater budget and held-out deployment, while narrowing inference from a favorable replicate. Relate to AIDE², RSI-Opt and Skill∞. [Pinned PDF](https://arxiv.org/pdf/2612.33075v1).
+
+[[self-improving-agents/tan-2026-metarsi-rsi2-a-meta-recursive]] — Strengthens direct test of revisable orchestration with typed write boundaries; narrows universal RSI claim to verifier-supported tasks and observed finite horizon. Compare Hyperagents, CoSkill and AIDE². [Pinned PDF](https://arxiv.org/pdf/2609.06396v2).

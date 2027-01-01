@@ -1,43 +1,41 @@
 ---
 title: "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails"
-authors: "Zhou Yu et al."
+authors: "Zhou Yu; Bin Bi; Shiva Kumar Pentyala; Shubham Mehrotra; Sougata Chaudhuri; Shilpa Bhagavath; Zeyuan Chen; Ran Xu; James Zhu; Sitaram Asur; Phil L Mui"
 year: 2026
 doi: "arXiv:2609.09134"
-category: self-improving-agents
+category: "self-improving-agents"
 source_format: "pdf"
 text_extractor: "pdftotext-layout"
-text_extracted_date: "2026-09-21"
-arxiv_version: "2609.09134v1"
-pdf_pages: 10
-pdf_sha256: "ae8b8973f7964fca32b192fe3166ac66edb1afb78ad2b5212ec33b892a25cc34"
+text_extracted_date: "2027-01-01"
+arxiv_version: "2609.09134v2"
+pdf_pages: 13
+pdf_sha256: "f2dd896e60f316cecbfb9bbf4382ce710bf19b2076b8a34c048d73a2823d7095"
 ---
 
 ## Summary
 
-Harness and weight adaptation can interfere: copying an expert's complete trajectories degrades a weaker agent under its evolved harness, while expert correction of localized student mistakes largely preserves harness gains. This is a compatibility result for sequential adaptation, not evidence that a learned self-editing controller compounds indefinitely. [PDF §§3-4, pp. 4-7](https://arxiv.org/pdf/2609.09134v1#page=4)
+Expert imitation under a student-evolved harness degrades success, whereas execution-verified localized correction improves six non-ceiling tasks; the revised report adds matched self-training and deterministic failure-label controls.
 
-[Source review](../../sources/yu-2026-co-evolving-harnesses-and-models.md) · [Exact PDF](../../papers/yu-2026-co-evolving-harnesses-and-models.pdf). No official implementation repository verified; no benchmark reproduced.
+[Source review](../../sources/yu-2026-co-evolving-harnesses-and-models.md) · [Exact PDF](../../papers/yu-2026-co-evolving-harnesses-and-models.pdf) · [Pinned v2](https://arxiv.org/pdf/2609.09134v2). Updated from v1 on 2027-01-01; 13-page exact v2, predecessor hash ae8b8973f7964fca32b192fe3166ac66edb1afb78ad2b5212ec33b892a25cc34 remains in Git history. Material changes: execution-verified correction, loss mask, validation selection, six-task outcome and matched self-training control; deterministic all-run failure categories and clarified denominators replace v1 failure-conditioned judge shares. Old v1 numbers are version-specific and are not current results. No official paper implementation verified, no replication.
 
 ## Key Contributions
 
-- Separates stronger-model use of a weaker model's harness from the weaker model's ability to imitate that expert.
-- Demonstrates an interaction: the imitation recipe improves a baseline harness's mean but harms the evolved harness on every Qwen task.
-- Proposes student-state, single-turn expert corrections before LoRA SFT, retaining the student's surrounding trajectory. The mechanism preserves supervision locality; it is not policy-gradient RL. [PDF pp. 4-7, 10](https://arxiv.org/pdf/2609.09134v1#page=6)
+Separate upward harness reuse from student post-training. Whole-trajectory imitation shifts planning and can negate scaffold improvements; a designed MLE pipeline corrects individual student-visited turns without modifying the outer improver. Sequential adaptation only. [PDF pp. 4–7](https://arxiv.org/pdf/2609.09134v2#page=4).
 
 ## Methodology and Architecture
 
-A Gemini meta-agent proposes validation-gated edits to prompts, tools, hooks, context management and subagent configuration. Qwen3-Coder-30B-A3B executes seven enterprise task types. Following harness evolution, an MLE agent localizes failing student turns; Gemini generates three corrections and a judge selects one. Corrected trajectories and self-successes train LoRA adapters. Final tests are held out from harness optimization. The task environments forbid direct database writes where MCP use is required and expose tool errors, so absolute scores are not automatically comparable with the antecedent suite. [§3.1 and Appendix B, PDF pp. 4, 9-10](https://arxiv.org/pdf/2609.09134v1#page=4)
+Seven enterprise tasks, 100 instances each (20 train,20 validation,60 test), Gemini-3.1-Pro-preview proposer, Qwen3-Coder-30B-A3B executor, GEPA-style harness search (three seeds, $20 each, 600s rollout); retain best validation harness across seeds. Direct DB actions disallowed where MCP required. LoRA SFT two epochs, rank 16/64 and recipe selected on validation, fixed test. Full teacher imitation uses successful teacher and student trajectories. For correction MLE localizes a failed student turn, samples three expert replacements, retains only ones from which the student completes the task; loss on corrected turn, up to 400 verified turns plus 50 own passing rollouts. Three tasks explore variants selected on validation. Matched row-count self-training repeats the same successes without expert tokens. [PDF pp. 4, 6–7, 10–11](https://arxiv.org/pdf/2609.09134v2#page=10).
 
 ## Results
 
-Across seven tasks, Table 1 reports Qwen mean test success of 29.2% with the base harness, 78.0% with the evolved harness, 63.1% after imitation under the evolved harness, and 79.7% after localized correction. Baseline-harness imitation instead reaches 35.5%. Reported SEMs concern three runs, not evidence of independent repeated harness searches. Correction gains on five tasks and slightly regresses payroll/budget; +1.7 points is not established as a statistically significant paired gain. [Table 1, PDF p. 5](https://arxiv.org/pdf/2609.09134v1#page=5)
+- Seven Qwen tasks, Table 1: base 29.2%, evolved 78.0%, full imitation under evolved 63.1% (−14.9 pp), imitation under base 35.7% (+6.5). Gemini on its own base 84.4→93.6% using Qwen harness, but payroll/budget decline; Gemma WebArena only 46.7→55.6 after evolution→41.1 after imitation. [PDF pp. 4–6](https://arxiv.org/pdf/2609.09134v2#page=5).
+- Revised correction arm excludes near-ceiling browser automation (97.3%), six-task evolved reference 74.8→83.0% (+8.2 pp, reported Welch p<0.01), all six improve; matched self-training 75.7 (+0.9, not significant), correction +7.3 vs self-training (reported p<0.001). Not comparable directly to v1 seven-task 79.7%: updated recipe and different denominator. [PDF pp. 5, 7, 11](https://arxiv.org/pdf/2609.09134v2#page=7).
+- Revised Table 3: planning defects as a share of ALL runs on three tasks, evolved base 2.2%, imitation 12.2%, correction 0.6%; domain knowledge errors 9.8,11.9,6.9. Labels now computed by deterministic trace/workspace/scorer rules, not LLM-assigned; blinded LLM mapping check 92% agreement for missing knowledge vs other (κ=.64), seven-category 74.7%. Anomaly correction failure-analysis variant differs from Table 1 arm. Newcombe intervals are per task/training draw, not independent harness searches. [PDF pp. 6–7, 11–12](https://arxiv.org/pdf/2609.09134v2#page=11).
 
-Gemma replication covers only WebArena: 46.7% base, 55.6% evolved, 41.1% after imitation. Gemini's Qwen-harness transfer improves its mean from 84.4% to 93.6%, but two tasks decline versus its own baseline. Do not summarize either result as uniform cross-model/domain transfer. [PDF pp. 4-5](https://arxiv.org/pdf/2609.09134v1#page=5)
+## Limitations
 
-Planning-defect labels rise from 1.1% to 14.6% of failures with imitation and remain 1.8% with correction. These judge-labeled, failure-conditioned shares and case studies support a planning-fit hypothesis, not a causal mechanism estimate. Section 3.4's 28.9%/26.8% overall failure rates do not match complements of Table 1's means; denominators remain unresolved. An under-one-hour fine-tune excludes end-to-end teacher/search costs. Repeated co-evolution and joint optimization remain proposed extensions. [Table 3, §4, Appendices B-D, PDF pp. 6-10](https://arxiv.org/pdf/2609.09134v1#page=6)
+Do not infer recipe universally safe from six selected non-ceiling tasks, multiple training draws on same splits and one Gemma replication; Welch test is not a paired item-level test. Failure categories chosen after inspecting runs, sensitivity and blind check support labels but do not isolate planning causally. Variant difference limits mechanism attribution. No randomized turn-localization control, cross-domain learned-editor transfer or repeated co-evolution curve. Under-one-hour training cost excludes harness search, teacher generation/verification and test costs. Joint RL/update-aware harness design are future work. [PDF pp. 6–7, 10–12](https://arxiv.org/pdf/2609.09134v2#page=7).
 
 ## Related Papers
 
-[[hebbar-2026-sia-self-improving-ai]] and [[gao-2026-experience-funnel-a-state-policy]] provide joint/alternating adaptation comparators; this paper adds a negative composition control. [[xu-2026-adapting-the-interface-not-the]] and [[yue-2026-ecdysis-efficient-and-effective-training]] transfer or repair harnesses without this subsequent student-weight intervention. [[feng-2026-coskill-joint-reinforcement]] trains an editing role; this fixed correction procedure does not answer the learned-editor question.
-
-Connected synthesis: [[overviews/self-improving-llm-agents]], [[concepts/procedural-self-improvement]], [[concepts/evaluating-self-improvement]], and [[questions/does-a-modifiable-meta-procedure-improve-skill-library-co-training]].
+[[hebbar-2026-sia-self-improving-ai]] and [[gao-2026-experience-funnel-a-state-policy]] compare harness/policy state; [[feng-2026-coskill-joint-reinforcement]] trains editing roles whereas this procedure is fixed. [[overviews/self-improving-llm-agents]], [[concepts/procedural-self-improvement]], [[concepts/evaluating-self-improvement]], [[questions/does-a-modifiable-meta-procedure-improve-skill-library-co-training]].
