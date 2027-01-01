@@ -29,8 +29,8 @@
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
-    "publication_status": "validated_batch_on_branch_when_visible",
-    "merge_status": "verify_live_PR_and_default_branch",
+    "publication_status": "published_and_verified_main",
+    "merge_status": "merged",
     "admitted": [
       {
         "id": "2612.50973",
@@ -87,7 +87,12 @@
         "stem": "yu-2026-co-evolving-harnesses-and-models",
         "change": "material revision exact PDF replaced; prior version retained in history"
       }
-    ]
+    ],
+    "merge_commit": "f6a6e2844afc453a107993618e93e5abdee40f8f",
+    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/21",
+    "verified_tree": "6633c623ae83bcef0b3f12d60588badb2bed8617",
+    "dashboard_deploy": "6b37d0de335768f5348d5101",
+    "dashboard_status": "production ready/current; exact 52-paper papers.js SHA256 50b4ef3827e1abc6b2f50b06c1c9cbceadc6719e723bc218af361992e402e656; every pinned URL verified and pending excluded"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -683,11 +688,11 @@
   "live_repository_snapshot": {
     "checked_date_utc": "2027-01-01",
     "default_branch": "main",
-    "head": "c2409a8dede2f2729a878326520ab2ecde5dea86",
+    "head": "f6a6e2844afc453a107993618e93e5abdee40f8f",
     "open_prs_before_this_checkpoint": [
       12
     ],
-    "note": "45 exact papers, #19 and #20 merged; stale draft #12 preserved. Production verified at 45."
+    "note": "52 exact admitted; #21 merged with one revised pin; dashboard production verified, stale draft #12 preserved."
   },
   "scan_attempt_history": [
     {
