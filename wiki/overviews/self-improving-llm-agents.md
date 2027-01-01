@@ -46,7 +46,7 @@ question unanswered.
 
 ## Compatibility between harness and weight updates
 
-[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] adds a negative composition result: expert-trajectory imitation reduces mean test success from 78.0% to 63.1% under a Qwen-evolved enterprise harness, while localized correction reaches 79.7%. The latter gains on five tasks and slightly regresses two. This narrows any assumption that a stronger teacher and an improved scaffold automatically produce additive gains. Student-state supervision is a concrete compatibility control alongside SIA and Experience Funnel, not a demonstrated self-editable editor or long-run co-evolution result. [PDF pp. 4-7](https://arxiv.org/pdf/2609.09134v1#page=5)
+[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] v2 retains the seven-task negative composition result (78.0→63.1% after expert imitation), but adds execution-verified localized correction on six non-ceiling tasks (74.8→83.0%, compared with 75.7% matched self-training). Distinct denominators and updated protocol; do not compare directly with v1 seven-task correction score. Student-state supervision is a compatibility control, not a learned self-editable editor or long-run co-evolution result. [PDF pp. 5–7](https://arxiv.org/pdf/2609.09134v2#page=5)
 
 ## Seed papers
 
@@ -218,3 +218,19 @@ These papers broaden operational and diagnostic controls without resolving the H
 [[self-improving-agents/zhan-2026-evimap-measured-evidence-as-memory]] — A shared evidence map of version-by-task outcomes and paired traces distinguishes overall harness gains from individual claimed fixes. [Pinned PDF](https://arxiv.org/pdf/2612.48915v1).
 
 [[self-improving-agents/ma-2026-return-to-the-rules-black]] — Offline coding agents evolve game-specific executable rule policies; sealed competitive play and code/action audit expose cohort effects and silent semantic failures. [Pinned PDF](https://arxiv.org/pdf/2612.49047v1).
+
+## January 1 — Additional reviewed evidence
+
+[[self-improving-agents/cuconasu-2026-learning-what-to-improve-group]] — Learns an interpretable group-specific gap definition from conversations and feedback, improving detection recall before any downstream agent changes are attempted. [Pinned PDF](https://arxiv.org/pdf/2612.50973v1).
+
+[[self-improving-agents/chen-2026-robust-rsi-fault-repair-in]] — Model scores can improve while inherited training pipelines retain or reintroduce faults; independent behavioral probes expose lost repairs across trial histories. [Pinned PDF](https://arxiv.org/pdf/2612.50976v1).
+
+[[self-improving-agents/yang-2026-physical-rsi-gym-an-evaluation]] — Unifies seven physical-agent methods and separates transfer of initial capability from transfer of subsequent adaptation, with frequent regression and forgetting. [Pinned PDF](https://arxiv.org/pdf/2612.50975v1).
+
+[[self-improving-agents/hu-2026-peacodec-automatic-compressor-discovery-with]] — Multi-session compressor discovery carries code and independently measured facts between fresh agent sessions, reducing per-call context without a consistent total-token or quality gain. [Pinned PDF](https://arxiv.org/pdf/2612.51042v1).
+
+[[self-improving-agents/hua-2026-learning-to-evolve-skill-policy]] — SCALE co-trains the skill extractor and solver with a trajectory-distribution transport surrogate to reward skills for longer-term evolution rather than immediate improvement. [Pinned PDF](https://arxiv.org/pdf/2612.32082v1).
+
+[[self-improving-agents/zhang-2026-understanding-the-recursive-in-recursive]] — RSI-Kernel distills executable-search evidence into conditional optimizer rules; matched parent inheritance helps some held-out operators but independent successor replicates reverse the result. [Pinned PDF](https://arxiv.org/pdf/2612.33075v1).
+
+[[self-improving-agents/tan-2026-metarsi-rsi2-a-meta-recursive]] — MetaRSI composes typed data, harness and model updates under a scheduler that itself can be revised; reports better multi-term gains while both paths still plateau. [Pinned PDF](https://arxiv.org/pdf/2609.06396v2).

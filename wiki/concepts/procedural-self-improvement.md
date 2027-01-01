@@ -26,7 +26,7 @@ SkillForge adds explicit invocation and outcome-based maintenance, while SESA le
 
 ## Compatibility is a separate adaptation axis
 
-[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] distinguishes changing a harness from updating the model that uses it. Its fixed expert-correction procedure supervises student-visited states before LoRA SFT, avoiding most of the degradation caused by whole-trajectory imitation. The changed objects are harness artifacts and student weights; the experiment does not train or self-edit the outer correction procedure. Repeated co-evolution is proposed, not established by a multi-round curve. [PDF §§3.3-4, pp. 4-7](https://arxiv.org/pdf/2609.09134v1#page=6)
+[[self-improving-agents/yu-2026-co-evolving-harnesses-and-models]] distinguishes changing a harness from updating the model that uses it. Its fixed expert-correction procedure supervises student-visited states before LoRA SFT, avoiding most of the degradation caused by whole-trajectory imitation. The changed objects are harness artifacts and student weights; the experiment does not train or self-edit the outer correction procedure. Repeated co-evolution is proposed, not established by a multi-round curve. [PDF §§3.3-4, pp. 4-7](https://arxiv.org/pdf/2609.09134v2#page=6)
 
 ## Retrieval and optimizer state
 

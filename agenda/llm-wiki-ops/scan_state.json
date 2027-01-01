@@ -25,65 +25,69 @@
   },
   "last_successful_scan_utc": "2026-09-11T15:04:36+00:00",
   "current_scan": {
-    "attempt_date_utc": "2026-12-31",
+    "attempt_date_utc": "2027-01-01",
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
-    "publication_status": "published_and_verified_main",
-    "merge_status": "merged",
+    "publication_status": "validated_batch_on_branch_when_visible",
+    "merge_status": "verify_live_PR_and_default_branch",
     "admitted": [
       {
-        "id": "2610.32026",
-        "version": "2610.32026v1",
-        "stem": "lu-2026-rsi-opt-recursive-self-improvement",
+        "id": "2612.50973",
+        "version": "2612.50973v1",
+        "stem": "cuconasu-2026-learning-what-to-improve-group",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.08379",
-        "version": "2612.08379v1",
-        "stem": "ma-2026-what-carries-forward-after-failure",
+        "id": "2612.50976",
+        "version": "2612.50976v1",
+        "stem": "chen-2026-robust-rsi-fault-repair-in",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2609.33180",
-        "version": "2609.33180v2",
-        "stem": "sun-2026-which-self-improvements-should-we",
+        "id": "2612.50975",
+        "version": "2612.50975v1",
+        "stem": "yang-2026-physical-rsi-gym-an-evaluation",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.45062",
-        "version": "2612.45062v1",
-        "stem": "wang-2026-reascent-recursive-self-improvement-beyond",
+        "id": "2612.51042",
+        "version": "2612.51042v1",
+        "stem": "hu-2026-peacodec-automatic-compressor-discovery-with",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.48797",
-        "version": "2612.48797v1",
-        "stem": "zhou-2026-self-evolving-ai-agents-acquire",
+        "id": "2612.32082",
+        "version": "2612.32082v1",
+        "stem": "hua-2026-learning-to-evolve-skill-policy",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.48915",
-        "version": "2612.48915v1",
-        "stem": "zhan-2026-evimap-measured-evidence-as-memory",
+        "id": "2612.33075",
+        "version": "2612.33075v1",
+        "stem": "zhang-2026-understanding-the-recursive-in-recursive",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.49047",
-        "version": "2612.49047v1",
-        "stem": "ma-2026-return-to-the-rules-black",
+        "id": "2609.06396",
+        "version": "2609.06396v2",
+        "stem": "tan-2026-metarsi-rsi2-a-meta-recursive",
         "change": "new_exact_pdf_review"
       }
     ],
     "watermark_advanced": false,
-    "coverage_note": "Four backlog papers (two scope-screen, two priority), three recent submissions. Original 910 plus 3 new metadata records; 27 priority backlog remaining, other scope/revisions/conferences incomplete. Two oversized PDFs blocked.",
-    "branch": "codex/reflectiveloop-daily-2026-12-31",
-    "base_commit": "cb8ff47edf115e35260687c74ae2f57d32058254",
-    "merge_commit": "55c47d2eb235aef7ab68e0d63f394a735203d0a9",
-    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/19",
-    "verified_tree": "ca45a93e73a7364afa5bcfd8bbf6c7837715c2d8",
-    "dashboard_deploy": "6b367e2dc4801bfc6fb2f62e",
-    "dashboard_status": "production ready; exact 45-paper papers.js bytes verified at SHA256 846e33442be10d80721231cdd32fd151a27e5db3545f20d18e16c246a355dbc4"
+    "coverage_note": "Four recent and three priority backlog papers admitted; five recent submittedDate records reviewed, one exact PDF transport-blocked. 918 total metadata rows; 24 priority reviews remain, revision/conference coverage incomplete. Three oversized PDFs blocked.",
+    "branch": "codex/reflectiveloop-daily-2027-01-01",
+    "base_commit": "c2409a8dede2f2729a878326520ab2ecde5dea86",
+    "revisions": [
+      {
+        "id": "2609.09134",
+        "old": "2609.09134v1",
+        "new": "2609.09134v2",
+        "stem": "yu-2026-co-evolving-harnesses-and-models",
+        "change": "material revision exact PDF replaced; prior version retained in history"
+      }
+    ]
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -206,8 +210,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/karten-2026-continual-harness-online-adaptation-for.json",
       "base64_payload_bytes": 42335568,
-      "retry_result": "Existing reviewed bundle preserved; gh unauthenticated, base64 size exceeds 16 MiB; no oversized request, no altered PDF.",
-      "last_checked_utc": "2026-12-31T16:00:00Z",
+      "retry_result": "Cloud gh unauthenticated; exact reviewed bytes exceed connector 16 MiB base64 envelope. Preserve existing drafts, no altered bytes.",
+      "last_checked_utc": "2027-01-01T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     },
     {
@@ -220,9 +224,23 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/xia-2026-skillrl-evolving-agents-via-recursive.json",
       "base64_payload_bytes": 17537600,
-      "retry_result": "Existing reviewed bundle preserved; gh unauthenticated, base64 size exceeds 16 MiB; no oversized request, no altered PDF.",
-      "last_checked_utc": "2026-12-31T16:00:00Z",
+      "retry_result": "Cloud gh unauthenticated; exact reviewed bytes exceed connector 16 MiB base64 envelope. Preserve existing drafts, no altered bytes.",
+      "last_checked_utc": "2027-01-01T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
+    },
+    {
+      "id": "2612.51192",
+      "version": "2612.51192v1",
+      "stem": "zhang-2026-dreamone-video-only-dreaming-enables",
+      "url": "https://arxiv.org/pdf/2612.51192v1",
+      "sha256": "512f6d1de909864dc4feec00990fd94751e131402f6d1cd14c07920da759378a",
+      "bytes": 19008196,
+      "pages": 22,
+      "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
+      "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/zhang-2026-dreamone-video-only-dreaming-enables.md",
+      "base64_payload_bytes": 25344264,
+      "last_checked_utc": "2027-01-01T16:00:00Z",
+      "retry_result": "Exact download succeeded; 16 MiB connector envelope exceeded, cloud Git unauthenticated; no altered bytes."
     }
   ],
   "scan_history": [
@@ -451,6 +469,67 @@
       "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/18",
       "verified_tree": "b4f03ae850c8bc307ca7e3d97f21d276dbd77f97",
       "dashboard_deploy": "6b352d44af4d8358780d011b"
+    },
+    {
+      "attempt_date_utc": "2026-12-31",
+      "coverage_start_utc": "2026-09-04T15:04:36+00:00",
+      "coverage_cutoff_utc": null,
+      "status": "partial_backfill_review",
+      "publication_status": "published_and_verified_main",
+      "merge_status": "merged",
+      "admitted": [
+        {
+          "id": "2610.32026",
+          "version": "2610.32026v1",
+          "stem": "lu-2026-rsi-opt-recursive-self-improvement",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.08379",
+          "version": "2612.08379v1",
+          "stem": "ma-2026-what-carries-forward-after-failure",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2609.33180",
+          "version": "2609.33180v2",
+          "stem": "sun-2026-which-self-improvements-should-we",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.45062",
+          "version": "2612.45062v1",
+          "stem": "wang-2026-reascent-recursive-self-improvement-beyond",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.48797",
+          "version": "2612.48797v1",
+          "stem": "zhou-2026-self-evolving-ai-agents-acquire",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.48915",
+          "version": "2612.48915v1",
+          "stem": "zhan-2026-evimap-measured-evidence-as-memory",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.49047",
+          "version": "2612.49047v1",
+          "stem": "ma-2026-return-to-the-rules-black",
+          "change": "new_exact_pdf_review"
+        }
+      ],
+      "watermark_advanced": false,
+      "coverage_note": "Four backlog papers (two scope-screen, two priority), three recent submissions. Original 910 plus 3 new metadata records; 27 priority backlog remaining, other scope/revisions/conferences incomplete. Two oversized PDFs blocked.",
+      "branch": "codex/reflectiveloop-daily-2026-12-31",
+      "base_commit": "cb8ff47edf115e35260687c74ae2f57d32058254",
+      "merge_commit": "55c47d2eb235aef7ab68e0d63f394a735203d0a9",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/19",
+      "verified_tree": "ca45a93e73a7364afa5bcfd8bbf6c7837715c2d8",
+      "dashboard_deploy": "6b367e2dc4801bfc6fb2f62e",
+      "dashboard_status": "production ready; exact 45-paper papers.js bytes verified at SHA256 846e33442be10d80721231cdd32fd151a27e5db3545f20d18e16c246a355dbc4"
     }
   ],
   "manual_ingestions": [
@@ -602,13 +681,13 @@
     }
   ],
   "live_repository_snapshot": {
-    "checked_date_utc": "2026-12-31",
+    "checked_date_utc": "2027-01-01",
     "default_branch": "main",
-    "head": "cb8ff47edf115e35260687c74ae2f57d32058254",
+    "head": "c2409a8dede2f2729a878326520ab2ecde5dea86",
     "open_prs_before_this_checkpoint": [
       12
     ],
-    "note": "38 exact admitted; #18 merged, dashboard production verified at 38; stale draft #12 preserved."
+    "note": "45 exact papers, #19 and #20 merged; stale draft #12 preserved. Production verified at 45."
   },
   "scan_attempt_history": [
     {
@@ -682,10 +761,11 @@
     "classification_counts": {
       "scope_screen_candidate": 594,
       "admitted_revision_comparison_needed": 3,
-      "priority_fulltext_review": 27,
+      "admitted_reviewed_exact_pdf": 20,
       "metadata_only_scope_screen": 268,
+      "priority_fulltext_review": 24,
       "admitted_pinned_version": 8,
-      "admitted_reviewed_exact_pdf": 13
+      "reviewed_exact_pdf_transport_blocked": 1
     },
     "published_month_counts": {
       "2026-09": 159,
@@ -701,7 +781,7 @@
       "same_query_returned_total": 0,
       "note": "arXiv Atom submissions; not independent revision/conference scan"
     },
-    "inventory_total_with_incremental": 913,
+    "inventory_total_with_incremental": 918,
     "recent_window_dec31": {
       "start_utc": "2026-12-30T16:00:00Z",
       "end_utc": "2026-12-31T16:00:00Z",
@@ -712,6 +792,19 @@
         "2612.49047v1"
       ],
       "note": "Submission query only; prior zero interval and all 3 new metadata candidates reviewed, exact PDFs admitted. Independent revision and conference coverage remains incomplete."
+    },
+    "recent_window_jan1": {
+      "start_utc": "2026-12-31T16:00:00Z",
+      "end_utc": "2027-01-01T16:00:00Z",
+      "same_query_returned_total": 5,
+      "returned_ids": [
+        "2612.50975v1",
+        "2612.50976v1",
+        "2612.51042v1",
+        "2612.50973v1",
+        "2612.51192v1"
+      ],
+      "note": "All five exact full texts reviewed; four recent admitted, DreamOne transport-blocked. Independent revision and conference coverage remains incomplete."
     }
   },
   "admitted_version_check_2026_12_31": {
@@ -740,7 +833,9 @@
         "available": "2609.04865v2",
         "last_updated_utc": "2026-09-11T01:46:41Z",
         "title": "CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution",
-        "status": "review_required"
+        "status": "version_pdf_unavailable_retry",
+        "last_checked": "2027-01-01",
+        "blocker": "exact PDF endpoint HTTP 404; keep v1 pinned"
       },
       {
         "pinned": "2603.19461v1",
@@ -761,7 +856,11 @@
         "available": "2609.09134v2",
         "last_updated_utc": "2026-12-06T19:06:43Z",
         "title": "Co-Evolving Harnesses and Models: On-Policy Correction Helps Weaker Models Catch Up Where Imitation Fails",
-        "status": "review_required"
+        "status": "material_revision_reviewed_replaced_pinned",
+        "reviewed_date": "2027-01-01",
+        "prior_sha256": "ae8b8973f7964fca32b192fe3166ac66edb1afb78ad2b5212ec33b892a25cc34",
+        "new_sha256": "f2dd896e60f316cecbfb9bbf4382ce710bf19b2076b8a34c048d73a2823d7095",
+        "changes": "verified correction, six non-ceiling task score, matched self-training, deterministic all-run labels, validation-selected rank"
       },
       {
         "pinned": "2606.09498v1",
