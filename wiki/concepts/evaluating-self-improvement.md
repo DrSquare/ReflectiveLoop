@@ -117,3 +117,13 @@ The existing seed review already identifies related limits in [[self-improving-a
 [[self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing]] relies on verifier-blind behavioral probes, not absence of a hidden evaluation: one blind selector chose a 55-scoring artifact over a 95 one; shared wrong premises also persist. Audit both selected and discarded changes with independent domain-specific evaluation. [PDF pp. 25–26](https://arxiv.org/pdf/2610.14224v1#page=25).
 
 [[self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted]] uses explicit likelihoods and novel-intervention forecasting; good prediction need not identify a unique mechanism, and sample-efficiency gains do not establish compute efficiency or a better improver. Report matched common-cohort loss and all-cell failure-inclusive pass rate separately. [PDF pp. 2, 5, 8, 37–38](https://arxiv.org/pdf/2608.09696v5#page=37).
+
+[[self-improving-agents/neohorse-2026-neohorse-1-towards-recursive-self]] — Adds a practical bridge from serving observations to post-training; distinguish demand proxy from actual deficiency and separately test the next data-selection policy after updating the model. The single pass cannot establish recursive acceleration.
+
+[[self-improving-agents/zhang-2026-skill-lock-in-silent-retirement]] — Strengthens the argument for domain- and routed-task-specific causal evaluation of a skill; retirement and admission have asymmetric objectives, and repeated inspections require appropriate error control. Certification is not a demonstrated second-order improvement.
+
+[[self-improving-agents/wang-2026-cadence-bounded-two-tempo-recursive]] — The separation of verified local skill, persistent playbook and held-fixed acceptor complements harness work; it supports inspectable bounded artifact evolution, not evolution of the improver.
+
+[[self-improving-agents/zhang-2026-rewriting-their-own-rules-verifier]] — Narrows the evaluator-failure claim: a gate can reject repairs even if the optimizer proposes them, and failure to improve need not be new harm. Independently evaluate proposer, selector and behavior across models.
+
+[[self-improving-agents/arslan-2026-one-label-to-identify-not]] — A few external labels can identify a reusable task-specific reward procedure rather than directly correcting isolated outputs. This parallels active experimental disambiguation in Model Discovery Agent; neither demonstrates universally valid self-generated rewards.

@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **54 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **59 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -23,6 +23,14 @@ qmd search "verifier" -c pending                            # not-admitted draft
 ```
 
 The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added January 2, 2027 — daily scan (priority backlog)
+
+- [NeoHorse-1: Towards Recursive Self-Improvement via Agentic Post-Training with Routing Harness](wiki/self-improving-agents/neohorse-2026-neohorse-1-towards-recursive-self.md) — NeoHorse-1 converts production routing signals and tool-interaction trajectories into staged post-training data, showing a single-pass benefit without demonstrating repeated improvement.
+- [Skill Lock-In: Silent Retirement Failures in Self-Evolving LLM Skill Libraries](wiki/self-improving-agents/zhang-2026-skill-lock-in-silent-retirement.md) — PAWL uses randomized skill withholding and sequential confidence bounds to retire harmful advice and govern admission under biased feedback, but broad held-out accuracy gains remain unestablished.
+- [Cadence: bounded two-tempo recursive self-improvement in language-model agents](wiki/self-improving-agents/wang-2026-cadence-bounded-two-tempo-recursive.md) — Cadence separates within-game verified skill admission from between-game playbook revision and fixed promotion tests, yielding a selected strategy improvement in one Minecraft campaign.
+- [Rewriting Their Own Rules: Verifier Signals and Specification Violations in Self-Improving LLM Agents](wiki/self-improving-agents/zhang-2026-rewriting-their-own-rules-verifier.md) — A visible-test gate can prevent a self-editing coding agent from retaining prompts that reduce specification violations; the effect depends on model behavior.
+- [One Label to Identify, Not to Supervise: Escaping Majority Lock-in in Label-Free Self-Improvement](wiki/self-improving-agents/arslan-2026-one-label-to-identify-not.md) — Diagnose-Then-Repair uses a small label budget to identify a task-wide candidate procedure rather than directly supervise a single example, correcting shared majority errors in structured tasks.
 
 ## Added January 2, 2027 — one-time user supplement
 

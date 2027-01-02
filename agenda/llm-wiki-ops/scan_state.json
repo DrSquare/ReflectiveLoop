@@ -25,74 +25,48 @@
   },
   "last_successful_scan_utc": "2026-09-11T15:04:36+00:00",
   "current_scan": {
-    "attempt_date_utc": "2027-01-01",
+    "attempt_date_utc": "2027-01-02",
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
-    "publication_status": "published_and_verified_main",
-    "merge_status": "merged",
+    "publication_status": "prepared_exact_pdf_review",
+    "merge_status": "pending_validation_and_publication",
     "admitted": [
       {
-        "id": "2612.50973",
-        "version": "2612.50973v1",
-        "stem": "cuconasu-2026-learning-what-to-improve-group",
+        "id": "2609.08183",
+        "version": "2609.08183v2",
+        "stem": "neohorse-2026-neohorse-1-towards-recursive-self",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.50976",
-        "version": "2612.50976v1",
-        "stem": "chen-2026-robust-rsi-fault-repair-in",
+        "id": "2612.38463",
+        "version": "2612.38463v1",
+        "stem": "zhang-2026-skill-lock-in-silent-retirement",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.50975",
-        "version": "2612.50975v1",
-        "stem": "yang-2026-physical-rsi-gym-an-evaluation",
+        "id": "2612.46053",
+        "version": "2612.46053v1",
+        "stem": "wang-2026-cadence-bounded-two-tempo-recursive",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.51042",
-        "version": "2612.51042v1",
-        "stem": "hu-2026-peacodec-automatic-compressor-discovery-with",
+        "id": "2612.36177",
+        "version": "2612.36177v1",
+        "stem": "zhang-2026-rewriting-their-own-rules-verifier",
         "change": "new_exact_pdf_review"
       },
       {
-        "id": "2612.32082",
-        "version": "2612.32082v1",
-        "stem": "hua-2026-learning-to-evolve-skill-policy",
-        "change": "new_exact_pdf_review"
-      },
-      {
-        "id": "2612.33075",
-        "version": "2612.33075v1",
-        "stem": "zhang-2026-understanding-the-recursive-in-recursive",
-        "change": "new_exact_pdf_review"
-      },
-      {
-        "id": "2609.06396",
-        "version": "2609.06396v2",
-        "stem": "tan-2026-metarsi-rsi2-a-meta-recursive",
+        "id": "2612.37014",
+        "version": "2612.37014v1",
+        "stem": "arslan-2026-one-label-to-identify-not",
         "change": "new_exact_pdf_review"
       }
     ],
     "watermark_advanced": false,
-    "coverage_note": "Four recent and three priority backlog papers admitted; five recent submittedDate records reviewed, one exact PDF transport-blocked. 918 total metadata rows; 24 priority reviews remain, revision/conference coverage incomplete. Three oversized PDFs blocked.",
-    "branch": "codex/reflectiveloop-daily-2027-01-01",
-    "base_commit": "c2409a8dede2f2729a878326520ab2ecde5dea86",
-    "revisions": [
-      {
-        "id": "2609.09134",
-        "old": "2609.09134v1",
-        "new": "2609.09134v2",
-        "stem": "yu-2026-co-evolving-harnesses-and-models",
-        "change": "material revision exact PDF replaced; prior version retained in history"
-      }
-    ],
-    "merge_commit": "f6a6e2844afc453a107993618e93e5abdee40f8f",
-    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/21",
-    "verified_tree": "6633c623ae83bcef0b3f12d60588badb2bed8617",
-    "dashboard_deploy": "6b37d0de335768f5348d5101",
-    "dashboard_status": "production ready/current; exact 52-paper papers.js SHA256 50b4ef3827e1abc6b2f50b06c1c9cbceadc6719e723bc218af361992e402e656; every pinned URL verified and pending excluded"
+    "coverage_note": "No new Atom submittedDate results Jan1 16:00–Jan2 16:00; five prioritized backlog reviews admitted, 19 priority remaining; 918 metadata rows. CoSkill v2 remains HTTP 404; other revisions, scope and conference search incomplete, three oversized exact PDFs blocked.",
+    "branch": "codex/reflectiveloop-daily-2027-01-02",
+    "base_commit": "8e6f8f0ed6c1907d34e31602fd56d12fecefebee"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -183,7 +157,8 @@
     {
       "id": "2609.08183",
       "title": "NeoHorse-1: Towards Recursive Self-Improvement",
-      "status": "primary_search_result; exact_title_metadata_and_PDF_review_pending"
+      "status": "admitted_exact_pdf_reviewed",
+      "version": "2609.08183v2"
     },
     {
       "id": "2609.13543",
@@ -215,8 +190,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/karten-2026-continual-harness-online-adaptation-for.json",
       "base64_payload_bytes": 42335568,
-      "retry_result": "Cloud gh unauthenticated; exact reviewed bytes exceed connector 16 MiB base64 envelope. Preserve existing drafts, no altered bytes.",
-      "last_checked_utc": "2027-01-01T16:00:00Z",
+      "retry_result": "Rechecked cloud gh auth status: unauthenticated; existing exact PDF base64 exceeds 16 MiB connector limit. No altered payload or admission.",
+      "last_checked_utc": "2027-01-02T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     },
     {
@@ -229,8 +204,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/xia-2026-skillrl-evolving-agents-via-recursive.json",
       "base64_payload_bytes": 17537600,
-      "retry_result": "Cloud gh unauthenticated; exact reviewed bytes exceed connector 16 MiB base64 envelope. Preserve existing drafts, no altered bytes.",
-      "last_checked_utc": "2027-01-01T16:00:00Z",
+      "retry_result": "Rechecked cloud gh auth status: unauthenticated; existing exact PDF base64 exceeds 16 MiB connector limit. No altered payload or admission.",
+      "last_checked_utc": "2027-01-02T16:00:00Z",
       "last_verified_bytes_utc": "2026-09-11T15:04:36+00:00"
     },
     {
@@ -244,8 +219,8 @@
       "status": "retrieved_and_reviewed_but_publication_blocked_by_16_MiB_request_limit",
       "draft_bundle": "agenda/llm-wiki-ops/pending-ingestions/zhang-2026-dreamone-video-only-dreaming-enables.md",
       "base64_payload_bytes": 25344264,
-      "last_checked_utc": "2027-01-01T16:00:00Z",
-      "retry_result": "Exact download succeeded; 16 MiB connector envelope exceeded, cloud Git unauthenticated; no altered bytes."
+      "last_checked_utc": "2027-01-02T16:00:00Z",
+      "retry_result": "Rechecked cloud gh auth status: unauthenticated; existing exact PDF base64 exceeds 16 MiB connector limit. No altered payload or admission."
     }
   ],
   "scan_history": [
@@ -535,6 +510,76 @@
       "verified_tree": "ca45a93e73a7364afa5bcfd8bbf6c7837715c2d8",
       "dashboard_deploy": "6b367e2dc4801bfc6fb2f62e",
       "dashboard_status": "production ready; exact 45-paper papers.js bytes verified at SHA256 846e33442be10d80721231cdd32fd151a27e5db3545f20d18e16c246a355dbc4"
+    },
+    {
+      "attempt_date_utc": "2027-01-01",
+      "coverage_start_utc": "2026-09-04T15:04:36+00:00",
+      "coverage_cutoff_utc": null,
+      "status": "partial_backfill_review",
+      "publication_status": "published_and_verified_main",
+      "merge_status": "merged",
+      "admitted": [
+        {
+          "id": "2612.50973",
+          "version": "2612.50973v1",
+          "stem": "cuconasu-2026-learning-what-to-improve-group",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.50976",
+          "version": "2612.50976v1",
+          "stem": "chen-2026-robust-rsi-fault-repair-in",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.50975",
+          "version": "2612.50975v1",
+          "stem": "yang-2026-physical-rsi-gym-an-evaluation",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.51042",
+          "version": "2612.51042v1",
+          "stem": "hu-2026-peacodec-automatic-compressor-discovery-with",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.32082",
+          "version": "2612.32082v1",
+          "stem": "hua-2026-learning-to-evolve-skill-policy",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2612.33075",
+          "version": "2612.33075v1",
+          "stem": "zhang-2026-understanding-the-recursive-in-recursive",
+          "change": "new_exact_pdf_review"
+        },
+        {
+          "id": "2609.06396",
+          "version": "2609.06396v2",
+          "stem": "tan-2026-metarsi-rsi2-a-meta-recursive",
+          "change": "new_exact_pdf_review"
+        }
+      ],
+      "watermark_advanced": false,
+      "coverage_note": "Four recent and three priority backlog papers admitted; five recent submittedDate records reviewed, one exact PDF transport-blocked. 918 total metadata rows; 24 priority reviews remain, revision/conference coverage incomplete. Three oversized PDFs blocked.",
+      "branch": "codex/reflectiveloop-daily-2027-01-01",
+      "base_commit": "c2409a8dede2f2729a878326520ab2ecde5dea86",
+      "revisions": [
+        {
+          "id": "2609.09134",
+          "old": "2609.09134v1",
+          "new": "2609.09134v2",
+          "stem": "yu-2026-co-evolving-harnesses-and-models",
+          "change": "material revision exact PDF replaced; prior version retained in history"
+        }
+      ],
+      "merge_commit": "f6a6e2844afc453a107993618e93e5abdee40f8f",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/21",
+      "verified_tree": "6633c623ae83bcef0b3f12d60588badb2bed8617",
+      "dashboard_deploy": "6b37d0de335768f5348d5101",
+      "dashboard_status": "production ready/current; exact 52-paper papers.js SHA256 50b4ef3827e1abc6b2f50b06c1c9cbceadc6719e723bc218af361992e402e656; every pinned URL verified and pending excluded"
     }
   ],
   "manual_ingestions": [
@@ -717,11 +762,9 @@
   "live_repository_snapshot": {
     "checked_date_utc": "2027-01-02",
     "default_branch": "main",
-    "head": "0f0c9e439c9c074c2c9f4320bb2dc5ef85d1bc0a",
-    "open_prs_before_this_checkpoint": [
-      12
-    ],
-    "note": "54 exact admitted; one-time supplement PR #23 merged and current production dashboard verified. Daily scan remains unchanged."
+    "head": "8e6f8f0ed6c1907d34e31602fd56d12fecefebee",
+    "open_prs_before_this_checkpoint": [],
+    "note": "Public pulls open endpoint returned [] and PR #12 closed without merge; recovered paper already in main. PR #24 metadata-only merged."
   },
   "scan_attempt_history": [
     {
@@ -795,10 +838,10 @@
     "classification_counts": {
       "scope_screen_candidate": 594,
       "admitted_revision_comparison_needed": 3,
-      "admitted_reviewed_exact_pdf": 21,
+      "admitted_reviewed_exact_pdf": 26,
       "metadata_only_scope_screen": 267,
-      "priority_fulltext_review": 24,
       "admitted_pinned_version": 8,
+      "priority_fulltext_review": 19,
       "reviewed_exact_pdf_transport_blocked": 1
     },
     "published_month_counts": {
@@ -839,6 +882,13 @@
         "2612.51192v1"
       ],
       "note": "All five exact full texts reviewed; four recent admitted, DreamOne transport-blocked. Independent revision and conference coverage remains incomplete."
+    },
+    "recent_window_jan2": {
+      "start_utc": "2027-01-01T16:00:00Z",
+      "end_utc": "2027-01-02T16:00:00Z",
+      "same_query_returned_total": 0,
+      "returned_ids": [],
+      "note": "Primary arXiv Atom submittedDate query HTTP 200, total 0; revision/conference and wider scope coverage incomplete."
     }
   },
   "admitted_version_check_2026_12_31": {
@@ -868,8 +918,8 @@
         "last_updated_utc": "2026-09-11T01:46:41Z",
         "title": "CoSkill: Joint Reinforcement Learning of Reasoning and Meta-Skill Agents for Hierarchical Skill Evolution",
         "status": "version_pdf_unavailable_retry",
-        "last_checked": "2027-01-01",
-        "blocker": "exact PDF endpoint HTTP 404; keep v1 pinned"
+        "last_checked": "2027-01-02",
+        "blocker": "Exact PDF endpoint again HTTP 404; keep v1 pinned"
       },
       {
         "pinned": "2603.19461v1",
