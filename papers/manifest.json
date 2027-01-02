@@ -841,6 +841,86 @@
         44,
         57
       ]
+    },
+    {
+      "stem": "neohorse-2026-neohorse-1-towards-recursive-self",
+      "arxiv_version": "2609.08183v2",
+      "url": "https://arxiv.org/pdf/2609.08183v2",
+      "pdf_path": "papers/neohorse-2026-neohorse-1-towards-recursive-self.pdf",
+      "pages": 30,
+      "bytes": 998326,
+      "sha256": "9416761f8c85d3b09d0e2a2a6a180676ebed696b268871ea1a31971856e4bd27",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        14,
+        17
+      ]
+    },
+    {
+      "stem": "zhang-2026-skill-lock-in-silent-retirement",
+      "arxiv_version": "2612.38463v1",
+      "url": "https://arxiv.org/pdf/2612.38463v1",
+      "pdf_path": "papers/zhang-2026-skill-lock-in-silent-retirement.pdf",
+      "pages": 21,
+      "bytes": 437781,
+      "sha256": "0c5ad5663060d86ef753a5b926c714c58ddeaceb99dd51dabb7f9e32f731900c",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "stem": "wang-2026-cadence-bounded-two-tempo-recursive",
+      "arxiv_version": "2612.46053v1",
+      "url": "https://arxiv.org/pdf/2612.46053v1",
+      "pdf_path": "papers/wang-2026-cadence-bounded-two-tempo-recursive.pdf",
+      "pages": 29,
+      "bytes": 1844376,
+      "sha256": "18d0042e4b8ac9d9bbf2ef101b429b6b3ecdf6a2951bb88ee1190e6709906940",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        15,
+        17,
+        19
+      ]
+    },
+    {
+      "stem": "zhang-2026-rewriting-their-own-rules-verifier",
+      "arxiv_version": "2612.36177v1",
+      "url": "https://arxiv.org/pdf/2612.36177v1",
+      "pdf_path": "papers/zhang-2026-rewriting-their-own-rules-verifier.pdf",
+      "pages": 25,
+      "bytes": 998541,
+      "sha256": "844a0c1a0749b11896ab306affcdbc445e9d985b25510a7415b9d5cc8739b007",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        5,
+        7,
+        8
+      ]
+    },
+    {
+      "stem": "arslan-2026-one-label-to-identify-not",
+      "arxiv_version": "2612.37014v1",
+      "url": "https://arxiv.org/pdf/2612.37014v1",
+      "pdf_path": "papers/arslan-2026-one-label-to-identify-not.pdf",
+      "pages": 25,
+      "bytes": 396246,
+      "sha256": "0b883ca50374d560242f562ba48cf9a40e8dfe5446133b1e5706b03d5e532af1",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        5,
+        6,
+        23
+      ]
     }
   ]
 }

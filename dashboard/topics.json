@@ -549,6 +549,58 @@
         "interventional prediction",
         "adjacent comparator"
       ]
+    },
+    "neohorse-2026-neohorse-1-towards-recursive-self": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "routing",
+        "post-training",
+        "trajectory curation",
+        "curriculum",
+        "distillation"
+      ]
+    },
+    "zhang-2026-skill-lock-in-silent-retirement": {
+      "topic": "skills",
+      "mode": "frozen",
+      "tags": [
+        "skill retirement",
+        "paired evaluation",
+        "anytime validity",
+        "judge bias"
+      ]
+    },
+    "wang-2026-cadence-bounded-two-tempo-recursive": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "playbook",
+        "skill admission",
+        "fixed promotion gate",
+        "Minecraft"
+      ]
+    },
+    "zhang-2026-rewriting-their-own-rules-verifier": {
+      "topic": "evaluation",
+      "mode": "frozen",
+      "tags": [
+        "verifier bias",
+        "specification violations",
+        "prompt evolution",
+        "holdout"
+      ]
+    },
+    "arslan-2026-one-label-to-identify-not": {
+      "topic": "weights",
+      "mode": "trained",
+      "tags": [
+        "GRPO",
+        "self-reward",
+        "few labels",
+        "procedure identification",
+        "systematic errors"
+      ]
     }
   }
 }

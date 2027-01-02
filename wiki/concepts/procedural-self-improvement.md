@@ -77,3 +77,7 @@ See [[overviews/self-improving-llm-agents]], [[concepts/evaluating-self-improvem
 [[self-improving-agents/bahloul-2026-memory-self-play-self-evolving-memory]] — Complements MemDist: memory is an object of learned capability rather than only a source of distilled trajectories. The shared writer/proposer/solver training and small framework-transfer effects motivate measuring compatibility. [PDF pp. 4–7](https://arxiv.org/pdf/2612.43997v1#page=4)
 
 [[self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing]] separates invariant and domain edits with execution contrasts and maintains a distinct library for later harnessing. At fixed k=1, generic unscoped editors cost 2.9 WorkBuddy and 3.7 JobBench points; imported library helps on a related benchmark despite fixed stage logic. Unlike a learned or self-editable optimizer, the mutable library does not change the decision rule. [PDF pp. 7, 10–11](https://arxiv.org/pdf/2610.14224v1#page=10).
+
+[[self-improving-agents/zhang-2026-skill-lock-in-silent-retirement]] — Strengthens the argument for domain- and routed-task-specific causal evaluation of a skill; retirement and admission have asymmetric objectives, and repeated inspections require appropriate error control. Certification is not a demonstrated second-order improvement.
+
+[[self-improving-agents/wang-2026-cadence-bounded-two-tempo-recursive]] — The separation of verified local skill, persistent playbook and held-fixed acceptor complements harness work; it supports inspectable bounded artifact evolution, not evolution of the improver.

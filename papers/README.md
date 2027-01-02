@@ -1,6 +1,6 @@
 # Canonical paper PDFs
 
-This branch contains **54 / 54 admitted exact PDFs**, including two January 2 user-supplied papers. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
+This branch contains **59 / 59 admitted exact PDFs**, including five January 2 priority-backlog reviews and two user-supplied papers. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
 
 | Paper stem | Pinned PDF | Pages | Retrieved (UTC date) |
 |---|---|---:|---|
@@ -58,6 +58,11 @@ This branch contains **54 / 54 admitted exact PDFs**, including two January 2 us
 | [tan-2026-metarsi-rsi2-a-meta-recursive](tan-2026-metarsi-rsi2-a-meta-recursive.pdf) | [2609.06396v2](https://arxiv.org/pdf/2609.06396v2) | 47 | 2027-01-01 |
 | [xu-2026-harness-2-recursive-agent-harnessing](xu-2026-harness-2-recursive-agent-harnessing.pdf) | [2610.14224v1](https://arxiv.org/pdf/2610.14224v1) | 37 | 2027-01-02 |
 | [murphy-2026-model-discovery-agent-llm-assisted](murphy-2026-model-discovery-agent-llm-assisted.pdf) | [2608.09696v5](https://arxiv.org/pdf/2608.09696v5) | 79 | 2027-01-02 |
+| [neohorse-2026-neohorse-1-towards-recursive-self](neohorse-2026-neohorse-1-towards-recursive-self.pdf) | [2609.08183v2](https://arxiv.org/pdf/2609.08183v2) | 30 | 2027-01-02 |
+| [zhang-2026-skill-lock-in-silent-retirement](zhang-2026-skill-lock-in-silent-retirement.pdf) | [2612.38463v1](https://arxiv.org/pdf/2612.38463v1) | 21 | 2027-01-02 |
+| [wang-2026-cadence-bounded-two-tempo-recursive](wang-2026-cadence-bounded-two-tempo-recursive.pdf) | [2612.46053v1](https://arxiv.org/pdf/2612.46053v1) | 29 | 2027-01-02 |
+| [zhang-2026-rewriting-their-own-rules-verifier](zhang-2026-rewriting-their-own-rules-verifier.pdf) | [2612.36177v1](https://arxiv.org/pdf/2612.36177v1) | 25 | 2027-01-02 |
+| [arslan-2026-one-label-to-identify-not](arslan-2026-one-label-to-identify-not.pdf) | [2612.37014v1](https://arxiv.org/pdf/2612.37014v1) | 25 | 2027-01-02 |
 
 The [manifest](manifest.json) records SHA-256 hashes, byte counts, page counts, extraction methods, and visually inspected pages. Notes cite 1-based PDF pages in the pinned versions; these are version-specific analyses, not a guarantee that every PDF is the latest revision. DGM v3 was detected after reviewing v1 and is recorded for a separate revision comparison.
 

@@ -240,3 +240,15 @@ These papers broaden operational and diagnostic controls without resolving the H
 [[self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing]] — This is direct support for separating reusable improvement mechanisms and domain-specific adaptation: same-budget scoped proposals beat generic proposals, and imported improvement experience helps on a related target benchmark. It does not establish that every domain requires a separate architecture or that label-free selection is independently correct. [Pinned PDF](https://arxiv.org/pdf/2610.14224v1).
 
 [[self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted]] — A useful user-selected comparator for scientific RSI: an unchanged outer experiment procedure can discover much better domain-specific mechanistic artifacts. The result motivates independent evidence and active tests of hypotheses, but should not be counted as a demonstrated recursively improving agent. Compare an evolving proposal policy against the same fixed numerical inference and acquisition process on new worlds under a matched experiment and compute budget. [Pinned PDF](https://arxiv.org/pdf/2608.09696v5).
+
+## January 2 backlog: demand, admission, strategy, and reward identification
+
+[[self-improving-agents/neohorse-2026-neohorse-1-towards-recursive-self]] — Adds a practical bridge from serving observations to post-training; distinguish demand proxy from actual deficiency and separately test the next data-selection policy after updating the model. The single pass cannot establish recursive acceleration. [Pinned PDF](https://arxiv.org/pdf/2609.08183v2).
+
+[[self-improving-agents/zhang-2026-skill-lock-in-silent-retirement]] — Strengthens the argument for domain- and routed-task-specific causal evaluation of a skill; retirement and admission have asymmetric objectives, and repeated inspections require appropriate error control. Certification is not a demonstrated second-order improvement. [Pinned PDF](https://arxiv.org/pdf/2612.38463v1).
+
+[[self-improving-agents/wang-2026-cadence-bounded-two-tempo-recursive]] — The separation of verified local skill, persistent playbook and held-fixed acceptor complements harness work; it supports inspectable bounded artifact evolution, not evolution of the improver. [Pinned PDF](https://arxiv.org/pdf/2612.46053v1).
+
+[[self-improving-agents/zhang-2026-rewriting-their-own-rules-verifier]] — Narrows the evaluator-failure claim: a gate can reject repairs even if the optimizer proposes them, and failure to improve need not be new harm. Independently evaluate proposer, selector and behavior across models. [Pinned PDF](https://arxiv.org/pdf/2612.36177v1).
+
+[[self-improving-agents/arslan-2026-one-label-to-identify-not]] — A few external labels can identify a reusable task-specific reward procedure rather than directly correcting isolated outputs. This parallels active experimental disambiguation in Model Discovery Agent; neither demonstrates universally valid self-generated rewards. [Pinned PDF](https://arxiv.org/pdf/2612.37014v1).
