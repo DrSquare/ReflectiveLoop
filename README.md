@@ -1,6 +1,6 @@
 # ReflectiveLoop
 
-A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **52 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
+A literature-review knowledge base for self-improving agent harnesses, skills, and systems, following the LLM Wiki pattern. This branch contains **54 PDF-grounded papers**, with source notes, synthesis pages, and research questions.
 
 Start with the [generated catalog](index.md), [overview](wiki/overviews/self-improving-llm-agents.md), [mechanism comparison](wiki/concepts/procedural-self-improvement.md), and [evaluation boundaries](wiki/concepts/evaluating-self-improvement.md).
 
@@ -23,6 +23,11 @@ qmd search "verifier" -c pending                            # not-admitted draft
 ```
 
 The first `qmd embed` downloads a ~330 MB embedding model; `qmd query` also fetches a reranker and a query-expansion model. The index database stays local and is git-ignored. `.mcp.json` registers `qmd mcp` so Claude Code in this folder gets qmd's `query`, `get`, `multi_get`, `status` and `metadata` tools. Rerun `python scripts/qmd_sync.py` after each ingest/pull (the Bash wrapper remains compatible). The default search excludes pending drafts; they are keyword-indexed but not embedded unless `--embed-pending` is explicitly requested. Index and model cache are local; use `qmd doctor` to diagnose missing models. After Git pull on another computer, rebuild there: a remote ingestion does not update its local SQLite index.
+
+## Added January 2, 2027 — one-time user supplement
+
+- [Harness^2: Recursive Agent Harnessing for an Open World](wiki/self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing.md) — A two-level frozen-model harnessing loop separately proposes general and domain-specific edits, probes them without correctness labels, and carries executable harness experience into later tasks.
+- [Model Discovery Agent: LLM-assisted Bayesian experiment design for data-efficient discovery of mechanistic world models](wiki/self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted.md) — An adjacent scientific-discovery comparator uses a fixed LLM proposal role plus numerical model fitting and disagreement-based acquisition to improve executable hypotheses with scarce experimental observations.
 
 ## Added January 1, 2027 — daily scan
 

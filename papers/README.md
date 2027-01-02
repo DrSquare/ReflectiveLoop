@@ -1,6 +1,6 @@
 # Canonical paper PDFs
 
-This branch contains **52 / 52 admitted exact PDFs**, including seven January 1 additions. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
+This branch contains **54 / 54 admitted exact PDFs**, including two January 2 user-supplied papers. All have source notes, paper wiki pages, and synthesis connections. PDFs are copied unchanged; extracted full-text transcriptions are not committed.
 
 | Paper stem | Pinned PDF | Pages | Retrieved (UTC date) |
 |---|---|---:|---|
@@ -56,6 +56,8 @@ This branch contains **52 / 52 admitted exact PDFs**, including seven January 1 
 | [hua-2026-learning-to-evolve-skill-policy](hua-2026-learning-to-evolve-skill-policy.pdf) | [2612.32082v1](https://arxiv.org/pdf/2612.32082v1) | 47 | 2027-01-01 |
 | [zhang-2026-understanding-the-recursive-in-recursive](zhang-2026-understanding-the-recursive-in-recursive.pdf) | [2612.33075v1](https://arxiv.org/pdf/2612.33075v1) | 30 | 2027-01-01 |
 | [tan-2026-metarsi-rsi2-a-meta-recursive](tan-2026-metarsi-rsi2-a-meta-recursive.pdf) | [2609.06396v2](https://arxiv.org/pdf/2609.06396v2) | 47 | 2027-01-01 |
+| [xu-2026-harness-2-recursive-agent-harnessing](xu-2026-harness-2-recursive-agent-harnessing.pdf) | [2610.14224v1](https://arxiv.org/pdf/2610.14224v1) | 37 | 2027-01-02 |
+| [murphy-2026-model-discovery-agent-llm-assisted](murphy-2026-model-discovery-agent-llm-assisted.pdf) | [2608.09696v5](https://arxiv.org/pdf/2608.09696v5) | 79 | 2027-01-02 |
 
 The [manifest](manifest.json) records SHA-256 hashes, byte counts, page counts, extraction methods, and visually inspected pages. Notes cite 1-based PDF pages in the pinned versions; these are version-specific analyses, not a guarantee that every PDF is the latest revision. DGM v3 was detected after reviewing v1 and is recorded for a separate revision comparison.
 
