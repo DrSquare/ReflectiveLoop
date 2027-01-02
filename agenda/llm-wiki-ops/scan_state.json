@@ -29,8 +29,8 @@
     "coverage_start_utc": "2026-09-04T15:04:36+00:00",
     "coverage_cutoff_utc": null,
     "status": "partial_backfill_review",
-    "publication_status": "prepared_exact_pdf_review",
-    "merge_status": "pending_validation_and_publication",
+    "publication_status": "published_and_verified_main",
+    "merge_status": "merged",
     "admitted": [
       {
         "id": "2609.08183",
@@ -66,7 +66,12 @@
     "watermark_advanced": false,
     "coverage_note": "No new Atom submittedDate results Jan1 16:00–Jan2 16:00; five prioritized backlog reviews admitted, 19 priority remaining; 918 metadata rows. CoSkill v2 remains HTTP 404; other revisions, scope and conference search incomplete, three oversized exact PDFs blocked.",
     "branch": "codex/reflectiveloop-daily-2027-01-02",
-    "base_commit": "8e6f8f0ed6c1907d34e31602fd56d12fecefebee"
+    "base_commit": "8e6f8f0ed6c1907d34e31602fd56d12fecefebee",
+    "merge_commit": "d683b431b2157f55a48161b472edaf7871015f59",
+    "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/25",
+    "verified_tree": "e8743e71157f159f3701cebfb45b90fabf8eed0b",
+    "dashboard_deploy": "6b3920e5dac4b375e060911b",
+    "dashboard_status": "production ready/current; exact 59-paper papers.js SHA256 c55287339df3f4132574149cb2d1aa817cc5d53df5cb3c24bfbcf842ad87fb6e; 59/59 pinned URLs present; zero unclassified; pending excluded"
   },
   "pending_elsewhere": [],
   "backlog": [
@@ -762,9 +767,9 @@
   "live_repository_snapshot": {
     "checked_date_utc": "2027-01-02",
     "default_branch": "main",
-    "head": "8e6f8f0ed6c1907d34e31602fd56d12fecefebee",
+    "head": "d683b431b2157f55a48161b472edaf7871015f59",
     "open_prs_before_this_checkpoint": [],
-    "note": "Public pulls open endpoint returned [] and PR #12 closed without merge; recovered paper already in main. PR #24 metadata-only merged."
+    "note": "PR #25 merged; exact verified tree, 59 admissions and live dashboard verified. Daily watermark not advanced; scope/revisions/conference backlog remains."
   },
   "scan_attempt_history": [
     {
