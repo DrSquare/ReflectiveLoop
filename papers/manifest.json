@@ -802,6 +802,45 @@
         22,
         25
       ]
+    },
+    {
+      "stem": "xu-2026-harness-2-recursive-agent-harnessing",
+      "arxiv_version": "2610.14224v1",
+      "url": "https://arxiv.org/pdf/2610.14224v1",
+      "pdf_path": "papers/xu-2026-harness-2-recursive-agent-harnessing.pdf",
+      "pages": 37,
+      "bytes": 8101889,
+      "sha256": "440be1f694f3b0fdfb8e612e9b2288ff0d8ab38641cfd1064fd77052ba360282",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        8,
+        9,
+        10,
+        11,
+        24,
+        25
+      ]
+    },
+    {
+      "stem": "murphy-2026-model-discovery-agent-llm-assisted",
+      "arxiv_version": "2608.09696v5",
+      "url": "https://arxiv.org/pdf/2608.09696v5",
+      "pdf_path": "papers/murphy-2026-model-discovery-agent-llm-assisted.pdf",
+      "pages": 79,
+      "bytes": 1874248,
+      "sha256": "345dac012770636c49d0218ec8c5f34b9df370f897396d389465b2bd64dfba79",
+      "retrieved_date": "2027-01-02",
+      "text_extractor": "pdftotext -layout",
+      "visual_review_pages": [
+        7,
+        8,
+        9,
+        37,
+        38,
+        44,
+        57
+      ]
     }
   ]
 }

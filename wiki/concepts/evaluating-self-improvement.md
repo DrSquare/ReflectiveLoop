@@ -113,3 +113,7 @@ The existing seed review already identifies related limits in [[self-improving-a
 [[self-improving-agents/zhang-2026-understanding-the-recursive-in-recursive]] — Strengthens the shape of an appropriate second-order test: same experience, updater budget and held-out deployment, while narrowing inference from a favorable replicate. Relate to AIDE², RSI-Opt and Skill∞. [Pinned PDF](https://arxiv.org/pdf/2612.33075v1).
 
 [[self-improving-agents/tan-2026-metarsi-rsi2-a-meta-recursive]] — Strengthens direct test of revisable orchestration with typed write boundaries; narrows universal RSI claim to verifier-supported tasks and observed finite horizon. Compare Hyperagents, CoSkill and AIDE². [Pinned PDF](https://arxiv.org/pdf/2609.06396v2).
+
+[[self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing]] relies on verifier-blind behavioral probes, not absence of a hidden evaluation: one blind selector chose a 55-scoring artifact over a 95 one; shared wrong premises also persist. Audit both selected and discarded changes with independent domain-specific evaluation. [PDF pp. 25–26](https://arxiv.org/pdf/2610.14224v1#page=25).
+
+[[self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted]] uses explicit likelihoods and novel-intervention forecasting; good prediction need not identify a unique mechanism, and sample-efficiency gains do not establish compute efficiency or a better improver. Report matched common-cohort loss and all-cell failure-inclusive pass rate separately. [PDF pp. 2, 5, 8, 37–38](https://arxiv.org/pdf/2608.09696v5#page=37).

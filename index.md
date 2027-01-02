@@ -17,7 +17,7 @@ Generated catalog of `wiki/` pages. Regenerate with
 
 - [Does a modifiable meta-procedure improve skill-library co-training?](wiki/questions/does-a-modifiable-meta-procedure-improve-skill-library-co-training.md)
 
-## self-improving-agents (52)
+## self-improving-agents (54)
 
 - [Memory Self-Play: Self-Evolving Memory Agents That Learn from Raw Conversations Alone](wiki/self-improving-agents/bahloul-2026-memory-self-play-self-evolving-memory.md)
 - [HarnessForge: Joint Harness and Policy Evolution for Adaptive Agent Systems](wiki/self-improving-agents/chen-2026-harnessforge-joint-harness-and-policy.md)
@@ -46,6 +46,7 @@ Generated catalog of `wiki/` pages. Regenerate with
 - [Return to the Rules: Black-Box LLMs Synthesizing Self-Evolving White-Box Decision Strategies on AI-Esport Bench](wiki/self-improving-agents/ma-2026-return-to-the-rules-black.md)
 - [What Carries Forward After Failure? Budgeted Recursive Self-Improvement in Embodied Agents](wiki/self-improving-agents/ma-2026-what-carries-forward-after-failure.md)
 - [Continual Self-Improvement for Personal Agents](wiki/self-improving-agents/modelscope-2026-continual-self-improvement-for-personal.md)
+- [Model Discovery Agent: LLM-assisted Bayesian experiment design for data-efficient discovery of mechanistic world models](wiki/self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted.md)
 - [AutoSaddler: Automatic Harness Optimization with Durable Updates from Agent Execution Traces](wiki/self-improving-agents/park-2026-autosaddler-automatic-harness-optimization-with.md)
 - [Recursive self-improvement of AI research agents](wiki/self-improving-agents/srikanth-2026-recursive-self-improvement-of-ai.md)
 - [Which Self-Improvements Should We Trust? Reliable Self-Improvement When Agents Reuse Their Benchmarks](wiki/self-improving-agents/sun-2026-which-self-improvements-should-we.md)
@@ -57,6 +58,7 @@ Generated catalog of `wiki/` pages. Regenerate with
 - [ModularRSI: Modular and Generalizable Recursive Harness Self-Improvement](wiki/self-improving-agents/wu-2026-modularrsi-modular-and-generalizable-recursive.md)
 - [Adapting the Interface, Not the Model: Runtime Harness Adaptation for Deterministic LLM Agents](wiki/self-improving-agents/xu-2026-adapting-the-interface-not-the.md)
 - [Do Better Answers Make Better Learners? Testing a Path to Recursive Self-Improvement in Language Models](wiki/self-improving-agents/xu-2026-do-better-answers-make-better.md)
+- [Harness^2: Recursive Agent Harnessing for an Open World](wiki/self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing.md)
 - [Physical RSI Gym: An Evaluation Framework for Physical Recursive-Self-Improvement](wiki/self-improving-agents/yang-2026-physical-rsi-gym-an-evaluation.md)
 - [SkillForge: Evolving Verifiable Skills for Reinforcement Learning Agents](wiki/self-improving-agents/yang-2026-skillforge-evolving-verifiable-skills-for.md)
 - [Meta Context Engineering via Agentic Skill Evolution](wiki/self-improving-agents/ye-2026-meta-context-engineering-via-agentic.md)

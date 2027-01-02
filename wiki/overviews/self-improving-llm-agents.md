@@ -234,3 +234,9 @@ These papers broaden operational and diagnostic controls without resolving the H
 [[self-improving-agents/zhang-2026-understanding-the-recursive-in-recursive]] — RSI-Kernel distills executable-search evidence into conditional optimizer rules; matched parent inheritance helps some held-out operators but independent successor replicates reverse the result. [Pinned PDF](https://arxiv.org/pdf/2612.33075v1).
 
 [[self-improving-agents/tan-2026-metarsi-rsi2-a-meta-recursive]] — MetaRSI composes typed data, harness and model updates under a scheduler that itself can be revised; reports better multi-term gains while both paths still plateau. [Pinned PDF](https://arxiv.org/pdf/2609.06396v2).
+
+## User-requested open-world harnessing and scientific discovery comparators
+
+[[self-improving-agents/xu-2026-harness-2-recursive-agent-harnessing]] — This is direct support for separating reusable improvement mechanisms and domain-specific adaptation: same-budget scoped proposals beat generic proposals, and imported improvement experience helps on a related target benchmark. It does not establish that every domain requires a separate architecture or that label-free selection is independently correct. [Pinned PDF](https://arxiv.org/pdf/2610.14224v1).
+
+[[self-improving-agents/murphy-2026-model-discovery-agent-llm-assisted]] — A useful user-selected comparator for scientific RSI: an unchanged outer experiment procedure can discover much better domain-specific mechanistic artifacts. The result motivates independent evidence and active tests of hypotheses, but should not be counted as a demonstrated recursively improving agent. Compare an evolving proposal policy against the same fixed numerical inference and acquisition process on new worlds under a matched experiment and compute budget. [Pinned PDF](https://arxiv.org/pdf/2608.09696v5).

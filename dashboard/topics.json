@@ -528,6 +528,27 @@
         "editable improver",
         "sealed evaluation"
       ]
+    },
+    "xu-2026-harness-2-recursive-agent-harnessing": {
+      "topic": "harness",
+      "mode": "frozen",
+      "tags": [
+        "invariant and domain-specific edits",
+        "verifier-blind adaptation",
+        "improvement library",
+        "cross-benchmark transfer"
+      ]
+    },
+    "murphy-2026-model-discovery-agent-llm-assisted": {
+      "topic": "research",
+      "mode": "frozen",
+      "tags": [
+        "Bayesian experimental design",
+        "mechanistic world models",
+        "M-open hypothesis expansion",
+        "interventional prediction",
+        "adjacent comparator"
+      ]
     }
   }
 }

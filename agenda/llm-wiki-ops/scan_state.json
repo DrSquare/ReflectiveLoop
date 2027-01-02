@@ -599,6 +599,30 @@
       "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/10",
       "publication_commit": "60967c6685a5f65fd41e9d9bf4eacb8bb1917ee9",
       "published_at_utc": "2026-09-18T17:26:29Z"
+    },
+    {
+      "date_utc": "2027-01-02",
+      "branch": "codex/reflectiveloop-supplement-2027-01-02",
+      "base_branch": "main",
+      "base_commit": "256bb84d85fca1dcba3ed64af3fe55daca7d61c5",
+      "publication_status": "prepared_exact_pdf_review",
+      "merge_status": "pending_validation_and_publication",
+      "admitted": [
+        {
+          "id": "2610.14224",
+          "version": "2610.14224v1",
+          "stem": "xu-2026-harness-2-recursive-agent-harnessing",
+          "user_link": "https://arxiv.org/pdf/2610.14224"
+        },
+        {
+          "id": "2608.09696",
+          "version": "2608.09696v5",
+          "stem": "murphy-2026-model-discovery-agent-llm-assisted",
+          "user_link": "https://arxiv.org/abs/2608.09696"
+        }
+      ],
+      "search_watermark_changed": false,
+      "notes": "Explicit one-time user supplement; Harness^2 existing metadata row reconciled, MDA outside submittedDate inventory. Neither daily query nor watermark changed. MDA is an adjacent scientific-discovery comparator."
     }
   ],
   "pending_prs": [
@@ -766,8 +790,8 @@
     "classification_counts": {
       "scope_screen_candidate": 594,
       "admitted_revision_comparison_needed": 3,
-      "admitted_reviewed_exact_pdf": 20,
-      "metadata_only_scope_screen": 268,
+      "admitted_reviewed_exact_pdf": 21,
+      "metadata_only_scope_screen": 267,
       "priority_fulltext_review": 24,
       "admitted_pinned_version": 8,
       "reviewed_exact_pdf_transport_blocked": 1
