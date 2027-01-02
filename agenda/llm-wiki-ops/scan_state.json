@@ -605,8 +605,8 @@
       "branch": "codex/reflectiveloop-supplement-2027-01-02",
       "base_branch": "main",
       "base_commit": "256bb84d85fca1dcba3ed64af3fe55daca7d61c5",
-      "publication_status": "prepared_exact_pdf_review",
-      "merge_status": "pending_validation_and_publication",
+      "publication_status": "published_and_verified_main",
+      "merge_status": "merged",
       "admitted": [
         {
           "id": "2610.14224",
@@ -622,7 +622,12 @@
         }
       ],
       "search_watermark_changed": false,
-      "notes": "Explicit one-time user supplement; Harness^2 existing metadata row reconciled, MDA outside submittedDate inventory. Neither daily query nor watermark changed. MDA is an adjacent scientific-discovery comparator."
+      "notes": "Explicit one-time user supplement; Harness^2 existing metadata row reconciled, MDA outside submittedDate inventory. Neither daily query nor watermark changed. MDA is an adjacent scientific-discovery comparator.",
+      "pull_request": "https://github.com/DrSquare/ReflectiveLoop/pull/23",
+      "publication_commit": "dae4431ec62b8b936aafea1260fc279a35452918",
+      "merge_commit": "0f0c9e439c9c074c2c9f4320bb2dc5ef85d1bc0a",
+      "production_deploy_id": "6b38aea06848bcaf92af70f1",
+      "production_papers_js_sha256": "bed666be4f2612d4120974825a4669c073ad819f8661c8c6416825f8e878a767"
     }
   ],
   "pending_prs": [
@@ -710,13 +715,13 @@
     }
   ],
   "live_repository_snapshot": {
-    "checked_date_utc": "2027-01-01",
+    "checked_date_utc": "2027-01-02",
     "default_branch": "main",
-    "head": "f6a6e2844afc453a107993618e93e5abdee40f8f",
+    "head": "0f0c9e439c9c074c2c9f4320bb2dc5ef85d1bc0a",
     "open_prs_before_this_checkpoint": [
       12
     ],
-    "note": "52 exact admitted; #21 merged with one revised pin; dashboard production verified, stale draft #12 preserved."
+    "note": "54 exact admitted; one-time supplement PR #23 merged and current production dashboard verified. Daily scan remains unchanged."
   },
   "scan_attempt_history": [
     {

@@ -16,3 +16,5 @@ Base main 256bb84; both primary IDs absent from admitted manifest. No daily scan
 Exact PDFs parsed without repair, nonempty pages, visually inspected key table/figure pages; pdftotext returned a font-type warning for each but succeeded. No independent replication. Dashboard classified harness/frozen and research/frozen respectively.
 
 Harness^2 implementation and project and NeuronBench returned HTTP 200; GlucoseBench returned HTTP 404. These are link checks, not availability of the underlying implementation or benchmark replication.
+
+PR #23 merged at 0f0c9e439c9c074c2c9f4320bb2dc5ef85d1bc0a. Main tree matched validated staging; validator PASS 54 triples / 59 wiki pages, dashboard 5 tests PASS, all classified, main unprotected (no required check/review reported). Production Netlify deploy 6b38aea06848bcaf92af70f1 ready/current; public papers.js byte-identical to build (SHA-256 bed666be4f2612d4120974825a4669c073ad819f8661c8c6416825f8e878a767), both version links present. No daily run performed.
